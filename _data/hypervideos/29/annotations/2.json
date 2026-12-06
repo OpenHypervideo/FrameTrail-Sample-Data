@@ -1,0 +1,87 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-22T23:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "open-movie"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=29,36.2"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "youtube",
+            "format": "text/html",
+            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:name": "Sintel (YouTube)",
+            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "49",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-22T23:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "background"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=33.5,40.7"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+            "frametrail:name": "بيغ باك باني",
+            "frametrail:thumb": "3_1793784492_thumb_--.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "مساهمو ويكيبيديا",
+            "frametrail:resourceId": "77",
+            "frametrail:attributes": {
+                "extract": "بیگ باک باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام برنامج الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.",
+                "extract_html": "<p><b>بیگ باک باني</b> هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام <span class=\"mw-disambig\">برنامج</span> الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.</p>",
+                "description": "",
+                "articleUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                "wikiLang": "ar",
+                "dir": "rtl"
+            }
+        }
+    }
+]

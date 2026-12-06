@@ -1,0 +1,677 @@
+{
+    "meta": {
+        "name": "Overlays: Cursor, Counter and Charts",
+        "description": "Overlays that draw themselves: two cursors moving along keyframes and clicking, counters counting up, rolling with decimals and down, and every chart type twice (bars, line, donut, progress ring), as made and changed.",
+        "thumb": "1_1793610376_thumb_sample-6m-gray.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794906000000,
+        "lastchanged": 1795167000000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "8",
+            "src": "1_1793610376_sample-6m-gray.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,14&xywh=percent:10,20,79,48",
+                    "frametrail:keyframes": [
+                        {
+                            "t": 2,
+                            "xywh": [
+                                10,
+                                20,
+                                4,
+                                8
+                            ],
+                            "ease": "easeInOut"
+                        },
+                        {
+                            "t": 4.5,
+                            "xywh": [
+                                40,
+                                30,
+                                4,
+                                8
+                            ],
+                            "ease": "easeInOut"
+                        },
+                        {
+                            "t": 7,
+                            "xywh": [
+                                40,
+                                30,
+                                4,
+                                8
+                            ],
+                            "ease": "easeInOut"
+                        },
+                        {
+                            "t": 9.5,
+                            "xywh": [
+                                70,
+                                60,
+                                4,
+                                8
+                            ],
+                            "ease": "easeInOut"
+                        },
+                        {
+                            "t": 12,
+                            "xywh": [
+                                85,
+                                25,
+                                4,
+                                8
+                            ]
+                        }
+                    ]
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "cursor",
+                "format": "application/x-frametrail-cursor",
+                "frametrail:name": "Cursor: Arrow, Clicking",
+                "frametrail:attributes": {
+                    "style": "arrow",
+                    "color": "#ffffff",
+                    "outlineColor": "#111111",
+                    "clicks": [
+                        5,
+                        10.2
+                    ]
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16,28&xywh=percent:20,40,64,43",
+                    "frametrail:keyframes": [
+                        {
+                            "t": 16,
+                            "xywh": [
+                                80,
+                                70,
+                                4,
+                                8
+                            ],
+                            "ease": "power2Out"
+                        },
+                        {
+                            "t": 18.5,
+                            "xywh": [
+                                50,
+                                50,
+                                4,
+                                8
+                            ],
+                            "ease": "power2Out"
+                        },
+                        {
+                            "t": 21,
+                            "xywh": [
+                                20,
+                                40,
+                                4,
+                                8
+                            ],
+                            "ease": "power2Out"
+                        },
+                        {
+                            "t": 23.5,
+                            "xywh": [
+                                30,
+                                75,
+                                4,
+                                8
+                            ]
+                        }
+                    ]
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "cursor",
+                "format": "application/x-frametrail-cursor",
+                "frametrail:name": "Cursor: Hand, in Colour",
+                "frametrail:attributes": {
+                    "style": "hand",
+                    "color": "#ffd23f",
+                    "outlineColor": "#000000",
+                    "clicks": [
+                        18.5,
+                        21,
+                        23.5
+                    ]
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30,40&xywh=percent:10,30,34,20"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Counter",
+                "frametrail:attributes": {
+                    "from": 0,
+                    "to": 1250,
+                    "decimals": 0,
+                    "prefix": "",
+                    "suffix": "",
+                    "duration": 1500,
+                    "ease": "power2Out",
+                    "style": "count",
+                    "color": "#ffffff",
+                    "weight": 700,
+                    "align": "center"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30,40&xywh=percent:56,30,34,20"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Counter: Rolling, Decimals, Prefix and Suffix",
+                "frametrail:attributes": {
+                    "from": 0,
+                    "to": 42.75,
+                    "decimals": 2,
+                    "prefix": "€ ",
+                    "suffix": " M",
+                    "duration": 2500,
+                    "ease": "expoOut",
+                    "style": "roll",
+                    "color": "#ffd23f",
+                    "weight": 400,
+                    "align": "left"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T09:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=42,52&xywh=percent:30,30,40,20"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Counter: Counting Down, Right Aligned",
+                "frametrail:attributes": {
+                    "from": 100,
+                    "to": 0,
+                    "decimals": 0,
+                    "prefix": "",
+                    "suffix": " %",
+                    "duration": 5000,
+                    "ease": "linear",
+                    "style": "count",
+                    "color": "theme:accent",
+                    "weight": 700,
+                    "align": "right"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,64&xywh=percent:8,16,36,36"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Bar Chart",
+                "frametrail:attributes": {
+                    "chartType": "bars",
+                    "data": "2022: 40\n2023: 65\n2024: 90",
+                    "unit": "",
+                    "color": "#4cc3ff",
+                    "highlight": 0,
+                    "showValues": true,
+                    "duration": 1500,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,64&xywh=percent:56,16,36,36"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Bar Chart: Without Values, Highlight on 2023",
+                "frametrail:attributes": {
+                    "chartType": "bars",
+                    "data": "Q1: 12,5\nQ2: 19\nQ3: 33,25\nQ4: 41",
+                    "unit": "%",
+                    "color": "#2fa37a",
+                    "highlight": 1,
+                    "showValues": false,
+                    "duration": 1500,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=66,76&xywh=percent:8,16,40,32"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Line Chart",
+                "frametrail:attributes": {
+                    "chartType": "line",
+                    "data": "Jan: 12\nFeb: 19\nMar: 15\nApr: 28\nMay: 33",
+                    "unit": "",
+                    "color": "#4cc3ff",
+                    "highlight": 0,
+                    "showValues": true,
+                    "duration": 1800,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=66,76&xywh=percent:56,16,40,32"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Line Chart: Values Only, No Highlight",
+                "frametrail:attributes": {
+                    "chartType": "line",
+                    "data": "3\n8\n5\n13\n21\n17\n34",
+                    "unit": "",
+                    "color": "#e0a53a",
+                    "highlight": -1,
+                    "showValues": true,
+                    "duration": 1800,
+                    "textColor": "#000000"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=78,88&xywh=percent:8,16,26,40"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Donut Chart",
+                "frametrail:attributes": {
+                    "chartType": "donut",
+                    "data": "A: 55\nB: 30\nC: 15",
+                    "unit": "%",
+                    "color": "#4cc3ff",
+                    "highlight": 0,
+                    "showValues": true,
+                    "duration": 1500,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=78,88&xywh=percent:56,16,26,40"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Donut Chart: Four Parts in Theme Colours",
+                "frametrail:attributes": {
+                    "chartType": "donut",
+                    "data": "Blender: 40\nKrita: 25\nInkscape: 20\nGIMP: 15",
+                    "unit": "%",
+                    "color": "theme:accent",
+                    "highlight": 2,
+                    "showValues": true,
+                    "duration": 1500,
+                    "textColor": "theme:text"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T09:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=90,100&xywh=percent:8,16,20,34"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Progress Ring",
+                "frametrail:attributes": {
+                    "chartType": "ring",
+                    "data": "72",
+                    "unit": "%",
+                    "color": "#4cc3ff",
+                    "highlight": 0,
+                    "showValues": true,
+                    "duration": 1500,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T09:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=90,100&xywh=percent:56,16,20,34"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Progress Ring: 1,250 of 2,000",
+                "frametrail:attributes": {
+                    "chartType": "ring",
+                    "data": "62.5",
+                    "unit": "%",
+                    "color": "#e05d44",
+                    "highlight": 0,
+                    "showValues": true,
+                    "duration": 3000,
+                    "textColor": "#ffffff"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

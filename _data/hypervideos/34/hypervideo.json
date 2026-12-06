@@ -1,0 +1,334 @@
+{
+    "meta": {
+        "name": "Error States: Broken References",
+        "description": "Data the editor does not make, but an import or a copied folder can hold: an undefined tag, items made from a resource that was deleted, a picture whose file and thumbnail are gone (and that has no licence), a deleted user's annotations, a colour naming a theme colour that does not exist, a jump to a hypervideo that does not exist, a YouTube video that does not exist, subtitles of another video (all after the end), chapters out of order, an annotation running past the end, a ring holding a transcript and a Quiz Results view without a quiz.",
+        "thumb": "1_1793610376_thumb_sample-6m-gray.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795597200000,
+        "lastchanged": 1795858200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "QuizResults",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "showTags": true
+                }
+            ],
+            "areaCircular": [
+                {
+                    "name": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "initClosed": false,
+                    "type": "Transcript",
+                    "contentSize": "medium",
+                    "ringGap": 6,
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "onClickContentItem": "",
+                    "html": "",
+                    "transcriptSource": "",
+                    "showTranscriptSearch": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "description": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "autoSync": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "8",
+            "src": "1_1793610376_sample-6m-gray.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-25T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=5,15&xywh=percent:5,10,40,40"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/jpg",
+                "source": "4_1793870046_image-whose-file-was-removed.jpg",
+                "frametrail:name": "Image Whose File Was Removed",
+                "frametrail:thumb": "4_1793870046_thumb_image-whose-file-was-removed.png",
+                "frametrail:licenseType": null,
+                "frametrail:licenseAttribution": null,
+                "frametrail:resourceId": "86",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-25T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,35&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "youtube",
+                "format": "text/html",
+                "source": "https://www.youtube.com/embed/AAAAAAAAAAA",
+                "frametrail:name": "YouTube Video That Does Not Exist",
+                "frametrail:thumb": "https://img.youtube.com/vi/AAAAAAAAAAA/hqdefault.jpg",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Nobody",
+                "frametrail:resourceId": "87",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-25T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=40,50&xywh=percent:10,40,30,20"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Box in a Theme Colour That Does Not Exist",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;theme:accentt&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "theme:accentt",
+                        "textColor": "theme:background",
+                        "padding": 16
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-25T09:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=55,65&xywh=percent:60,30,20,30"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Jump to Hypervideo 99 (There Is None)",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 5,
+                    "shape": "circle",
+                    "borderRadius": 10,
+                    "action": "jumpToHypervideo",
+                    "actionTarget": "99"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-25T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=70,80&xywh=percent:60,10,30,69.6927"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/gif",
+                "source": "3_1793783082_animation-flag.gif",
+                "frametrail:name": "Made from a Resource That Was Deleted Later",
+                "frametrail:thumb": "3_1793783082_thumb_animation-flag.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+                "frametrail:resourceId": "999",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Chapter 1: First"
+        },
+        {
+            "start": 200,
+            "title": "Chapter 3: Stored Before Chapter 2"
+        },
+        {
+            "start": 100,
+            "title": "Chapter 2: Stored After Chapter 3"
+        }
+    ],
+    "subtitles": [
+        {
+            "src": "de.vtt",
+            "srclang": "de"
+        }
+    ]
+}

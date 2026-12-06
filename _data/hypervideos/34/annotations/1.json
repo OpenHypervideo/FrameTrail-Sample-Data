@@ -1,0 +1,77 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-25T10:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610376_sample-6m-gray.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=90,98"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783270_animation-heu.gif",
+            "frametrail:name": "Annotation Made from a Resource That Was Deleted Later",
+            "frametrail:thumb": "3_1793783270_thumb_animation-heu.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "999",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-25T10:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "no-longer-defined",
+            "important"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610376_sample-6m-gray.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=10,22"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation with a Tag That Is No Longer Defined",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;A eu commodo qui velit lobortis lorem fugiat cupidatat donec.&lt;/p&gt;"
+            }
+        }
+    }
+]

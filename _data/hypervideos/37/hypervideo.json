@@ -1,0 +1,1025 @@
+{
+    "meta": {
+        "name": "Viewer Variables and Conditions",
+        "description": "Viewer variables without any service: a question sets the level and the film plays differently for each answer, texts, notes and captions in variants at the same time and place, a button to answer again. Buttons set the contrast (the CSS follows) and the stars (a counter and a text show them). Built-in values: a greeting by the time of day, the time, a line while a phone is paired. The variables are the library's (hypervideos/_index.json); the level is remembered on this device.",
+        "thumb": "1_1793610188_thumb_sintel-trailer.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795726800000,
+        "lastchanged": 1795987800000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": true,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "Notes",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": true,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "4",
+            "src": "1_1793610188_sintel-trailer.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "/* \"High contrast\": the player carries the viewer variable as data-var-contrast */\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayCard { background: #000 !important; outline: 3px solid #ffe600; }\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayBody,\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayBody span,\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .resourceDetail[data-type=\"counter\"],\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .resourceDetail[data-type=\"counter\"] * { color: #ffe600 !important; }",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Greeting: morning",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good morning!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "now.daypart": "morning"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Greeting: afternoon",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good afternoon!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "now.daypart": "afternoon"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Greeting: evening",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good evening!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "now.daypart": "evening"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Greeting: night",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good night!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "now.daypart": "night"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,9&xywh=percent:55,2.5,42,7"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "The Time Where You Are",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;It is &lt;b data-var=\"now.time\" data-var-format=\"time\"&gt;12:00&lt;/b&gt; where you are.&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,9&xywh=percent:30,18,40,52"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Your Level",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "How do you watch films?",
+                    "answers": [
+                        {
+                            "text": "Just watching",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "level": "basic"
+                            }
+                        },
+                        {
+                            "text": "I make films",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "level": "expert"
+                            }
+                        },
+                        {
+                            "text": "Skip the question",
+                            "correct": false,
+                            "action": ""
+                        }
+                    ]
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true,
+            "frametrail:condition": {
+                "level": null
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,26&xywh=percent:6,58,46,35.3165"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "For Experts",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sintel was made with a development version of Blender 2.5, which the film helped to test.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff",
+                        "background": "rgba(0, 0, 0, 0.55)",
+                        "padding": 14,
+                        "shape": "rounded",
+                        "radius": 8
+                    },
+                    "autoSize": "height",
+                    "title": "For people who make films"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "level": "expert"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,26&xywh=percent:6,58,46,27.5425"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "For Everyone Else",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;A girl crosses the snow, looking for the baby dragon she once saved.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff",
+                        "background": "rgba(0, 0, 0, 0.55)",
+                        "padding": 14,
+                        "shape": "rounded",
+                        "radius": 8
+                    },
+                    "autoSize": "height",
+                    "title": "What happens here"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "level": [
+                    "basic",
+                    null
+                ]
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,52&xywh=percent:55,2.5,42,7"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "Your Level",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;Your level: &lt;b data-var=\"level\"&gt;not chosen&lt;/b&gt;&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,52&xywh=percent:82,15,14,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Change the Level",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "Change level",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "jumpToTime",
+                    "actionTarget": 1.9,
+                    "set": {
+                        "level": null
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "level": {
+                    "not": null
+                }
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,52&xywh=percent:3,2.5,50,7"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "Only While a Phone Is Paired",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;A phone is paired: what it answers counts for the room.&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "paired": "yes"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,52&xywh=percent:4,15,14,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: High Contrast",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "High contrast",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "contrast": "high"
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "contrast": null
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,52&xywh=percent:4,15,14,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Normal Contrast",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "Normal contrast",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "contrast": null
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "contrast": "high"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:6,58,50,7"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "Your Stars",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;Rate the film: you gave it &lt;b data-var=\"stars\"&gt;no&lt;/b&gt; stars.&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:6,68,6.5,9"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: 1 Stars",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "1 ★",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "stars": 1
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:14,68,6.5,9"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: 2 Stars",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "2 ★",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "stars": 2
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:22,68,6.5,9"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: 3 Stars",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "3 ★",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "stars": 3
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:03:06.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:30,68,6.5,9"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: 4 Stars",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "4 ★",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "stars": 4
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:03:13.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:38,68,6.5,9"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: 5 Stars",
+                "frametrail:attributes": {
+                    "color": "#ffffff",
+                    "linkUrl": "",
+                    "borderWidth": 2,
+                    "shape": "rounded",
+                    "borderRadius": 12,
+                    "text": "5 ★",
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
+                    "pulse": false,
+                    "action": "",
+                    "set": {
+                        "stars": 5
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:03:20.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=28,52&xywh=percent:64,56,28,20"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Counter: Your Stars",
+                "frametrail:attributes": {
+                    "from": 0,
+                    "to": 5,
+                    "decimals": 0,
+                    "prefix": "",
+                    "suffix": " ★",
+                    "duration": 1200,
+                    "ease": "power2Out",
+                    "style": "count",
+                    "color": "#ffffff",
+                    "weight": 700,
+                    "align": "center"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false,
+            "frametrail:condition": {
+                "stars": {
+                    "not": null
+                }
+            },
+            "frametrail:bindings": {
+                "to": "stars"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-26T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "CodeSnippet",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "codesnippet",
+                "format": "text/javascript",
+                "value": "hypervideo.openLayoutArea('right');",
+                "frametrail:name": "Snippet for Experts: Open the Notes",
+                "frametrail:thumb": null,
+                "frametrail:resourceId": null,
+                "frametrail:attributes": {}
+            },
+            "frametrail:condition": {
+                "level": "expert"
+            }
+        }
+    ],
+    "subtitles": [
+        {
+            "src": "en.vtt",
+            "srclang": "en"
+        }
+    ]
+}

@@ -1,0 +1,287 @@
+{
+    "meta": {
+        "name": "Content View: Timelines",
+        "description": "A Timelines view in all sizes on every side (no Small at the sides): a row per user at the top and bottom (zoom buttons in the Large ones), a row per type of annotation at the left and right. Annotations by six users.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794301200000,
+        "lastchanged": 1794562200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "Timelines",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "Timelines",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [
+                {
+                    "type": "Timelines",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "type",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "type",
+                    "zoomControls": false
+                }
+            ],
+            "areaRight": [
+                {
+                    "type": "Timelines",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "type",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "type",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "subtitles": []
+}

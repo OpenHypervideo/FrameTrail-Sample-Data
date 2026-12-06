@@ -1,0 +1,68 @@
+{
+    "meta": {
+        "name": "Error: YouTube Video That Does Not Exist",
+        "description": "The video is a YouTube address with an id nobody has: YouTube's player says so, and FrameTrail shows its own error where the video should be.",
+        "thumb": "https://img.youtube.com/vi/AAAAAAAAAAA/hqdefault.jpg",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795683600000,
+        "lastchanged": 1795944600000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "87",
+            "src": "https://www.youtube.com/embed/AAAAAAAAAAA",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "subtitles": []
+}

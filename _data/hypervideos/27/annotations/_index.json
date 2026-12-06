@@ -1,0 +1,14 @@
+{
+    "mainAnnotation": "2",
+    "annotationfiles": {
+        "2": {
+            "name": "Ada",
+            "description": "Ada's annotations",
+            "created": 1795294800,
+            "lastchanged": 1795294800,
+            "hidden": false,
+            "owner": "Ada",
+            "ownerId": 2
+        }
+    }
+}

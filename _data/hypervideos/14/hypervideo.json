@@ -1,0 +1,796 @@
+{
+    "meta": {
+        "name": "Overlays: Embeds",
+        "description": "Embedded players and posts as overlays, two of each kind side by side, 28 seconds each: YouTube, Vimeo, Wistia, Loom, Twitch, SoundCloud, Spotify, CodePen, Figma and Mastodon.",
+        "thumb": "1_1793610329_thumb_sample-6m-blue.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794733200000,
+        "lastchanged": 1794994200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "7",
+            "src": "1_1793610329_sample-6m-blue.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3,31&xywh=percent:3,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "youtube",
+                "format": "text/html",
+                "source": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+                "frametrail:name": "Big Buck Bunny (YouTube)",
+                "frametrail:thumb": "https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "48",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3,31&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "youtube",
+                "format": "text/html",
+                "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+                "frametrail:name": "Sintel (YouTube)",
+                "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "49",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,63&xywh=percent:3,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "vimeo",
+                "format": "text/html",
+                "source": "https://player.vimeo.com/video/1084537",
+                "frametrail:name": "Big Buck Bunny",
+                "frametrail:thumb": "https://i.vimeocdn.com/video/20963649-f02817456fc48e7c317ef4c07ba259cd4b40a3649bd8eb50a4418b59ec3f5af5-d_640?region=us",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "51",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,63&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "vimeo",
+                "format": "text/html",
+                "source": "https://player.vimeo.com/video/1132937",
+                "frametrail:name": "Elephants Dream",
+                "frametrail:thumb": "https://i.vimeocdn.com/video/20972598-57146a4f970c29d11508168f01aadba60db55f8e28b81dd7d4fb69e1b248898f-d_640?region=us",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "52",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T09:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=67,95&xywh=percent:3,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "wistia",
+                "format": "text/html",
+                "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+                "frametrail:name": "Wistia Sample: Make It Clap",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Wistia, Inc.",
+                "frametrail:resourceId": "53",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T09:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=67,95&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "wistia",
+                "format": "text/html",
+                "source": "https://fast.wistia.net/embed/iframe/26sk4lmiix",
+                "frametrail:name": "Wistia Sample: Nice",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Wistia, Inc.",
+                "frametrail:resourceId": "54",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T09:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99,127&xywh=percent:3,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "loom",
+                "format": "text/html",
+                "source": "https://www.loom.com/embed/ae4bdcb7209f4769b5e5e43194a2b76d",
+                "frametrail:name": "Loom Sample: Demo of a Loom Video",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Loom",
+                "frametrail:resourceId": "55",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T09:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99,127&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "loom",
+                "format": "text/html",
+                "source": "https://www.loom.com/embed/c6ecf9b492714bbcb48948f37ac04378",
+                "frametrail:name": "Loom Sample: Website Workshop",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Website Marketing Workshop",
+                "frametrail:resourceId": "56",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T09:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=131,159&xywh=percent:3,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "twitch",
+                "format": "text/html",
+                "source": "https://player.twitch.tv/?channel=nasa&parent=localhost",
+                "frametrail:name": "Twitch Channel: NASA",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "NASA",
+                "frametrail:resourceId": "57",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=131,159&xywh=percent:52,10,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "twitch",
+                "format": "text/html",
+                "source": "https://player.twitch.tv/?channel=blender&parent=localhost",
+                "frametrail:name": "Twitch Channel: Blender",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender",
+                "frametrail:resourceId": "58",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=163,191&xywh=percent:3,28,45,40"
+                }
+            },
+            "body": {
+                "type": "Sound",
+                "frametrail:type": "soundcloud",
+                "format": "text/html",
+                "source": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjanmorgenstern%2Fsintel-01-snow_fight&auto_play=false&show_artwork=true",
+                "frametrail:name": "Snow Fight (Sintel Score, SoundCloud)",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC-BY-NC-ND",
+                "frametrail:licenseAttribution": "Jan Morgenstern",
+                "frametrail:resourceId": "59",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T09:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=163,191&xywh=percent:52,28,45,40"
+                }
+            },
+            "body": {
+                "type": "Sound",
+                "frametrail:type": "soundcloud",
+                "format": "text/html",
+                "source": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjanmorgenstern%2Fexpedition&auto_play=false&show_artwork=true",
+                "frametrail:name": "Expedition (Sintel Score, SoundCloud)",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC-BY-NC-ND",
+                "frametrail:licenseAttribution": "Jan Morgenstern",
+                "frametrail:resourceId": "60",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T09:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=195,223&xywh=percent:3,26,45,44"
+                }
+            },
+            "body": {
+                "type": "Sound",
+                "frametrail:type": "spotify",
+                "format": "text/html",
+                "source": "https://open.spotify.com/episode/1fb57SHxBa3rRqnzdv3aBJ",
+                "frametrail:name": "#69 The Man Behind Blender, Ton Roosendaal",
+                "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be77ea06de49cdafbcc47536a3",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Bad Decisions Podcast",
+                "frametrail:resourceId": "61",
+                "frametrail:attributes": {
+                    "contentType": "episode",
+                    "contentId": "1fb57SHxBa3rRqnzdv3aBJ",
+                    "html": "<iframe style=\"border-radius: 12px\" width=\"624\" height=\"351\" title=\"Spotify Embed: #69 The Man Behind Blender, Ton Roosendaal\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/episode/1fb57SHxBa3rRqnzdv3aBJ/video?utm_source=oembed\"></iframe>"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T09:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=195,223&xywh=percent:52,26,45,44"
+                }
+            },
+            "body": {
+                "type": "Sound",
+                "frametrail:type": "spotify",
+                "format": "text/html",
+                "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+                "frametrail:name": "Denoise: A Podcast about Blender (Spotify)",
+                "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "CG Cookie",
+                "frametrail:resourceId": "62",
+                "frametrail:attributes": {
+                    "contentType": "show",
+                    "contentId": "6nO7PEmXtucnr2wkgOgGD1",
+                    "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T09:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=227,255&xywh=percent:3,6,45,86"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "codepen",
+                "format": "text/html",
+                "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+                "frametrail:name": "CodePen: Big Buck Bunny Video Player",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
+                "frametrail:resourceId": "63",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T09:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=227,255&xywh=percent:52,6,45,86"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "codepen",
+                "format": "text/html",
+                "source": "https://codepen.io/blackjacques/embed/bgamaj?default-tab=result",
+                "frametrail:name": "CodePen: Video Player with Custom Controls",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "blackjacques on CodePen (MIT License)",
+                "frametrail:resourceId": "64",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T09:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=259,287&xywh=percent:3,6,45,86"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "figma",
+                "format": "text/html",
+                "source": "https://www.figma.com/file/2QBFVtXKBTfudbdqBIQ8eW/Open-sources-design-for-developers",
+                "frametrail:name": "Figma: Open Source Design for Developers",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Figma Community",
+                "frametrail:resourceId": "65",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:03:06.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=259,287&xywh=percent:52,6,45,86"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "figma",
+                "format": "text/html",
+                "source": "https://www.figma.com/design/nrPSsILSYjesyc5UHjYYa4",
+                "frametrail:name": "Figma: Embed Kit 2.0 Examples",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Figma Community",
+                "frametrail:resourceId": "66",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T09:03:13.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=291,319&xywh=percent:8,4,36,92"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "mastodon",
+                "format": "text/html",
+                "source": "https://mastodon.social/@Blender/115825586012782892",
+                "frametrail:name": "Mastodon: Happy Birthday, Blender",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+                "frametrail:resourceId": "67",
+                "frametrail:attributes": {
+                    "instance": "mastodon.social"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T09:03:20.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=291,319&xywh=percent:57,4,36,92"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "mastodon",
+                "format": "text/html",
+                "source": "https://mastodon.social/@Blender/117593012436516910",
+                "frametrail:name": "Mastodon: Blender 5.3 Is Out",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+                "frametrail:resourceId": "68",
+                "frametrail:attributes": {
+                    "instance": "mastodon.social"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

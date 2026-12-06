@@ -1,0 +1,80 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-13T22:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "media"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=3,7.5"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782847_animation-chairs.gif",
+            "frametrail:name": "Animation: Chairs (GIF)",
+            "frametrail:thumb": "3_1793782847_thumb_animation-chairs.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "15",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-13T22:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "media"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=30,34.5"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783270_animation-heu.gif",
+            "frametrail:name": "Animation: Hay (GIF)",
+            "frametrail:thumb": "3_1793783270_thumb_animation-heu.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "24",
+            "frametrail:attributes": {}
+        }
+    }
+]

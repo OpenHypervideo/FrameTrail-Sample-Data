@@ -1,0 +1,40 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-27T01:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:condition": {
+            "level": "expert"
+        },
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=12,40"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Production Note",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Production note: the film was made while Blender 2.5 was rewritten, and its artists found and reported the bugs.&lt;/span&gt;&lt;/p&gt;"
+            }
+        }
+    }
+]

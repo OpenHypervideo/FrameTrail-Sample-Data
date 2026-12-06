@@ -1,0 +1,264 @@
+{
+    "meta": {
+        "name": "YouTube Video",
+        "description": "The hypervideo's video is on YouTube (Tears of Steel). The chapter cards have no pictures (a YouTube video has no scrub sprite), so they are text cards. Overlays and annotations as with a video of its own.",
+        "thumb": "https://img.youtube.com/vi/R6MlUcmOul8/hqdefault.jpg",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795165200000,
+        "lastchanged": 1795426200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "Chapters",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "50",
+            "src": "https://www.youtube.com/embed/R6MlUcmOul8",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-20T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "https://www.youtube.com/embed/R6MlUcmOul8",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3,11&xywh=percent:62,6,34,41.0865"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Notification: A YouTube Video",
+                "frametrail:attributes": {
+                    "title": "A YouTube video",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Overlays lie over the YouTube player as over any video.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "titleColor": "theme:accent",
+                        "padding": 22,
+                        "radius": 16,
+                        "shadow": true
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromTop",
+                            "duration": 600,
+                            "ease": "springQuick"
+                        },
+                        "out": {
+                            "preset": "slideToTop"
+                        }
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-20T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "https://www.youtube.com/embed/R6MlUcmOul8",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=60,70&xywh=percent:40,30,20,30"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Jump to 5:00",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 5,
+                    "shape": "circle",
+                    "borderRadius": 10,
+                    "action": "jumpToTime",
+                    "actionTarget": 300
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-20T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "https://www.youtube.com/embed/R6MlUcmOul8",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=120,135&xywh=percent:55,8,42,84"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://en.wikipedia.org/wiki/Sintel",
+                "frametrail:name": "Sintel",
+                "frametrail:thumb": "3_1793784351_thumb_sintel.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia contributors",
+                "frametrail:resourceId": "74",
+                "frametrail:attributes": {
+                    "extract": "Sintel is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for Pepper&Carrot, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.",
+                    "extract_html": "<p><i><b>Sintel</b></i> is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for <i>Pepper&amp;Carrot</i>, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.</p>",
+                    "description": "2010 film",
+                    "articleUrl": "https://en.wikipedia.org/wiki/Sintel",
+                    "wikiLang": "en",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Chapter 1: Luctus Risus",
+            "description": "Nullam est in amet tellus laboris esse"
+        },
+        {
+            "start": 120,
+            "title": "Chapter 2: Etiam Magna",
+            "description": "Anim aute donec dolor a et et"
+        },
+        {
+            "start": 240,
+            "title": "Chapter 3: Veniam Nec",
+            "description": "Non est elit in eros et fermentum"
+        },
+        {
+            "start": 360,
+            "title": "Chapter 4: Ea Elit"
+        },
+        {
+            "start": 480,
+            "title": "Chapter 5: Commodo Turpis"
+        },
+        {
+            "start": 600,
+            "title": "Chapter 6: Quis Nullam"
+        }
+    ],
+    "subtitles": []
+}

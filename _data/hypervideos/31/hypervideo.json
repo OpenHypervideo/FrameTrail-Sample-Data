@@ -1,0 +1,195 @@
+{
+    "meta": {
+        "name": "Layout: Areas That Open With Their Annotations",
+        "description": "The bottom area opens only while one of its annotations (tag Important) is active, the right one too (tag Background), staying open between annotations up to 10 seconds apart, with a tab that has no such option; one annotation pauses the video at its start. The chapters at the left start closed; the small view at the top is hidden while a phone is paired.",
+        "thumb": "1_1793610329_thumb_sample-6m-blue.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795467600000,
+        "lastchanged": 1795728600000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "hideWhenPaired": true
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "TimedContent",
+                    "name": "Important",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [
+                            "important"
+                        ],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "openWhenActive": true
+                }
+            ],
+            "areaLeft": [
+                {
+                    "type": "Chapters",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": true,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "Always There",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "TimedContent",
+                    "name": "Background",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [
+                            "background"
+                        ],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "openWhenActive": true,
+                    "openGap": 10
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "7",
+            "src": "1_1793610329_sample-6m-blue.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Chapter 1: Luctus Risus",
+            "description": "Nullam est in amet tellus laboris esse"
+        },
+        {
+            "start": 85,
+            "title": "Chapter 2: Etiam Magna",
+            "description": "Anim aute donec dolor a et et"
+        },
+        {
+            "start": 170,
+            "title": "Chapter 3: Veniam Nec"
+        },
+        {
+            "start": 255,
+            "title": "Chapter 4: Ea Elit"
+        }
+    ],
+    "subtitles": []
+}

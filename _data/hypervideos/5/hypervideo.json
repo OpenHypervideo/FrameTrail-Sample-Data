@@ -1,0 +1,337 @@
+{
+    "meta": {
+        "name": "Content View: Chapters (Cards)",
+        "description": "A Chapters view as cards in all sizes on every side (no Small at the sides), with pictures from the video's scrub sprite. Ten chapters, seven with a second line, one with a very long title; the bottom Medium view hides the start times.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794344400000,
+        "lastchanged": 1794605400000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "Chapters",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "Chapters",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "showChapterTime": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [
+                {
+                    "type": "Chapters",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaRight": [
+                {
+                    "type": "Chapters",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Chapter 1: Luctus Risus",
+            "description": "Nullam est in amet tellus laboris esse"
+        },
+        {
+            "start": 59.7,
+            "title": "Chapter 2: Etiam Magna",
+            "description": "Anim aute donec dolor a et et"
+        },
+        {
+            "start": 119.3,
+            "title": "Chapter 3: Veniam Nec",
+            "description": "Non est elit in eros et fermentum"
+        },
+        {
+            "start": 179,
+            "title": "Chapter 4: Ea Elit",
+            "description": "Mauris exercitation varius consequat a lacus cupidatat"
+        },
+        {
+            "start": 238.6,
+            "title": "Chapter 5: A Chapter with a Very Long Title Eiusmod Maecenas Qui Fermentum Et Consequat Est Anim In",
+            "description": "Sint exercitation est elit sed est sint"
+        },
+        {
+            "start": 298.3,
+            "title": "Chapter 6: Quis Nullam",
+            "description": "Duis ipsum elit eu ad tempor risus"
+        },
+        {
+            "start": 357.9,
+            "title": "Chapter 7: Mauris Tellus",
+            "description": "Non incididunt euismod reprehenderit consequat sit tempor"
+        },
+        {
+            "start": 417.6,
+            "title": "Chapter 8: Consequat Dolor"
+        },
+        {
+            "start": 477.2,
+            "title": "Chapter 9: Duis Qui"
+        },
+        {
+            "start": 536.9,
+            "title": "Chapter 10: Deserunt Varius"
+        }
+    ],
+    "subtitles": []
+}

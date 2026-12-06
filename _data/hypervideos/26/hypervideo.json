@@ -1,0 +1,329 @@
+{
+    "meta": {
+        "name": "Events and Code",
+        "description": "Made by Cleo (an admin). The hypervideo's events (onReady, onPlay, onPause, onEnded), code snippets at 5, 12 and 20 seconds, overlays' events (onStart, onEnd, onClick) and the click code of the bottom view all write into the event log at the left; one snippet closes the bottom area, another opens it again. Also deprecated CSS of the hypervideo (it frames the log).",
+        "thumb": "1_1793610094_thumb_big-buck-bunny-trailer.png",
+        "creator": "Cleo",
+        "creatorId": "4",
+        "created": 1795251600000,
+        "lastchanged": 1795512600000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'Clicked in the bottom view: ' + this.data.name; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [
+                {
+                    "type": "CustomHTML",
+                    "name": "Event Log",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "<h3>Event log</h3>\n<p>What the code of this hypervideo has done:</p>\n<ol class=\"sample-event-log\"></ol>",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-tasks",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "2",
+            "src": "1_1793610094_big-buck-bunny-trailer.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onReady: the hypervideo is ready'; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+        "onPlay": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onPlay at ' + hypervideo.currentTime.toFixed(1) + ' s'; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+        "onPause": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onPause at ' + hypervideo.currentTime.toFixed(1) + ' s'; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+        "onEnded": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onEnded: the video has ended'; l.appendChild(li); l.scrollTop = l.scrollHeight; } hypervideo.openLayoutArea('left');"
+    },
+    "customCSS": ".sample-event-log { max-height: 60vh; overflow: auto; font-family: monospace; font-size: 13px; border-left: 3px solid #e0a53a; padding-left: 2em; }",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,10&xywh=percent:6,8,24,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Click Me (onClick)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Click me&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    }
+                }
+            },
+            "frametrail:events": {
+                "onClick": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onClick of the overlay \"' + this.data.name + '\"'; l.appendChild(li); l.scrollTop = l.scrollHeight; } hypervideo.pause();"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=14,22&xywh=percent:60,10,30,28.4152"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble with onStart and onEnd",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;My start and end are logged.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "downLeft",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {
+                "onStart": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onStart of the speech bubble'; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+                "onEnd": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'onEnd of the speech bubble'; l.appendChild(li); l.scrollTop = l.scrollHeight; }"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,30&xywh=percent:40,30,20,30"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Code Instead of an Action",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 5,
+                    "shape": "circle",
+                    "borderRadius": 10
+                }
+            },
+            "frametrail:events": {
+                "onClick": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'Hotspot clicked: back to 0:00'; l.appendChild(li); l.scrollTop = l.scrollHeight; } hypervideo.currentTime = 0;"
+            },
+            "frametrail:pause": false
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "CodeSnippet",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "codesnippet",
+                "format": "text/javascript",
+                "value": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'Code snippet at 5 s'; l.appendChild(li); l.scrollTop = l.scrollHeight; }",
+                "frametrail:name": "Snippet at 5 s",
+                "frametrail:thumb": null,
+                "frametrail:resourceId": null,
+                "frametrail:attributes": {}
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "CodeSnippet",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "codesnippet",
+                "format": "text/javascript",
+                "value": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'Code snippet at 12 s: the bottom area closes'; l.appendChild(li); l.scrollTop = l.scrollHeight; } hypervideo.closeLayoutArea('bottom');",
+                "frametrail:name": "Snippet at 12 s: Close the Bottom Area",
+                "frametrail:thumb": null,
+                "frametrail:resourceId": null,
+                "frametrail:attributes": {}
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-21T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "CodeSnippet",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610094_big-buck-bunny-trailer.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "codesnippet",
+                "format": "text/javascript",
+                "value": "var l = document.querySelector('.sample-event-log'); if (l) { var li = document.createElement('li'); li.textContent = 'Code snippet at 20 s: the bottom area opens'; l.appendChild(li); l.scrollTop = l.scrollHeight; } hypervideo.openLayoutArea('bottom');",
+                "frametrail:name": "Snippet at 20 s: Open the Bottom Area",
+                "frametrail:thumb": null,
+                "frametrail:resourceId": null,
+                "frametrail:attributes": {}
+            }
+        }
+    ],
+    "subtitles": []
+}

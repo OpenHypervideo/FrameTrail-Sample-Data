@@ -1,0 +1,45 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-23T01:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "tempelhofer-feld"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=20,27.2"
+            }
+        },
+        "body": {
+            "type": "Dataset",
+            "frametrail:type": "location",
+            "format": "application/x-frametrail-location",
+            "source": "",
+            "frametrail:name": "Tempelhofer Feld, Berlin",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+            "frametrail:resourceId": "83",
+            "frametrail:attributes": {
+                "lat": "52.4731",
+                "lon": "13.4018",
+                "zoom": 15,
+                "boundingBox": []
+            }
+        }
+    }
+]

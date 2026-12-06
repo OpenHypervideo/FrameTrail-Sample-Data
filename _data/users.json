@@ -1,0 +1,85 @@
+{
+    "user-increment": 9,
+    "user": {
+        "1": {
+            "name": "demo test",
+            "mail": "demo@frametrail.org",
+            "registrationDate": 1773147036,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "admin",
+            "active": 1,
+            "lastLogin": 1796202826,
+            "color": "597081"
+        },
+        "2": {
+            "name": "Ada",
+            "mail": "ada@example.org",
+            "registrationDate": 1792920026,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 1,
+            "lastLogin": "",
+            "color": "339966"
+        },
+        "3": {
+            "name": "Ben",
+            "mail": "ben@example.org",
+            "registrationDate": 1793007039,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 1,
+            "lastLogin": "",
+            "color": "16a09c"
+        },
+        "4": {
+            "name": "Cleo",
+            "mail": "cleo@example.org",
+            "registrationDate": 1793094052,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "admin",
+            "active": 1,
+            "lastLogin": "",
+            "color": "cd4436"
+        },
+        "5": {
+            "name": "Dan",
+            "mail": "dan@example.org",
+            "registrationDate": 1793181065,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 1,
+            "lastLogin": "",
+            "color": "0073a6"
+        },
+        "6": {
+            "name": "Eve",
+            "mail": "eve@example.org",
+            "registrationDate": 1793268078,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 0,
+            "lastLogin": "",
+            "color": "8b5180"
+        },
+        "7": {
+            "name": "Finn",
+            "mail": "finn@example.org",
+            "registrationDate": 1793355091,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 1,
+            "lastLogin": "",
+            "color": "999933"
+        },
+        "8": {
+            "name": "Gus",
+            "mail": "gus@example.org",
+            "registrationDate": 1793442104,
+            "passwd": "$2y$10$V6dExSVssxEu0FPDhdTZfeOwFU7p658AqYjwmkIhauogFi6Ko0nBC",
+            "role": "user",
+            "active": 1,
+            "lastLogin": "",
+            "color": "CC3399"
+        }
+    }
+}

@@ -1,0 +1,371 @@
+{
+    "meta": {
+        "name": "Without Video (Timeline Only)",
+        "description": "No video: an empty timeline of two minutes (a duration instead of a video), and no thumbnail. Its overlays bring the moving pictures: sample videos synchronised with the timeline (their timecode runs along), side by side and one in a corner. Texts, annotations and chapters as anywhere else.",
+        "thumb": null,
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795122000000,
+        "lastchanged": 1795383000000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": null,
+            "src": null,
+            "duration": 120,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:15,30,70,27.121"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Title: An Empty Timeline",
+                "frametrail:attributes": {
+                    "text": "&lt;p class=\"ql-align-center\"&gt;&lt;span style=\"font-size: 40px;\"&gt;An empty timeline of two minutes&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn"
+                        },
+                        "out": {
+                            "preset": "fadeOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8,27.5&xywh=percent:3,14,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610282_sample-20s-red.mp4",
+                "frametrail:name": "Synchronised: Sample Video, 20 Seconds, Red",
+                "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "6",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-19T21:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8,27.5&xywh=percent:52,14,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610235_sample-20s-green.mp4",
+                "frametrail:name": "Synchronised: Sample Video, 20 Seconds, Green",
+                "frametrail:thumb": "1_1793610235_thumb_sample-20s-green.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-19T21:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30,36&xywh=percent:36,8,28,28.4548"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble: The Videos Follow the Timeline",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pause or seek: the videos follow.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "downLeft",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T21:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=38,98&xywh=percent:10,6,80,80"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "frametrail:name": "Synchronised: Sample Video, 6 Minutes, Orange",
+                "frametrail:thumb": "1_1793610470_thumb_sample-6m-orange.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "10",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-19T21:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=100,110&xywh=percent:62,60,34,34"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610047_big-buck-bunny-10s.mp4",
+                "frametrail:name": "Synchronised: Big Buck Bunny, 10 Seconds",
+                "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+                "frametrail:resourceId": "1",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-19T21:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=100,118&xywh=percent:4,70,45,18"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+                "frametrail:name": "Synchronised Sound: Rain on Tempelhofer Feld",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+                "frametrail:resourceId": "41",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Title"
+        },
+        {
+            "start": 8,
+            "title": "Two Short Videos"
+        },
+        {
+            "start": 38,
+            "title": "A Long Video"
+        },
+        {
+            "start": 100,
+            "title": "A Clip and a Sound"
+        }
+    ],
+    "subtitles": []
+}

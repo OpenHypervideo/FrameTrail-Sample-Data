@@ -1,0 +1,57 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ben",
+            "type": "Person",
+            "id": "3"
+        },
+        "created": "2026-11-12T00:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:pause": true,
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610517_sample-6m-purple.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=290.2,300.2"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "quiz",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Quiz Annotation: Several Correct Answers",
+            "frametrail:attributes": {
+                "questionType": "multiSelect",
+                "question": "Quiz in an Annotation: Which Are Open Movies? (Several Correct Answers)",
+                "answers": [
+                    {
+                        "text": "Correct Answer: Big Buck Bunny",
+                        "correct": true
+                    },
+                    {
+                        "text": "Another correct answer: Sintel",
+                        "correct": true
+                    },
+                    {
+                        "text": "Wrong Answer: Tempelhofer Feld",
+                        "correct": false
+                    }
+                ],
+                "onAnswered": {
+                    "action": "",
+                    "feedback": "Big Buck Bunny and Sintel are open movies; Tempelhofer Feld is a park."
+                }
+            }
+        }
+    }
+]

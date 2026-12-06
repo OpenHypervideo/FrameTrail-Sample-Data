@@ -1,0 +1,96 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-20T11:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "media",
+            "tempelhofer-feld"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://www.youtube.com/embed/R6MlUcmOul8",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=72,84"
+            }
+        },
+        "body": {
+            "frametrail:type": "audio",
+            "source": "3_1793784022_tempelhof-atmo-day.mp3",
+            "frametrail:name": "Tempelhofer Feld: Atmosphere, Day",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "40",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-20T11:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "question"
+        ],
+        "frametrail:pause": true,
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://www.youtube.com/embed/R6MlUcmOul8",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=422,434"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "quiz",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Quiz Annotation: Several Correct Answers",
+            "frametrail:attributes": {
+                "questionType": "multiSelect",
+                "question": "Quiz in an Annotation: Which Are Open Movies? (Several Correct Answers)",
+                "answers": [
+                    {
+                        "text": "Correct Answer: Big Buck Bunny",
+                        "correct": true
+                    },
+                    {
+                        "text": "Another correct answer: Sintel",
+                        "correct": true
+                    },
+                    {
+                        "text": "Wrong Answer: Tempelhofer Feld",
+                        "correct": false
+                    }
+                ],
+                "onAnswered": {
+                    "action": "",
+                    "feedback": "Big Buck Bunny and Sintel are open movies; Tempelhofer Feld is a park."
+                }
+            }
+        }
+    }
+]

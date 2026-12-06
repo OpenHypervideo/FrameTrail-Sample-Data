@@ -1,0 +1,812 @@
+{
+    "meta": {
+        "name": "Content View: Quiz Results (Rows by Questions)",
+        "description": "A Quiz Results view in all three sizes on every side, a row per question (quizRows: questions). The top views have a \"Start again\" button, the bottom ones keep the results on this device, the left ones show no score, the right ones no legend.",
+        "thumb": "1_1793610517_thumb_sample-6m-purple.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794474000000,
+        "lastchanged": 1794735000000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "QuizResults",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizRestart": true
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizRestart": true
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizRestart": true
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "QuizResults",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "rememberQuizResults": true
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "rememberQuizResults": true
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "rememberQuizResults": true
+                }
+            ],
+            "areaLeft": [
+                {
+                    "type": "QuizResults",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizScore": false
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizScore": false
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizScore": false
+                }
+            ],
+            "areaRight": [
+                {
+                    "type": "QuizResults",
+                    "name": "Large",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizLegend": false
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Medium",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizLegend": false
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Small",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "quizRows": "questions",
+                    "showQuizLegend": false
+                }
+            ],
+            "areaCompanion": [
+                {
+                    "type": "TimedContent",
+                    "name": "Quiz Annotations",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "11",
+            "src": "1_1793610517_sample-6m-purple.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4,14&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Multiple Choice",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Example Question: Multiple Choice (One Correct Answer)",
+                    "answers": [
+                        {
+                            "text": "Correct Answer",
+                            "correct": true,
+                            "action": "",
+                            "feedback": "Right! The video plays on."
+                        },
+                        {
+                            "text": "Wrong Answer",
+                            "correct": false,
+                            "action": "jumpToTime",
+                            "actionTarget": 0,
+                            "feedback": "Not quite: watch this part again."
+                        },
+                        {
+                            "text": "Another Wrong Answer",
+                            "correct": false,
+                            "action": "pause",
+                            "feedback": "Not quite. The video stays paused until you play it."
+                        }
+                    ]
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35.8,45.8&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Several Correct Answers",
+                "frametrail:attributes": {
+                    "questionType": "multiSelect",
+                    "question": "Example Question: Several Correct Answers (Choose All That Apply)",
+                    "answers": [
+                        {
+                            "text": "Correct Answer",
+                            "correct": true
+                        },
+                        {
+                            "text": "Wrong Answer",
+                            "correct": false
+                        },
+                        {
+                            "text": "Another correct answer",
+                            "correct": true
+                        },
+                        {
+                            "text": "Another Wrong Answer",
+                            "correct": false
+                        }
+                    ],
+                    "onAnswered": {
+                        "action": "",
+                        "feedback": "Two of the four answers were correct."
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=67.6,77.6&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Free Text",
+                "frametrail:attributes": {
+                    "questionType": "freeText",
+                    "question": "Example Question: Free Text (What Would You Call This Scene?)",
+                    "onAnswered": {
+                        "action": "pause",
+                        "feedback": "Thank you for your answer. Press play to go on."
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99.4,109.4&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Rating (5)",
+                "frametrail:attributes": {
+                    "questionType": "rating",
+                    "question": "Example Question: Rating (Scale of 5)",
+                    "ratingScale": 5,
+                    "onAnswered": {
+                        "action": ""
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=131.2,141.2&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Rating (10) with Countdown",
+                "frametrail:attributes": {
+                    "questionType": "rating",
+                    "question": "Example Question: Rating (Scale of 10, Countdown of 20 Seconds)",
+                    "ratingScale": 10,
+                    "onAnswered": {
+                        "action": "",
+                        "feedback": "Thanks for rating."
+                    },
+                    "countdown": 20
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=163,173&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Rating (2)",
+                "frametrail:attributes": {
+                    "questionType": "rating",
+                    "question": "Example Question: Rating (Scale of 2)",
+                    "ratingScale": 2,
+                    "onAnswered": {
+                        "action": ""
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=194.8,204.8&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Poll with a Default Answer",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Example Poll: No Correct Answer, a Default Answer and a Countdown of 15 Seconds",
+                    "answers": [
+                        {
+                            "text": "Answer That Opens a Link",
+                            "correct": false,
+                            "action": "openUrl",
+                            "actionTarget": "https://studio.blender.org/films/",
+                            "feedback": "Here is a link to the open movies."
+                        },
+                        {
+                            "text": "Default Answer (Chosen When Nobody Answers)",
+                            "correct": false,
+                            "action": "",
+                            "default": true
+                        },
+                        {
+                            "text": "Answer That Jumps to Another Hypervideo",
+                            "correct": false,
+                            "action": "jumpToHypervideo",
+                            "actionTarget": "22",
+                            "actionTargetTime": 70
+                        }
+                    ],
+                    "countdown": 15
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-12T09:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610517_sample-6m-purple.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=226.6,236.6&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Answers That Jump",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Example Question: Answers That Jump",
+                    "answers": [
+                        {
+                            "text": "Correct Answer",
+                            "correct": true,
+                            "action": "jumpToHypervideo",
+                            "actionTarget": "22",
+                            "actionTargetTime": 70,
+                            "feedback": "Correct: on to another hypervideo."
+                        },
+                        {
+                            "text": "Wrong Answer",
+                            "correct": false,
+                            "action": "jumpToTime",
+                            "actionTarget": 211.6,
+                            "feedback": "Wrong: back a little."
+                        },
+                        {
+                            "text": "Another Wrong Answer",
+                            "correct": false,
+                            "action": "openUrl",
+                            "actionTarget": "#hypervideo=21",
+                            "feedback": "Wrong: the quiz starts again."
+                        }
+                    ]
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Multiple Choice and Several Answers"
+        },
+        {
+            "start": 65.6,
+            "title": "Free Text and Ratings"
+        },
+        {
+            "start": 192.8,
+            "title": "Polls and Jumps"
+        },
+        {
+            "start": 256.4,
+            "title": "Quizzes in Annotations"
+        },
+        {
+            "start": 330,
+            "title": "The End"
+        }
+    ],
+    "subtitles": []
+}

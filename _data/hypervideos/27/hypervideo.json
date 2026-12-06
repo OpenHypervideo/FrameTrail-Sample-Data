@@ -1,0 +1,127 @@
+{
+    "meta": {
+        "name": "Autoplay and Jumps: Part 1",
+        "description": "Made by Ada (no admin). It plays by itself when another hypervideo jumps here (autoplay); a hotspot jumps to Part 2, and so does the end of the video (onEnded). The instance fades between hypervideos (hypervideoTransition: fade).",
+        "thumb": "1_1793610235_thumb_sample-20s-green.png",
+        "creator": "Ada",
+        "creatorId": "2",
+        "created": 1795294800000,
+        "lastchanged": 1795555800000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "autoplay": true,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "5",
+            "src": "1_1793610235_sample-20s-green.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": "window.location.hash = 'hypervideo=28';"
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-21T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610235_sample-20s-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,4.5&xywh=percent:10,10,80,16.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part 1",
+                "frametrail:attributes": {
+                    "text": "&lt;p class=\"ql-align-center\"&gt;&lt;span style=\"font-size: 50px;\"&gt;Part 1&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-21T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610235_sample-20s-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=5,15&xywh=percent:38,30,24,36"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: To Part 2 at 0:05",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 5,
+                    "shape": "circle",
+                    "borderRadius": 10,
+                    "text": "To Part 2",
+                    "action": "jumpToHypervideo",
+                    "actionTarget": "28",
+                    "actionTargetTime": 5
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": false
+        }
+    ],
+    "subtitles": []
+}

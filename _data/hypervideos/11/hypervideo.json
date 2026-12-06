@@ -1,0 +1,72 @@
+{
+    "meta": {
+        "name": "Layout Area: Ring (Round Items, Gap 30)",
+        "description": "The ring with small round items (itemShape: circle) and a gap of 30 px, placed by their time like a clock. It opens only while one of its annotations is active (openWhenActive): two groups of four animations, closed between them.",
+        "thumb": "1_1793610188_thumb_sintel-trailer.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794603600000,
+        "lastchanged": 1794864600000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": [],
+            "areaCircular": [
+                {
+                    "name": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "initClosed": false,
+                    "type": "TimedContent",
+                    "contentSize": "small",
+                    "ringGap": 30,
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "onClickContentItem": "",
+                    "html": "",
+                    "transcriptSource": "",
+                    "showTranscriptSearch": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "description": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "autoSync": false,
+                    "itemShape": "circle",
+                    "openWhenActive": true
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "4",
+            "src": "1_1793610188_sintel-trailer.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "subtitles": []
+}

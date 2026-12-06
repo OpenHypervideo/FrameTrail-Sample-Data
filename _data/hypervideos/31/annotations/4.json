@@ -1,0 +1,48 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-24T01:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "background"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=260,272"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://de.wikipedia.org/wiki/Tempelhofer_Feld",
+            "frametrail:name": "Tempelhofer Feld",
+            "frametrail:thumb": "3_1793784445_thumb_tempelhofer-feld.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Wikipedia-Autoren",
+            "frametrail:resourceId": "76",
+            "frametrail:attributes": {
+                "extract": "Das Tempelhofer Feld ist seit 2010 ein als Park und Freizeitfläche genutztes Gelände in Berlin. Das über 350 Hektar große Feld umfasst die unbebaute Fläche zwischen dem Volkspark Hasenheide und der Ringbahn. Es liegt auf der Hochfläche des Teltow südlich des Berliner Zentrums.",
+                "extract_html": "<p>Das <b>Tempelhofer Feld</b> ist seit 2010 ein als Park und Freizeitfläche genutztes Gelände in Berlin. Das über 350 Hektar große Feld umfasst die unbebaute Fläche zwischen dem Volkspark Hasenheide und der Ringbahn. Es liegt auf der Hochfläche des Teltow südlich des Berliner Zentrums.</p>",
+                "description": "öffentlicher Park und Freizeitfläche in Berlin",
+                "articleUrl": "https://de.wikipedia.org/wiki/Tempelhofer_Feld",
+                "wikiLang": "de",
+                "dir": "ltr"
+            }
+        }
+    }
+]

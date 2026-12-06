@@ -1,0 +1,2330 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-22"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=4.4,9.8"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/png",
+            "source": "2_1793696447_big-buck-bunny-rodents.png",
+            "frametrail:name": "Annotation 4: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد pharetra in aliqua consequat ea consectetur congue ad in quam occaecat mi lobortis varius",
+            "frametrail:thumb": "2_1793696447_thumb_big-buck-bunny-rodents.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "13",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-31",
+            "volume-tag-04"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=14.6,20.7"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+            "frametrail:name": "Annotation 11: etiam officia curabitur mollit ligula tellus etiam a tempor magna ac eu donec velit ac dolore sed tempor lorem ea euismod in felis elit fermentum laboris nibh",
+            "frametrail:thumb": "3_1793784492_thumb_--.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "مساهمو ويكيبيديا",
+            "frametrail:resourceId": "77",
+            "frametrail:attributes": {
+                "extract": "بیگ باک باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام برنامج الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.",
+                "extract_html": "<p><b>بیگ باک باني</b> هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام <span class=\"mw-disambig\">برنامج</span> الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.</p>",
+                "description": "",
+                "articleUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                "wikiLang": "ar",
+                "dir": "rtl"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:21.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-40",
+            "volume-tag-13",
+            "volume-tag-26"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=24.8,33.1"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "wistia",
+            "format": "text/html",
+            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:name": "Annotation 18: 🎬 turpis proident quis duis vulputate est ipsum consequat dolor nullam elit nostrud 🐰 🐉 mi turpis consequat et est amet in veniam excepteur elit ✨",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Wistia, Inc.",
+            "frametrail:resourceId": "53",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:28.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-09"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=35.1,38.4"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 25: officia id commodo tempor sint curabitur sapien dolor odio est turpis nisi et in voluptate adipiscing magna est ad commodo ligula dolor risus eu lacus",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Pretium eiusmod id id euismod mollit pariatur elit mi nulla commodo labore ligula lobortis ut veniam nullam aliqua consequat minim.&lt;/p&gt;",
+                "title": "Annotation 25: officia id commodo tempor sint curabitur sapien dolor odio est tu"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:35.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-18",
+            "volume-tag-31"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=45.3,49"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+            "frametrail:name": "Annotation 32: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx veniam eu laboris tempor eiusmod est duis minim tempor risus",
+            "frametrail:thumb": "3_1793784304_thumb_big-buck-bunny.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Wikipedia contributors",
+            "frametrail:resourceId": "73",
+            "frametrail:attributes": {
+                "extract": "Big Buck Bunny is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+                "extract_html": "<p><i><b>Big Buck Bunny</b></i> is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, <i>Elephants Dream</i>, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.</p>",
+                "description": "2008 animated comedy short film",
+                "articleUrl": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                "wikiLang": "en",
+                "dir": "ltr"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:42.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-27",
+            "volume-tag-40",
+            "volume-tag-13"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=55.5,59.8"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "loom",
+            "format": "text/html",
+            "source": "https://www.loom.com/embed/ae4bdcb7209f4769b5e5e43194a2b76d",
+            "frametrail:name": "Annotation 39: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد integer euismod dolore in lacus sapien duis vehicula ullamco non fugiat tempor sit commodo",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Loom",
+            "frametrail:resourceId": "55",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:49.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-36"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=65.8,74.6"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782988_animation-dancer.gif",
+            "frametrail:name": "Annotation 46: veniam est risus officia laborum duis occaecat consequat amet dolor vulputate tellus elit enim et tincidunt irure laborum mollit nullam risus tellus ipsum ad elit elit nulla risus euismod in tempor mi tempor risus mi nisi",
+            "frametrail:thumb": "3_1793782988_thumb_animation-dancer.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "18",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:01:56.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-05",
+            "volume-tag-18"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=76,84.1"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 53: 🎬 nec enim dolore id congue aliquip maecenas sed eiusmod qui lacus ut 🐰 🐉 aliquip euismod irure et aliquip et ipsum culpa a mollit ✨",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Gravida fugiat fermentum in ex congue veniam nulla varius donec eu felis reprehenderit est culpa exercitation proident excepteur vulputate integer.&lt;/p&gt;",
+                "title": "Annotation 53: 🎬 nec enim dolore id congue aliquip maecenas sed eiusmod qui lac"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:03.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-14",
+            "volume-tag-27",
+            "volume-tag-40"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=86.2,91.3"
+            }
+        },
+        "body": {
+            "type": "Sound",
+            "frametrail:type": "spotify",
+            "format": "text/html",
+            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:name": "Annotation 60: tincidunt veniam excepteur sed tempor dolor exercitation in deserunt sollicitudin est ut dolore voluptate exercitation donec laborum in eros commodo a eros est proident",
+            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "CG Cookie",
+            "frametrail:resourceId": "62",
+            "frametrail:attributes": {
+                "contentType": "show",
+                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
+                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:10.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-23"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=96.4,102"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782847_animation-chairs.gif",
+            "frametrail:name": "Annotation 67: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx varius magna vehicula bibendum fermentum ut ac aute et pharetra",
+            "frametrail:thumb": "3_1793782847_thumb_animation-chairs.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "15",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:17.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-32",
+            "volume-tag-05"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=106.7,113.3"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "youtube",
+            "format": "text/html",
+            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:name": "Annotation 74: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد bibendum integer luctus ipsum culpa pretium sunt in mauris duis lacus tellus anim dolore",
+            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "49",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:24.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-01",
+            "volume-tag-14",
+            "volume-tag-27"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=116.9,124.10000000000001"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 81: lobortis fugiat duis laboris lorem congue veniam labore risus laborum culpa tellus eu duis cupidatat excepteur esse dolor lorem aliqua risus eu velit reprehenderit sunt",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Occaecat donec velit ligula do integer nibh commodo a a magna ac velit cupidatat eu nulla a culpa irure ullamcorper.&lt;/p&gt;",
+                "title": "Annotation 81: lobortis fugiat duis laboris lorem congue veniam labore risus lab"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:31.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-10"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=127.1,132.7"
+            }
+        },
+        "body": {
+            "type": "Dataset",
+            "frametrail:type": "location",
+            "format": "application/x-frametrail-location",
+            "source": "",
+            "frametrail:name": "Annotation 88: 🎬 consequat est tincidunt dolor tempor ut duis sunt ullamcorper nostrud etiam ad 🐰 🐉 ut donec irure do in laborum ea veniam sint mauris ✨",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+            "frametrail:resourceId": "84",
+            "frametrail:attributes": {
+                "lat": "52.4001",
+                "lon": "4.9311",
+                "zoom": 17,
+                "boundingBox": []
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:38.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-19",
+            "volume-tag-32"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=137.4,144.5"
+            }
+        },
+        "body": {
+            "frametrail:type": "pdf",
+            "source": "4_1793869435_sample-document-a.pdf",
+            "frametrail:name": "Annotation 95: lorem mi dolore maecenas risus risus dolore laboris sint congue fugiat duis id eros a in consectetur integer turpis congue proident magna quis sit lacus occaecat magna est",
+            "frametrail:licenseType": "CC-BY-NC",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "46",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:45.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-28",
+            "volume-tag-01",
+            "volume-tag-14"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=147.6,152"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "mastodon",
+            "format": "text/html",
+            "source": "https://mastodon.social/@Blender/117593012436516910",
+            "frametrail:name": "Annotation 102: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx consequat in pariatur ea ut officia in voluptate congue fermentum",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+            "frametrail:resourceId": "68",
+            "frametrail:attributes": {
+                "instance": "mastodon.social"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:52.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-37"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=157.8,161.60000000000002"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 109: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد tempor in ea fermentum commodo eu nullam nulla aliquip euismod nibh fugiat eiusmod in",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Fugiat bibendum velit etiam fermentum lorem tincidunt exercitation irure in euismod mauris fermentum eu integer mollit consequat lacus quis tincidunt.&lt;/p&gt;",
+                "title": "Annotation 109: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد tempor in ea fer"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:02:59.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-06",
+            "volume-tag-19"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=168.1,173.9"
+            }
+        },
+        "body": {
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+            "frametrail:name": "Annotation 116: maecenas esse magna varius tellus excepteur enim reprehenderit nullam sint euismod amet id nisi aute pretium nostrud est quis etiam ut nostrud est tincidunt elit amet sunt quam felis",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:06.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-15",
+            "volume-tag-28",
+            "volume-tag-01"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=178.3,182.20000000000002"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "webpage",
+            "format": "text/html",
+            "value": "https://peach.blender.org/",
+            "frametrail:name": "Annotation 123: 🎬 ut etiam reprehenderit deserunt duis in congue orci fugiat ut culpa sapien 🐰 🐉 commodo et tempor ut elit amet pariatur eros nibh consequat ✨",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "69",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:13.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-24"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=188.5,194.7"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "codepen",
+            "format": "text/html",
+            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+            "frametrail:name": "Annotation 130: pretium ut cillum eros voluptate nostrud pharetra ut euismod reprehenderit ullamcorper mollit gravida ullamco fermentum elit amet cupidatat dolore commodo varius ut nibh adipiscing varius lorem magna exercitation quis duis labore velit elit sunt quam est",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
+            "frametrail:resourceId": "63",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:20.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-33",
+            "volume-tag-06"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=198.7,205.29999999999998"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 137: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx quam reprehenderit duis quis eu exercitation aliqua pretium ullamco ullamco",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Aliquip gravida adipiscing a ex irure eros exercitation et quis curabitur a maecenas incididunt pretium donec eros congue consequat maecenas.&lt;/p&gt;",
+                "title": "Annotation 137: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonunti"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:27.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-02",
+            "volume-tag-15",
+            "volume-tag-28"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=209,213.3"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "urlpreview",
+            "format": "text/html",
+            "source": "https://studio.blender.org/films/",
+            "frametrail:name": "Annotation 144: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد commodo eu sollicitudin duis sint occaecat odio id sapien est lacus ullamcorper lorem magna",
+            "frametrail:thumb": "4_1793869811_thumb_blender-studio-films.png",
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender Studio",
+            "frametrail:resourceId": "78",
+            "frametrail:attributes": {
+                "description": "The iconic Blender Open Movies. Featuring all the production files, assets, artwork, and never-seen-before content.",
+                "siteName": "Blender Studio",
+                "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAI2ElEQVRo3tWaW0xU1xrHf3vv2TDDbA7DxQwoQ70hUQeFeiSllfFIjgkxNuqDD20a4+3BNlpDY1qgodJ4VIxtjDHS1hdT09gXk1PiQY3WSNFo6wU1Ti2gATMS6AyICAzIZfY6DzITx4FhsHgOfo97vrXm+6/v9l8XiVHEarVGAX8H1gAOYDZgAWRerehAJ9AIVAOVwFW32z0wkrI0ivFZQCGwAkji/yvtwH+AQ263uzYsgOFVXweUAmlMLmkGvgSOPe8N5QXjdwB7JsGqjyR/A/4J+DRN+83r9fqCAGiatmHY+Bgmr6hALtDq9XprAwCsVuubQMUkXfmRQGRpmlbj9XpbleHQ2QUs5fWROMBkNptPyUDOcLWZ2Fqo6wwNDaHr+qsCUSBJUo6iado2YPlEzixJErNmzSI7OxtFUejo6Ah8n0AxAx2Kpmn/AqZN5MovW7aMb7/9lnXr1lFQUMDTp0+pq6tjaGhookEYFE3T9gGmiQSwatUq3n33XRRFIS4ujry8PBITE7lz5w7d3d3I8oQ1c5Oiadre0Tryy4bPw4cPSUlJIT09HVmWUVWV7OxsMjMzaWho4M8//5woT0QrmqZ9OdHx39XVRU1NDZIkkZmZiaqqSJLEG2+8gcPh4NGjRzQ0NKDr+l8FIimappVFqi2EiBhEX18fV65cwe12k5WVhaZpAFgsFpYuXUpMTAxOp5Pe3t6/FFKS1WoVkca22WwmNjY2olV73iiHw0FRUREpKSmBbz6fj7Nnz7Jnzx7q6upQFOXVAnA4HHz44YekpUXG8Z43SAhBUlISsbGxIXp1dXXs3r2bc+fOIYQYd0iNCUDXdVJTU/nxxx/JyMh4JR2po6ODw4cPc/ToUXp6esYVUhFpRkVFYTQaXxkvSEhIoKioiH379mGz2cbVvSMKIUmScDgc5OfnYzQaEUKg6zq6rgcSOycnh4ULF4aMHRoawuVyUV9fHyifVquVjIwM0tLSMBgMQfpXrlzh008/pb6+PiJPRJwDPp8PSZKCYlTXdYxGI++//z6FhYUkJycHjXE6nRw9epQLFy7gdrvp7+8PeDQ5OZn8/Hw2bNjA/Pnzg8ZdunSJrVu30tLSMiaIiMuoLMsBAJIkoes6KSkpfP7552zbtg2LxRKUtCdPnuSTTz6hurqarq4u4uPjSU9PJzU1FUmSaGlpoba2lpqaGqZNm0Z6enpgfFpaGqqqUlNTM2bpjtgDzxsnhGDRokWUlpaSm5sbUjl++eUXtm7dSmtrK3Fxcbz33nusXbuWtLQ0FEWhvb2dn3/+mSNHjtDU1ERqaiqHDx9myZIlgTk6OzvZuHEjFy9eDFtix9XIdF1HVVXWrl1LeXk5drs9xPgnT55QUlKC0+nEbDZTUlJCYWEhU6dOxWQyER0dTXx8PIsWLcJut/Prr7/icrloa2ujoKCA6OhoAIxGIz6fj/Pnz4f1QsT1yufzkZCQQHFxMeXl5dhsthH1bty4wfXr1wFYtmwZH3zwQUii+uXtt99m/fr1GAwGrl27xs2bN4N+f+utt0hOTg5bleRIjZ8/fz6HDh3io48+wmw2j6p7584dent7URSFvLw8TKbwRHfJkiVYLBZ6enr4/fffg35LSUlh+vTpYT1gGCveZVlm5cqVlJSUBCWa//eRQsg/LhzQAB82mVBVFSEE3d3dwVQzOprk5OSXCyFd14mNjWX79u0cOHAgxHi3283p06cZHBwM+p6YmIgsywwNDfHHH3+MCeD+/fs8efIEWZZJTEwM6T9RUVHj78S6rjNz5ky++uorduzYEVQiARoaGvj44485ceJESJ3OysoKcJ6qqipu374dlkL88MMP9PX1ER8fH9IIdV0P8cqYAHRdJycnhyNHjrB69eqgBBRCcPHiRbZs2cK5c+fweDz09vYGjc/OziYvLw8hBC6Xi88++4zLly8HeUoIQWNjI6WlpVRXVwcSPjMzM2iu7u5umpubwxI8w4sxPWXKFL744gsWLFgQpDg4OMiJEycoLy+npaUFVVV58OABLpcrqJPGxMRQWFhIQ0MD9+7do7a2lk2bNvHOO+9gt9tRVZWmpiYuXbpEU1MTPp8Pu93O9u3bAyXUL42NjTx48CBsNza8uPozZsxg3rx5QUpdXV1UVFTw3Xff4fV6A42lra2N8+fPh1CBhQsX8vXXX1NWVsatW7doa2vjp59+orKyMvA/AAaDgdzcXMrKypg7d26IcWfPnuXx48dhAYQ0MlVVWb58eSChXC4XO3fu5NixYwwMDARNJoTA4/GQn58fkic2m438/Hzi4+Pxer0MDAwE5rdYLNjtdjZv3kxRURFz5swJMezevXvs3buXx48fhw2hEanE4sWLKSgowOv1cubMGZxO56irIIRg06ZNlJWVjVgxhBB0dnby8OFD2tvbkSSJpKQkbDZbCGi/9PX1UVxczPHjx8ckcyMC8LvYX+fDTSKEwGQyUVpayvr16196a/g8/a6oqGD//v0MDAyMuUMbkQv5GaefgY61VxgcHOTatWsYjUbsdvuo1GEs8Xq9VFRUcPDgQZ4+fRrR9nJcZC4ciP7+fi5fvkxLSwuzZs0iISEh4v2tEIK7d++ya9cuvv/+e/r7+yMeK1mtVh8TdO/lp9rTp09nzZo1rFixgtmzZ49IKYQQ9PT0UF9fT1VVFZWVlTQ3N4/3iEWXrFbrIyBhok+m/bQiIyODefPmYbPZiIuLCyS1y+Xi7t271NfX09nZGXIUE+l5gGS1Wn8bPmKfcPHvnf3kzm+gfz8daZ6FkasyUPOqThskSUJRFAwGQ9DqyrKMwWBAUZS/erRYI/PsHtbD6yceoFIGrgJnXkMAp4QQV+XhO9eDgOs1Mt4FHPJ4PAPKcANp1TSth2f3sOokN74XKHa73VUQfE/sBHw8u4dVJ7Hxu4FvQi66vV6vT9O034BW4E2e3YxPtrApBr55/qnBaI893gS2ASuZHI89TgEH3G73rZBSPdqo4QvwHGAV8A9gJv/b5zb3h3vUv4UQ1z0ez4jPbf4LcvSCkOBV2HwAAAAASUVORK5CYII="
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:34.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-11"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=219.2,226.1"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "twitch",
+            "format": "text/html",
+            "source": "https://player.twitch.tv/?channel=nasa&parent=localhost",
+            "frametrail:name": "Annotation 151: anim vulputate turpis gravida aliquip et lacus consectetur deserunt maecenas elit ut euismod amet ut ligula mi donec tempor dolore ullamcorper et ad turpis proident pariatur voluptate dolore tincidunt fugiat tempor commodo sunt integer ligula tellus deserunt",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "NASA",
+            "frametrail:resourceId": "57",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:41.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-20",
+            "volume-tag-33"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=229.4,237.20000000000002"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/png",
+            "source": "2_1793696447_big-buck-bunny-rodents.png",
+            "frametrail:name": "Annotation 158: 🎬 commodo ea lorem turpis luctus sollicitudin non orci reprehenderit tempor sunt lobortis 🐰 🐉 tempor consequat aliquip lobortis nisi mauris in dolor maecenas elit ✨",
+            "frametrail:thumb": "2_1793696447_thumb_big-buck-bunny-rodents.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "13",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:48.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-29",
+            "volume-tag-02",
+            "volume-tag-15"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=239.7,244.5"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 165: risus anim vehicula donec donec pretium in voluptate turpis dolor irure elit et pariatur magna excepteur tempor in tempor et nostrud turpis cupidatat et",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Minim fermentum eros aute bibendum do consequat eros curabitur et ad id ligula eu qui maecenas pretium tincidunt et officia.&lt;/p&gt;",
+                "title": "Annotation 165: risus anim vehicula donec donec pretium in voluptate turpis dolo"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:03:55.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-38"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=249.9,253.9"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "wistia",
+            "format": "text/html",
+            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:name": "Annotation 172: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx mauris est a nulla euismod nulla gravida ex nulla quam",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Wistia, Inc.",
+            "frametrail:resourceId": "53",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:02.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-07",
+            "volume-tag-20"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=260.1,265"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/jpg",
+            "source": "4_1793869247_big-buck-bunny-meadow.jpg",
+            "frametrail:name": "Annotation 179: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد id tincidunt tempor est esse curabitur non et proident turpis ullamco commodo risus officia",
+            "frametrail:thumb": "4_1793869247_thumb_big-buck-bunny-meadow.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "42",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:09.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-16",
+            "volume-tag-29",
+            "volume-tag-02"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=270.3,276"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+            "frametrail:name": "Annotation 186: tellus sit laboris culpa quam tempor risus ut mollit duis nulla gravida dolor non in ac a est turpis tincidunt consectetur fermentum curabitur congue quam ullamco deserunt ut et dolor",
+            "frametrail:thumb": "3_1793784304_thumb_big-buck-bunny.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Wikipedia contributors",
+            "frametrail:resourceId": "73",
+            "frametrail:attributes": {
+                "extract": "Big Buck Bunny is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+                "extract_html": "<p><i><b>Big Buck Bunny</b></i> is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, <i>Elephants Dream</i>, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.</p>",
+                "description": "2008 animated comedy short film",
+                "articleUrl": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                "wikiLang": "en",
+                "dir": "ltr"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:16.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-25"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=280.6,288.70000000000005"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 193: 🎬 culpa elit officia culpa a ullamcorper esse tellus velit minim est mi 🐰 🐉 in deserunt in ligula curabitur varius occaecat ut turpis occaecat ✨",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Excepteur euismod dolore qui elit amet aliquip ut deserunt eiusmod enim amet felis in ut anim euismod ad commodo sunt.&lt;/p&gt;",
+                "title": "Annotation 193: 🎬 culpa elit officia culpa a ullamcorper esse tellus velit mini"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:23.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-34",
+            "volume-tag-07"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=290.8,299.6"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782988_animation-dancer.gif",
+            "frametrail:name": "Annotation 200: esse minim euismod amet dolor sunt elit ullamco lorem consequat et curabitur culpa et nec elit congue tellus culpa vulputate sed eiusmod et esse ipsum commodo cillum dolor consequat turpis tellus est in gravida mauris",
+            "frametrail:thumb": "3_1793782988_thumb_animation-dancer.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "18",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:30.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-03",
+            "volume-tag-16",
+            "volume-tag-29"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=301,304.9"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "vimeo",
+            "format": "text/html",
+            "source": "https://player.vimeo.com/video/1084537",
+            "frametrail:name": "Annotation 207: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a sit laborum fugiat sint sed quam vulputate veniam eros",
+            "frametrail:thumb": "https://i.vimeocdn.com/video/20963649-f02817456fc48e7c317ef4c07ba259cd4b40a3649bd8eb50a4418b59ec3f5af5-d_640?region=us",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "51",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:37.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-12"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=311.3,314.5"
+            }
+        },
+        "body": {
+            "type": "Sound",
+            "frametrail:type": "spotify",
+            "format": "text/html",
+            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:name": "Annotation 214: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد dolore quam sollicitudin mauris dolore anim nisi enim duis lacus mollit in risus magna",
+            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "CG Cookie",
+            "frametrail:resourceId": "62",
+            "frametrail:attributes": {
+                "contentType": "show",
+                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
+                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:44.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-21",
+            "volume-tag-34"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=321.5,329.8"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 221: ad ac deserunt est do est officia nulla dolor sollicitudin duis voluptate lorem turpis eros turpis commodo adipiscing elit exercitation aliqua in ipsum gravida culpa",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Nulla curabitur dolor mi turpis culpa risus laboris nulla veniam a mauris incididunt fugiat eiusmod veniam eu anim mauris et.&lt;/p&gt;",
+                "title": "Annotation 221: ad ac deserunt est do est officia nulla dolor sollicitudin duis "
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:51.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-30",
+            "volume-tag-03",
+            "volume-tag-16"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=331.7,337.7"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "youtube",
+            "format": "text/html",
+            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:name": "Annotation 228: 🎬 consequat eu ut in risus nulla etiam culpa eiusmod est esse turpis 🐰 🐉 eros fugiat labore enim tempor lorem duis lacus sollicitudin dolore ✨",
+            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "49",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:04:58.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-39"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=341.9,346.4"
+            }
+        },
+        "body": {
+            "type": "Sound",
+            "frametrail:type": "soundcloud",
+            "format": "text/html",
+            "source": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjanmorgenstern%2Fsintel-01-snow_fight&auto_play=false&show_artwork=true",
+            "frametrail:name": "Annotation 235: aute dolor bibendum sollicitudin eu varius a in quis risus in tempor fugiat amet sed ea risus dolore ut ullamco voluptate lobortis ut sed ut elit ut proident duis dolore cillum integer sunt tincidunt pretium nisi",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "CC-BY-NC-ND",
+            "frametrail:licenseAttribution": "Jan Morgenstern",
+            "frametrail:resourceId": "59",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:05.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-08",
+            "volume-tag-21"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=352.2,358.4"
+            }
+        },
+        "body": {
+            "type": "Dataset",
+            "frametrail:type": "location",
+            "format": "application/x-frametrail-location",
+            "source": "",
+            "frametrail:name": "Annotation 242: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx consectetur integer eiusmod ut in euismod sunt elit a bibendum",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+            "frametrail:resourceId": "84",
+            "frametrail:attributes": {
+                "lat": "52.4001",
+                "lon": "4.9311",
+                "zoom": 17,
+                "boundingBox": []
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:12.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-17",
+            "volume-tag-30",
+            "volume-tag-03"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=362.4,367.2"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 249: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد eu deserunt ex ut dolor ligula tincidunt mauris excepteur quam laboris nullam in anim",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Do a dolore qui quam anim etiam donec dolore mollit congue euismod veniam tempor irure aliquip a eu exercitation luctus.&lt;/p&gt;",
+                "title": "Annotation 249: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد eu deserunt ex u"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:19.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-26"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=372.6,380.3"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "mastodon",
+            "format": "text/html",
+            "source": "https://mastodon.social/@Blender/117593012436516910",
+            "frametrail:name": "Annotation 256: gravida consequat a sint vulputate excepteur elit sit risus vulputate ea laborum donec eu elit turpis magna risus a mauris maecenas magna tempor nisi minim magna turpis mollit et occaecat ligula etiam fugiat laboris ut quis aliquip",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+            "frametrail:resourceId": "68",
+            "frametrail:attributes": {
+                "instance": "mastodon.social"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:26.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-35",
+            "volume-tag-08"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=382.9,391.79999999999995"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "figma",
+            "format": "text/html",
+            "source": "https://www.figma.com/design/nrPSsILSYjesyc5UHjYYa4",
+            "frametrail:name": "Annotation 263: 🎬 sed vehicula euismod nisi eros duis elit aliquip ac eros tincidunt mollit 🐰 🐉 aliqua adipiscing eros cillum tempor et ligula bibendum tempor etiam ✨",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Figma Community",
+            "frametrail:resourceId": "66",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:33.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-04",
+            "volume-tag-17",
+            "volume-tag-30"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=393.1,397.90000000000003"
+            }
+        },
+        "body": {
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+            "frametrail:name": "Annotation 270: magna risus luctus pretium maecenas tellus laboris ullamco do proident duis et lobortis eiusmod dolore sed aute sollicitudin quis ut gravida adipiscing ac nulla minim integer do dolor id fermentum et excepteur",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:40.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-13"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=403.3,411.90000000000003"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 277: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx odio eiusmod ut est culpa a ut est elit eros",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Est cillum non do in reprehenderit gravida est elit est fermentum velit luctus eu do aliqua varius eros curabitur luctus.&lt;/p&gt;",
+                "title": "Annotation 277: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonunti"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:47.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-22",
+            "volume-tag-35"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=413.5,417.9"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "codepen",
+            "format": "text/html",
+            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+            "frametrail:name": "Annotation 284: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد quam cupidatat integer excepteur nibh pretium incididunt quis aute turpis magna eros quam culpa",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
+            "frametrail:resourceId": "63",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:05:54.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-31",
+            "volume-tag-04",
+            "volume-tag-17"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=423.8,427.5"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610047_big-buck-bunny-10s.mp4",
+            "frametrail:name": "Annotation 291: lorem bibendum id sapien sollicitudin est nullam duis in dolore bibendum amet euismod maecenas tincidunt exercitation laborum ut proident sit mauris euismod velit fermentum est veniam est duis vulputate et ipsum exercitation occaecat risus",
+            "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "1",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:01.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-40"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=434,440.6"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "urlpreview",
+            "format": "text/html",
+            "source": "https://studio.blender.org/films/",
+            "frametrail:name": "Annotation 298: 🎬 congue a consequat officia nulla a aliqua vulputate tempor vehicula reprehenderit risus 🐰 🐉 in anim euismod voluptate amet a excepteur velit aute id ✨",
+            "frametrail:thumb": "4_1793869811_thumb_blender-studio-films.png",
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender Studio",
+            "frametrail:resourceId": "78",
+            "frametrail:attributes": {
+                "description": "The iconic Blender Open Movies. Featuring all the production files, assets, artwork, and never-seen-before content.",
+                "siteName": "Blender Studio",
+                "icon": "data:image/png;base64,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"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:08.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-09",
+            "volume-tag-22"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=444.2,448.8"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 305: bibendum lobortis nec nibh risus duis nec nullam nec tincidunt lacus consectetur proident lacus curabitur deserunt mollit gravida turpis duis aute culpa velit congue",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Commodo nisi elit tincidunt pretium ut risus nostrud occaecat ea ut voluptate labore cupidatat a est proident eiusmod adipiscing est.&lt;/p&gt;",
+                "title": "Annotation 305: bibendum lobortis nec nibh risus duis nec nullam nec tincidunt l"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:15.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-18",
+            "volume-tag-31",
+            "volume-tag-04"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=454.5,458.1"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/png",
+            "source": "2_1793696447_big-buck-bunny-rodents.png",
+            "frametrail:name": "Annotation 312: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ut irure reprehenderit enim dolor excepteur ad officia fugiat pariatur",
+            "frametrail:thumb": "2_1793696447_thumb_big-buck-bunny-rodents.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "13",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:22.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-27"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=464.7,469"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+            "frametrail:name": "Annotation 319: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد et et euismod ea in laboris in curabitur nullam occaecat mi eros vehicula qui",
+            "frametrail:thumb": "3_1793784492_thumb_--.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "مساهمو ويكيبيديا",
+            "frametrail:resourceId": "77",
+            "frametrail:attributes": {
+                "extract": "بیگ باک باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام برنامج الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.",
+                "extract_html": "<p><b>بیگ باک باني</b> هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام <span class=\"mw-disambig\">برنامج</span> الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.</p>",
+                "description": "",
+                "articleUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                "wikiLang": "ar",
+                "dir": "rtl"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:29.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-36",
+            "volume-tag-09"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=474.9,480"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "wistia",
+            "format": "text/html",
+            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:name": "Annotation 326: ut eu minim a consectetur eros donec irure eu ac etiam occaecat eros ullamco enim duis id a officia mauris ac nullam sit sint eu sit in risus varius tempor aliqua tincidunt exercitation incididunt sed",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Wistia, Inc.",
+            "frametrail:resourceId": "53",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:36.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-05",
+            "volume-tag-18",
+            "volume-tag-31"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=485.2,493.59999999999997"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 333: 🎬 donec est orci excepteur mauris deserunt adipiscing quam in ea eu aliqua 🐰 🐉 lobortis commodo ut orci occaecat tempor mollit elit pharetra ad ✨",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;In dolor magna eu eu tempor maecenas exercitation elit culpa risus consectetur felis risus ut vulputate magna mollit magna magna.&lt;/p&gt;",
+                "title": "Annotation 333: 🎬 donec est orci excepteur mauris deserunt adipiscing quam in e"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:43.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-14"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=495.4,500.29999999999995"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+            "frametrail:name": "Annotation 340: etiam culpa deserunt est eros mollit vehicula non gravida aliqua mauris consectetur deserunt vulputate nulla in culpa elit cillum incididunt sunt dolore quam ligula gravida aliquip amet fermentum aliqua eu",
+            "frametrail:thumb": "3_1793784304_thumb_big-buck-bunny.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Wikipedia contributors",
+            "frametrail:resourceId": "73",
+            "frametrail:attributes": {
+                "extract": "Big Buck Bunny is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+                "extract_html": "<p><i><b>Big Buck Bunny</b></i> is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, <i>Elephants Dream</i>, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.</p>",
+                "description": "2008 animated comedy short film",
+                "articleUrl": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                "wikiLang": "en",
+                "dir": "ltr"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:50.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-23",
+            "volume-tag-36"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=505.6,508.70000000000005"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "loom",
+            "format": "text/html",
+            "source": "https://www.loom.com/embed/ae4bdcb7209f4769b5e5e43194a2b76d",
+            "frametrail:name": "Annotation 347: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx duis eu nullam in bibendum in labore laborum risus aliquip",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Loom",
+            "frametrail:resourceId": "55",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:06:57.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-32",
+            "volume-tag-05",
+            "volume-tag-18"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=515.8,523.8"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782988_animation-dancer.gif",
+            "frametrail:name": "Annotation 354: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد donec enim velit sapien ullamcorper ut donec eu adipiscing turpis incididunt eros excepteur euismod",
+            "frametrail:thumb": "3_1793782988_thumb_animation-dancer.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "18",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:04.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-01"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=526.1,534"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 361: mauris ex ut est in ea ex dolore et cupidatat nulla varius risus fermentum cillum do ullamco nibh enim duis vulputate tellus sed officia aliqua donec lacus turpis non",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Sapien elit ac magna ipsum quam sint nec qui odio donec ac quam felis quis pretium elit et nulla mollit.&lt;/p&gt;",
+                "title": "Annotation 361: mauris ex ut est in ea ex dolore et cupidatat nulla varius risus"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:11.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-10",
+            "volume-tag-23"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=536.3,540.5"
+            }
+        },
+        "body": {
+            "type": "Sound",
+            "frametrail:type": "spotify",
+            "format": "text/html",
+            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:name": "Annotation 368: 🎬 ligula donec ligula aliquip ad maecenas amet aute tincidunt a bibendum tellus 🐰 🐉 do gravida euismod orci ut maecenas esse elit est id ✨",
+            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "CG Cookie",
+            "frametrail:resourceId": "62",
+            "frametrail:attributes": {
+                "contentType": "show",
+                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
+                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:18.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-19",
+            "volume-tag-32",
+            "volume-tag-05"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=546.5,554.6"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782847_animation-chairs.gif",
+            "frametrail:name": "Annotation 375: duis ut incididunt sunt congue nostrud tincidunt a donec euismod elit eu vehicula nullam congue ligula mi pretium laboris a in a etiam ullamco dolore ut tempor ipsum cupidatat mauris nulla in lobortis a mollit tincidunt eros",
+            "frametrail:thumb": "3_1793782847_thumb_animation-chairs.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "15",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:25.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-28"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=556.8,562"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "youtube",
+            "format": "text/html",
+            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:name": "Annotation 382: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx id lorem lorem congue in officia eiusmod duis mauris pharetra",
+            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "49",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:32.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-37",
+            "volume-tag-10"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=567,571.5"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Annotation 389: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد risus ac mauris lobortis ea euismod ut lobortis lacus elit in fermentum maecenas ea",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Donec a turpis nibh culpa officia est est fugiat ligula tempor dolore a minim felis fermentum officia euismod a pretium.&lt;/p&gt;",
+                "title": "Annotation 389: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد risus ac mauris "
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-26T01:07:39.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "volume-tag-06",
+            "volume-tag-19",
+            "volume-tag-32"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=577.2,581.8000000000001"
+            }
+        },
+        "body": {
+            "type": "Dataset",
+            "frametrail:type": "location",
+            "format": "application/x-frametrail-location",
+            "source": "",
+            "frametrail:name": "Annotation 396: duis fermentum aliquip in cillum orci maecenas elit nulla lorem minim cupidatat nec risus id tellus gravida est duis risus fugiat a laborum sint risus pharetra donec vehicula ea",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+            "frametrail:resourceId": "84",
+            "frametrail:attributes": {
+                "lat": "52.4001",
+                "lon": "4.9311",
+                "zoom": 17,
+                "boundingBox": []
+            }
+        }
+    }
+]

@@ -1,0 +1,78 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-23T23:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "important"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=26,35"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Important: First Group, Two",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Et anim minim tellus ut ex eiusmod aute mollit ex eu turpis occaecat enim dolore euismod.&lt;/p&gt;",
+                "title": "Important: First Group, Two"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-23T23:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "background"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=134,140"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Background: Two, 6 s Later (Still Open)",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Turpis donec fermentum a adipiscing vulputate id veniam risus ipsum elit cupidatat sed sapien in ex.&lt;/p&gt;",
+                "title": "Background: Two, 6 s Later (Still Open)"
+            }
+        }
+    }
+]

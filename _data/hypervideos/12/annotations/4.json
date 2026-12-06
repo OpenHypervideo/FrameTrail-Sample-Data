@@ -1,0 +1,351 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "tempelhofer-feld"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=79.7,85.7"
+            }
+        },
+        "body": {
+            "type": "Dataset",
+            "frametrail:type": "location",
+            "format": "application/x-frametrail-location",
+            "source": "",
+            "frametrail:name": "Tempelhofer Feld, Berlin",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+            "frametrail:resourceId": "83",
+            "frametrail:attributes": {
+                "lat": "52.4731",
+                "lon": "13.4018",
+                "zoom": 15,
+                "boundingBox": []
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "media"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=86.2,92.2"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610282_sample-20s-red.mp4",
+            "frametrail:name": "Sample Video: 20 Seconds, Red",
+            "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "6",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:21.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "lorem-ipsum"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=92.7,98.7"
+            }
+        },
+        "body": {
+            "frametrail:type": "pdf",
+            "source": "4_1793869482_sample-document-b.pdf",
+            "frametrail:name": "Sample Document B (Table)",
+            "frametrail:licenseType": "CC-BY-NC-SA",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "47",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:28.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "open-movie"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=99.1,105.1"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "vimeo",
+            "format": "text/html",
+            "source": "https://player.vimeo.com/video/1132937",
+            "frametrail:name": "Elephants Dream",
+            "frametrail:thumb": "https://i.vimeocdn.com/video/20972598-57146a4f970c29d11508168f01aadba60db55f8e28b81dd7d4fb69e1b248898f-d_640?region=us",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation",
+            "frametrail:resourceId": "52",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:35.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=105.6,111.6"
+            }
+        },
+        "body": {
+            "type": "Video",
+            "frametrail:type": "loom",
+            "format": "text/html",
+            "source": "https://www.loom.com/embed/c6ecf9b492714bbcb48948f37ac04378",
+            "frametrail:name": "Loom Sample: Website Workshop",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Website Marketing Workshop",
+            "frametrail:resourceId": "56",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:42.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "open-movie"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=112.1,118.1"
+            }
+        },
+        "body": {
+            "type": "Sound",
+            "frametrail:type": "soundcloud",
+            "format": "text/html",
+            "source": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjanmorgenstern%2Fexpedition&auto_play=false&show_artwork=true",
+            "frametrail:name": "Expedition (Sintel Score, SoundCloud)",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "CC-BY-NC-ND",
+            "frametrail:licenseAttribution": "Jan Morgenstern",
+            "frametrail:resourceId": "60",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:49.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=118.6,124.6"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "webpage",
+            "format": "text/html",
+            "value": "https://example.org/",
+            "frametrail:name": "Example Domain",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "IANA",
+            "frametrail:resourceId": "72",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:01:56.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=125,131"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "mastodon",
+            "format": "text/html",
+            "source": "https://mastodon.social/@Blender/117593012436516910",
+            "frametrail:name": "Mastodon: Blender 5.3 Is Out",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+            "frametrail:resourceId": "68",
+            "frametrail:attributes": {
+                "instance": "mastodon.social"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Cleo",
+            "type": "Person",
+            "id": "4"
+        },
+        "created": "2026-11-14T13:02:03.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610141_big-buck-bunny-full.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=131.5,137.5"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "urlpreview",
+            "format": "text/html",
+            "source": "https://bsky.app/profile/blender.org/post/3llvplly7js2c",
+            "frametrail:name": "Bluesky: Flamenco v3.7 Released",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Blender (@blender.org)",
+            "frametrail:resourceId": "80",
+            "frametrail:attributes": {
+                "originalType": "bluesky",
+                "html": "<blockquote class=\"bluesky-embed\" data-bluesky-uri=\"at://did:plc:m2m2ijgl2f2xdbxfwlzujswx/app.bsky.feed.post/3llvplly7js2c\" data-bluesky-cid=\"bafyreigpw6iztmbw44knoh2itxojn2trtjlofgjxb4mhqo33wnij2t6ib4\"><p lang=\"en\">Flamenco v3.7 was just released!\n\n- Load job compiler scripts on demand\n- FFmpeg upgraded to 7.0\n- Fix issue with pausing jobs\n- ... and other goodies!\n\nflamenco.blender.org/download/\n\nFlamenco is Blender&#39;s render farm system.\n\n#b3d #blender3d #renderfarm #YourOwnRenderFarm #devfund</p>&mdash; <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx?ref_src=embed\">Blender (@blender.org)</a> <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx/post/3llvplly7js2c?ref_src=embed\">2025-04-03T10:39:40.780Z</a></blockquote><script async src=\"https://embed.bsky.app/static/embed.js\" charset=\"utf-8\"></script>"
+            }
+        }
+    }
+]

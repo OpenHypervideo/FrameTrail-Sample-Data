@@ -1,0 +1,1345 @@
+{
+    "meta": {
+        "name": "Overlays: Pages, Cards and Maps",
+        "description": "Web pages (embedded, and shown as a card where a site refuses to be framed), Wikipedia articles (one right to left), URL previews (full and sparse cards, Bluesky, Flickr), and maps: places from the library and made in the editor, in every map style, with and without marker and controls. Small boxes at the end of the pages show how they scale down.",
+        "thumb": "1_1793610423_thumb_sample-6m-green.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794776400000,
+        "lastchanged": 1795037400000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "9",
+            "src": "1_1793610423_sample-6m-green.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,22&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "webpage",
+                "format": "text/html",
+                "value": "https://peach.blender.org/",
+                "frametrail:name": "Big Buck Bunny Website",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "69",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,22&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "webpage",
+                "format": "text/html",
+                "value": "https://durian.blender.org/",
+                "frametrail:name": "Sintel Website",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "70",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=25,45&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "webpage",
+                "format": "text/html",
+                "value": "https://download.blender.org/demo/movies/",
+                "frametrail:name": "Blender Demo Movies (Download Folder)",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "71",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=25,45&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "webpage",
+                "format": "text/html",
+                "value": "https://example.org/",
+                "frametrail:name": "Example Domain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "IANA",
+                "frametrail:resourceId": "72",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=48,68&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                "frametrail:name": "Big Buck Bunny",
+                "frametrail:thumb": "3_1793784304_thumb_big-buck-bunny.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia contributors",
+                "frametrail:resourceId": "73",
+                "frametrail:attributes": {
+                    "extract": "Big Buck Bunny is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+                    "extract_html": "<p><i><b>Big Buck Bunny</b></i> is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, <i>Elephants Dream</i>, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.</p>",
+                    "description": "2008 animated comedy short film",
+                    "articleUrl": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                    "wikiLang": "en",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=48,68&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://en.wikipedia.org/wiki/Sintel",
+                "frametrail:name": "Sintel",
+                "frametrail:thumb": "3_1793784351_thumb_sintel.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia contributors",
+                "frametrail:resourceId": "74",
+                "frametrail:attributes": {
+                    "extract": "Sintel is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for Pepper&Carrot, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.",
+                    "extract_html": "<p><i><b>Sintel</b></i> is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for <i>Pepper&amp;Carrot</i>, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.</p>",
+                    "description": "2010 film",
+                    "articleUrl": "https://en.wikipedia.org/wiki/Sintel",
+                    "wikiLang": "en",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=71,91&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://en.wikipedia.org/wiki/Blender_Foundation",
+                "frametrail:name": "Blender Foundation",
+                "frametrail:thumb": "3_1793784398_thumb_blender-foundation.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia contributors",
+                "frametrail:resourceId": "75",
+                "frametrail:attributes": {
+                    "extract": "The Blender Foundation is a Dutch nonprofit organization (stichting) responsible for the development of Blender, an open-source 3D content-creation program.",
+                    "extract_html": "<p>The <b>Blender Foundation</b> is a Dutch nonprofit organization (<i>stichting</i>) responsible for the development of Blender, an open-source 3D content-creation program.</p>",
+                    "description": "Non-profit organization developing Blender",
+                    "articleUrl": "https://en.wikipedia.org/wiki/Blender_Foundation",
+                    "wikiLang": "en",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=71,91&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://de.wikipedia.org/wiki/Tempelhofer_Feld",
+                "frametrail:name": "Tempelhofer Feld",
+                "frametrail:thumb": "3_1793784445_thumb_tempelhofer-feld.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia-Autoren",
+                "frametrail:resourceId": "76",
+                "frametrail:attributes": {
+                    "extract": "Das Tempelhofer Feld ist seit 2010 ein als Park und Freizeitfläche genutztes Gelände in Berlin. Das über 350 Hektar große Feld umfasst die unbebaute Fläche zwischen dem Volkspark Hasenheide und der Ringbahn. Es liegt auf der Hochfläche des Teltow südlich des Berliner Zentrums.",
+                    "extract_html": "<p>Das <b>Tempelhofer Feld</b> ist seit 2010 ein als Park und Freizeitfläche genutztes Gelände in Berlin. Das über 350 Hektar große Feld umfasst die unbebaute Fläche zwischen dem Volkspark Hasenheide und der Ringbahn. Es liegt auf der Hochfläche des Teltow südlich des Berliner Zentrums.</p>",
+                    "description": "öffentlicher Park und Freizeitfläche in Berlin",
+                    "articleUrl": "https://de.wikipedia.org/wiki/Tempelhofer_Feld",
+                    "wikiLang": "de",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=94,114&xywh=percent:10,5,80,90"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                "frametrail:name": "بيغ باك باني",
+                "frametrail:thumb": "3_1793784492_thumb_--.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "مساهمو ويكيبيديا",
+                "frametrail:resourceId": "77",
+                "frametrail:attributes": {
+                    "extract": "بیگ باک باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام برنامج الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.",
+                    "extract_html": "<p><b>بیگ باک باني</b> هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام <span class=\"mw-disambig\">برنامج</span> الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.</p>",
+                    "description": "",
+                    "articleUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                    "wikiLang": "ar",
+                    "dir": "rtl"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=117,137&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://studio.blender.org/films/",
+                "frametrail:name": "Blender Studio Films",
+                "frametrail:thumb": "4_1793869811_thumb_blender-studio-films.png",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Studio",
+                "frametrail:resourceId": "78",
+                "frametrail:attributes": {
+                    "description": "The iconic Blender Open Movies. Featuring all the production files, assets, artwork, and never-seen-before content.",
+                    "siteName": "Blender Studio",
+                    "icon": "data:image/png;base64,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"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=117,137&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://freemusicarchive.org/music/Jan_Morgenstern/Sintel_Original_Film_Score",
+                "frametrail:name": "Sintel: Original Film Score (Free Music Archive)",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Free Music Archive",
+                "frametrail:resourceId": "79",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=140,160&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://bsky.app/profile/blender.org/post/3llvplly7js2c",
+                "frametrail:name": "Bluesky: Flamenco v3.7 Released",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender (@blender.org)",
+                "frametrail:resourceId": "80",
+                "frametrail:attributes": {
+                    "originalType": "bluesky",
+                    "html": "<blockquote class=\"bluesky-embed\" data-bluesky-uri=\"at://did:plc:m2m2ijgl2f2xdbxfwlzujswx/app.bsky.feed.post/3llvplly7js2c\" data-bluesky-cid=\"bafyreigpw6iztmbw44knoh2itxojn2trtjlofgjxb4mhqo33wnij2t6ib4\"><p lang=\"en\">Flamenco v3.7 was just released!\n\n- Load job compiler scripts on demand\n- FFmpeg upgraded to 7.0\n- Fix issue with pausing jobs\n- ... and other goodies!\n\nflamenco.blender.org/download/\n\nFlamenco is Blender&#39;s render farm system.\n\n#b3d #blender3d #renderfarm #YourOwnRenderFarm #devfund</p>&mdash; <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx?ref_src=embed\">Blender (@blender.org)</a> <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx/post/3llvplly7js2c?ref_src=embed\">2025-04-03T10:39:40.780Z</a></blockquote><script async src=\"https://embed.bsky.app/static/embed.js\" charset=\"utf-8\"></script>"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=140,160&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://bsky.app/profile/blender.org/post/3lgdbk42ihs2d",
+                "frametrail:name": "Bluesky: Time to Update Your Blender LTS",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender (@blender.org)",
+                "frametrail:resourceId": "81",
+                "frametrail:attributes": {
+                    "originalType": "bluesky",
+                    "html": "<blockquote class=\"bluesky-embed\" data-bluesky-uri=\"at://did:plc:m2m2ijgl2f2xdbxfwlzujswx/app.bsky.feed.post/3lgdbk42ihs2d\" data-bluesky-cid=\"bafyreibb4m3dpug7ypyek7arbdvigcywch6rqto24vyzwsnosarj4oxfz4\"><p lang=\"en\">It&#39;s time to update your Blender LTS! 🚀\n\n🔸 Blender LTS 4.2.6 → 37 fixes\n🔹 Blender LTS 3.6.20 → 10 fixes\n\nDownload and read the changelog at blender.org/lts\n\n #b3d #DevFund</p>&mdash; <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx?ref_src=embed\">Blender (@blender.org)</a> <a href=\"https://bsky.app/profile/did:plc:m2m2ijgl2f2xdbxfwlzujswx/post/3lgdbk42ihs2d?ref_src=embed\">2025-01-22T11:34:24.708Z</a></blockquote><script async src=\"https://embed.bsky.app/static/embed.js\" charset=\"utf-8\"></script>"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=163,183&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://www.flickr.com/photos/renderfarmfi/6031200025/",
+                "frametrail:name": "Flickr: SIGGRAPH with the Blender Foundation",
+                "frametrail:thumb": "4_1793869999_thumb_flickr-siggraph-with-the-blender-foundation.png",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "RenderfarmFi",
+                "frametrail:resourceId": "82",
+                "frametrail:attributes": {
+                    "originalType": "flickr",
+                    "photoUrl": "https://live.staticflickr.com/6200/6031200025_261157ef10_b.jpg"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=163,183&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Tempelhofer Feld, Berlin",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+                "frametrail:resourceId": "83",
+                "frametrail:attributes": {
+                    "lat": 52.4731,
+                    "lon": 13.4018,
+                    "zoom": 15,
+                    "boundingBox": []
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=186,206&xywh=percent:3,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "wikipedia",
+                "format": "text/html",
+                "value": "https://en.wikipedia.org/wiki/Sintel",
+                "frametrail:name": "Sintel",
+                "frametrail:thumb": "3_1793784351_thumb_sintel.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Wikipedia contributors",
+                "frametrail:resourceId": "74",
+                "frametrail:attributes": {
+                    "extract": "Sintel is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for Pepper&Carrot, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.",
+                    "extract_html": "<p><i><b>Sintel</b></i> is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for <i>Pepper&amp;Carrot</i>, a free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon. Just like the other Blender \"open movies,\" the film was made using Blender, a free and open source software application for animation, created and supported by the Blender Foundation.</p>",
+                    "description": "2010 film",
+                    "articleUrl": "https://en.wikipedia.org/wiki/Sintel",
+                    "wikiLang": "en",
+                    "dir": "ltr"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=186,206&xywh=percent:52,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "urlpreview",
+                "format": "text/html",
+                "source": "https://studio.blender.org/films/",
+                "frametrail:name": "Blender Studio Films",
+                "frametrail:thumb": "4_1793869811_thumb_blender-studio-films.png",
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Studio",
+                "frametrail:resourceId": "78",
+                "frametrail:attributes": {
+                    "description": "The iconic Blender Open Movies. Featuring all the production files, assets, artwork, and never-seen-before content.",
+                    "siteName": "Blender Studio",
+                    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAI2ElEQVRo3tWaW0xU1xrHf3vv2TDDbA7DxQwoQ70hUQeFeiSllfFIjgkxNuqDD20a4+3BNlpDY1qgodJ4VIxtjDHS1hdT09gXk1PiQY3WSNFo6wU1Ti2gATMS6AyICAzIZfY6DzITx4FhsHgOfo97vrXm+6/v9l8XiVHEarVGAX8H1gAOYDZgAWRerehAJ9AIVAOVwFW32z0wkrI0ivFZQCGwAkji/yvtwH+AQ263uzYsgOFVXweUAmlMLmkGvgSOPe8N5QXjdwB7JsGqjyR/A/4J+DRN+83r9fqCAGiatmHY+Bgmr6hALtDq9XprAwCsVuubQMUkXfmRQGRpmlbj9XpbleHQ2QUs5fWROMBkNptPyUDOcLWZ2Fqo6wwNDaHr+qsCUSBJUo6iado2YPlEzixJErNmzSI7OxtFUejo6Ah8n0AxAx2Kpmn/AqZN5MovW7aMb7/9lnXr1lFQUMDTp0+pq6tjaGhookEYFE3T9gGmiQSwatUq3n33XRRFIS4ujry8PBITE7lz5w7d3d3I8oQ1c5Oiadre0Tryy4bPw4cPSUlJIT09HVmWUVWV7OxsMjMzaWho4M8//5woT0QrmqZ9OdHx39XVRU1NDZIkkZmZiaqqSJLEG2+8gcPh4NGjRzQ0NKDr+l8FIimappVFqi2EiBhEX18fV65cwe12k5WVhaZpAFgsFpYuXUpMTAxOp5Pe3t6/FFKS1WoVkca22WwmNjY2olV73iiHw0FRUREpKSmBbz6fj7Nnz7Jnzx7q6upQFOXVAnA4HHz44YekpUXG8Z43SAhBUlISsbGxIXp1dXXs3r2bc+fOIYQYd0iNCUDXdVJTU/nxxx/JyMh4JR2po6ODw4cPc/ToUXp6esYVUhFpRkVFYTQaXxkvSEhIoKioiH379mGz2cbVvSMKIUmScDgc5OfnYzQaEUKg6zq6rgcSOycnh4ULF4aMHRoawuVyUV9fHyifVquVjIwM0tLSMBgMQfpXrlzh008/pb6+PiJPRJwDPp8PSZKCYlTXdYxGI++//z6FhYUkJycHjXE6nRw9epQLFy7gdrvp7+8PeDQ5OZn8/Hw2bNjA/Pnzg8ZdunSJrVu30tLSMiaIiMuoLMsBAJIkoes6KSkpfP7552zbtg2LxRKUtCdPnuSTTz6hurqarq4u4uPjSU9PJzU1FUmSaGlpoba2lpqaGqZNm0Z6enpgfFpaGqqqUlNTM2bpjtgDzxsnhGDRokWUlpaSm5sbUjl++eUXtm7dSmtrK3Fxcbz33nusXbuWtLQ0FEWhvb2dn3/+mSNHjtDU1ERqaiqHDx9myZIlgTk6OzvZuHEjFy9eDFtix9XIdF1HVVXWrl1LeXk5drs9xPgnT55QUlKC0+nEbDZTUlJCYWEhU6dOxWQyER0dTXx8PIsWLcJut/Prr7/icrloa2ujoKCA6OhoAIxGIz6fj/Pnz4f1QsT1yufzkZCQQHFxMeXl5dhsthH1bty4wfXr1wFYtmwZH3zwQUii+uXtt99m/fr1GAwGrl27xs2bN4N+f+utt0hOTg5bleRIjZ8/fz6HDh3io48+wmw2j6p7584dent7URSFvLw8TKbwRHfJkiVYLBZ6enr4/fffg35LSUlh+vTpYT1gGCveZVlm5cqVlJSUBCWa//eRQsg/LhzQAB82mVBVFSEE3d3dwVQzOprk5OSXCyFd14mNjWX79u0cOHAgxHi3283p06cZHBwM+p6YmIgsywwNDfHHH3+MCeD+/fs8efIEWZZJTEwM6T9RUVHj78S6rjNz5ky++uorduzYEVQiARoaGvj44485ceJESJ3OysoKcJ6qqipu374dlkL88MMP9PX1ER8fH9IIdV0P8cqYAHRdJycnhyNHjrB69eqgBBRCcPHiRbZs2cK5c+fweDz09vYGjc/OziYvLw8hBC6Xi88++4zLly8HeUoIQWNjI6WlpVRXVwcSPjMzM2iu7u5umpubwxI8w4sxPWXKFL744gsWLFgQpDg4OMiJEycoLy+npaUFVVV58OABLpcrqJPGxMRQWFhIQ0MD9+7do7a2lk2bNvHOO+9gt9tRVZWmpiYuXbpEU1MTPp8Pu93O9u3bAyXUL42NjTx48CBsNza8uPozZsxg3rx5QUpdXV1UVFTw3Xff4fV6A42lra2N8+fPh1CBhQsX8vXXX1NWVsatW7doa2vjp59+orKyMvA/AAaDgdzcXMrKypg7d26IcWfPnuXx48dhAYQ0MlVVWb58eSChXC4XO3fu5NixYwwMDARNJoTA4/GQn58fkic2m438/Hzi4+Pxer0MDAwE5rdYLNjtdjZv3kxRURFz5swJMezevXvs3buXx48fhw2hEanE4sWLKSgowOv1cubMGZxO56irIIRg06ZNlJWVjVgxhBB0dnby8OFD2tvbkSSJpKQkbDZbCGi/9PX1UVxczPHjx8ckcyMC8LvYX+fDTSKEwGQyUVpayvr16196a/g8/a6oqGD//v0MDAyMuUMbkQv5GaefgY61VxgcHOTatWsYjUbsdvuo1GEs8Xq9VFRUcPDgQZ4+fRrR9nJcZC4ciP7+fi5fvkxLSwuzZs0iISEh4v2tEIK7d++ya9cuvv/+e/r7+yMeK1mtVh8TdO/lp9rTp09nzZo1rFixgtmzZ49IKYQQ9PT0UF9fT1VVFZWVlTQ3N4/3iEWXrFbrIyBhok+m/bQiIyODefPmYbPZiIuLCyS1y+Xi7t271NfX09nZGXIUE+l5gGS1Wn8bPmKfcPHvnf3kzm+gfz8daZ6FkasyUPOqThskSUJRFAwGQ9DqyrKMwWBAUZS/erRYI/PsHtbD6yceoFIGrgJnXkMAp4QQV+XhO9eDgOs1Mt4FHPJ4PAPKcANp1TSth2f3sOokN74XKHa73VUQfE/sBHw8u4dVJ7Hxu4FvQi66vV6vT9O034BW4E2e3YxPtrApBr55/qnBaI893gS2ASuZHI89TgEH3G73rZBSPdqo4QvwHGAV8A9gJv/b5zb3h3vUv4UQ1z0ez4jPbf4LcvSCkOBV2HwAAAAASUVORK5CYII="
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T21:03:06.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=186,206&xywh=percent:3,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "mastodon",
+                "format": "text/html",
+                "source": "https://mastodon.social/@Blender/115825586012782892",
+                "frametrail:name": "Mastodon: Happy Birthday, Blender",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
+                "frametrail:resourceId": "67",
+                "frametrail:attributes": {
+                    "instance": "mastodon.social"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T21:03:13.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=186,206&xywh=percent:52,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Text",
+                "frametrail:type": "webpage",
+                "format": "text/html",
+                "value": "https://durian.blender.org/",
+                "frametrail:name": "Sintel Website",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "Copyright",
+                "frametrail:licenseAttribution": "Blender Foundation",
+                "frametrail:resourceId": "70",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:03:20.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=209,229&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Blender HQ, Amsterdam",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "© OpenStreetMap contributors",
+                "frametrail:resourceId": "84",
+                "frametrail:attributes": {
+                    "lat": 52.4001,
+                    "lon": 4.9311,
+                    "zoom": 17,
+                    "boundingBox": []
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:03:27.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=209,229&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Location (as Made, Amsterdam)",
+                "frametrail:attributes": {
+                    "lat": 52.3730796,
+                    "lon": 4.8924534,
+                    "boundingBox": [
+                        52.2781742,
+                        52.4310638,
+                        4.7287776,
+                        5.0791622
+                    ]
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:03:34.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=232,252&xywh=percent:3,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: OpenStreetMap",
+                "frametrail:attributes": {
+                    "lat": 52.4731,
+                    "lon": 13.4018,
+                    "boundingBox": [
+                        52.4626,
+                        52.4836,
+                        13.3856,
+                        13.418
+                    ],
+                    "tileStyle": "osm-standard"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:03:41.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=232,252&xywh=percent:52,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Light",
+                "frametrail:attributes": {
+                    "lat": 52.4731,
+                    "lon": 13.4018,
+                    "boundingBox": [
+                        52.4671,
+                        52.4791,
+                        13.3918,
+                        13.4118
+                    ],
+                    "zoom": 14,
+                    "tileStyle": "light"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T21:03:48.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=232,252&xywh=percent:3,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Dark",
+                "frametrail:attributes": {
+                    "lat": 52.4731,
+                    "lon": 13.4018,
+                    "boundingBox": [
+                        52.4671,
+                        52.4791,
+                        13.3918,
+                        13.4118
+                    ],
+                    "zoom": 14,
+                    "tileStyle": "dark"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T21:03:55.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=232,252&xywh=percent:52,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Soft",
+                "frametrail:attributes": {
+                    "lat": 52.4731,
+                    "lon": 13.4018,
+                    "boundingBox": [
+                        52.4671,
+                        52.4791,
+                        13.3918,
+                        13.4118
+                    ],
+                    "zoom": 14,
+                    "tileStyle": "soft"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:04:02.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=255,275&xywh=percent:3,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Sepia",
+                "frametrail:attributes": {
+                    "lat": 52.3609,
+                    "lon": 4.8852,
+                    "boundingBox": [
+                        52.3549,
+                        52.3669,
+                        4.8752,
+                        4.8952
+                    ],
+                    "zoom": 15,
+                    "tileStyle": "sepia"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:04:09.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=255,275&xywh=percent:52,4,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Humanitarian",
+                "frametrail:attributes": {
+                    "lat": 52.3609,
+                    "lon": 4.8852,
+                    "boundingBox": [
+                        52.3549,
+                        52.3669,
+                        4.8752,
+                        4.8952
+                    ],
+                    "zoom": 15,
+                    "tileStyle": "humanitarian"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-15T21:04:16.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=255,275&xywh=percent:3,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map Style: Topographic",
+                "frametrail:attributes": {
+                    "lat": 46.5585,
+                    "lon": 7.9608,
+                    "boundingBox": [
+                        46.5525,
+                        46.5645,
+                        7.9508,
+                        7.9708
+                    ],
+                    "zoom": 12,
+                    "tileStyle": "opentopomap"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-15T21:04:23.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=255,275&xywh=percent:52,52,45,44"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Map without Marker, Controls Off",
+                "frametrail:attributes": {
+                    "lat": 52.5163,
+                    "lon": 13.3777,
+                    "boundingBox": [
+                        52.5103,
+                        52.5223,
+                        13.3677,
+                        13.3877
+                    ],
+                    "zoom": 16,
+                    "marker": {
+                        "show": false
+                    },
+                    "controls": {
+                        "dragging": false,
+                        "scrollWheelZoom": false,
+                        "zoomControl": false
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-15T21:04:30.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=278,298&xywh=percent:3,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Marker in a Fixed Colour",
+                "frametrail:attributes": {
+                    "lat": 52.5163,
+                    "lon": 13.3777,
+                    "boundingBox": [
+                        52.5103,
+                        52.5223,
+                        13.3677,
+                        13.3877
+                    ],
+                    "zoom": 16,
+                    "marker": {
+                        "color": "#e0a53a"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-15T21:04:37.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610423_sample-6m-green.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=278,298&xywh=percent:52,6,45,88"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "location",
+                "format": "application/x-frametrail-location",
+                "source": "",
+                "frametrail:name": "Marker in the Theme's Text Colour",
+                "frametrail:attributes": {
+                    "lat": 52.5163,
+                    "lon": 13.3777,
+                    "boundingBox": [
+                        52.5103,
+                        52.5223,
+                        13.3677,
+                        13.3877
+                    ],
+                    "zoom": 16,
+                    "marker": {
+                        "color": "theme:text"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

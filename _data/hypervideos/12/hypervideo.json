@@ -1,0 +1,593 @@
+{
+    "meta": {
+        "name": "Paired Phone: Every View Type",
+        "description": "What a paired phone shows (Pair phones in the player's controls): every view type as a tab, the collection both as a list (Medium) and as a slideshow (Large). The player keeps chapter steps at the top; its annotations at the bottom and its transcript at the right are hidden while a phone is paired.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794646800000,
+        "lastchanged": 1794907800000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "Chapters",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "chapterStyle": "steps"
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "TimedContent",
+                    "name": "Annotations",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "hideWhenPaired": true
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "Transcript",
+                    "name": "Transcript",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "hideWhenPaired": true
+                }
+            ],
+            "areaCompanion": [
+                {
+                    "type": "TimedContent",
+                    "name": "Slideshow",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-picture",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "TimedContent",
+                    "name": "Annotations",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-docs",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "CustomHTML",
+                    "name": "Notes",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "<h2>Custom HTML</h2>\n<p>Laborum mauris et mauris tempor pariatur euismod. Incididunt ad nulla mauris ut magna euismod luctus duis.</p>\n<div class=\"timebased\" data-start=\"0\" data-end=\"20\"><h4>0:00</h4><p>Ut nulla tempor ea culpa cupidatat irure etiam risus in.</p></div>\n<div class=\"timebased\" data-start=\"20\" data-end=\"40\"><h4>0:20</h4><ul><li>Nec tempor nullam excepteur.</li><li>Id id qui et ullamco.</li></ul></div>\n<div class=\"timebased\" data-start=\"40\" data-end=\"60\"><h4>0:40</h4><p>Lobortis pharetra sunt est a est sint gravida est donec. <a href=\"https://www.blender.org/\" target=\"_blank\">blender.org</a>.</p></div>\n<div class=\"timebased\" data-start=\"60\" data-end=\"80\"><h4>1:00</h4><p>Risus dolor orci ullamco mi quis ullamco risus culpa in.</p></div>\n<div class=\"timebased\" data-start=\"80\" data-end=\"100\"><h4>1:20</h4><table><tr><th>Lorem</th><th>Ipsum</th></tr><tr><td>aliqua proident</td><td>28</td></tr></table></div>\n<div class=\"timebased\" data-start=\"100\" data-end=\"120\"><h4>1:40</h4><p>Bibendum nostrud ad proident exercitation dolore duis adipiscing est et.</p></div>\n<div class=\"timebased\" data-start=\"120\" data-end=\"140\"><h4>2:00</h4><ul><li>Ea ligula incididunt ad.</li><li>Etiam eu luctus orci commodo.</li></ul></div>\n<div class=\"timebased\" data-start=\"140\" data-end=\"160\"><h4>2:20</h4><p>Minim pretium sunt enim consequat mauris sit dolore anim aute.</p></div>\n<div class=\"timebased\" data-start=\"160\" data-end=\"180\"><h4>2:40</h4><p>Ex elit integer ullamcorper veniam fugiat ut et nisi laboris. <a href=\"https://www.blender.org/\" target=\"_blank\">blender.org</a>.</p></div>\n<div class=\"timebased\" data-start=\"180\" data-end=\"200\"><h4>3:00</h4><table><tr><th>Lorem</th><th>Ipsum</th></tr><tr><td>laboris commodo</td><td>63</td></tr></table></div>\n<div class=\"timebased\" data-start=\"200\" data-end=\"220\"><h4>3:20</h4><p>Eros tellus a ligula nibh pariatur tellus nullam est qui.</p></div>\n<div class=\"timebased\" data-start=\"220\" data-end=\"240\"><h4>3:40</h4><ul><li>Nulla cillum dolore esse.</li><li>Adipiscing culpa sapien magna tincidunt.</li></ul></div>\n<div class=\"timebased\" data-start=\"240\" data-end=\"260\"><h4>4:00</h4><p>Nulla enim elit commodo veniam eiusmod eu ullamco magna qui.</p></div>\n<div class=\"timebased\" data-start=\"260\" data-end=\"280\"><h4>4:20</h4><p>Aliqua eros adipiscing laborum aliquip gravida anim vulputate luctus excepteur.</p></div>\n<div class=\"timebased\" data-start=\"280\" data-end=\"300\"><h4>4:40</h4><table><tr><th>Lorem</th><th>Ipsum</th></tr><tr><td>aute nulla</td><td>98</td></tr></table></div>\n<div class=\"timebased\" data-start=\"300\" data-end=\"320\"><h4>5:00</h4><p>Vulputate duis culpa sunt tempor in est ac lacus vehicula.</p></div>\n<div class=\"timebased\" data-start=\"320\" data-end=\"340\"><h4>5:20</h4><ul><li>Ad labore veniam sollicitudin.</li><li>Cupidatat nostrud veniam minim lorem.</li></ul></div>\n<div class=\"timebased\" data-start=\"340\" data-end=\"360\"><h4>5:40</h4><p>Culpa orci cillum pariatur eu euismod nibh et velit do.</p></div>\n<div class=\"timebased\" data-start=\"360\" data-end=\"380\"><h4>6:00</h4><p>Ut ullamco et eros ad vehicula et a officia varius.</p></div>\n<div class=\"timebased\" data-start=\"380\" data-end=\"400\"><h4>6:20</h4><table><tr><th>Lorem</th><th>Ipsum</th></tr><tr><td>mauris occaecat</td><td>133</td></tr></table></div>\n<div class=\"timebased\" data-start=\"400\" data-end=\"420\"><h4>6:40</h4><p>Dolore turpis ullamco tempor nulla gravida laborum eu in aliqua. <a href=\"https://www.blender.org/\" target=\"_blank\">blender.org</a>.</p></div>\n<div class=\"timebased\" data-start=\"420\" data-end=\"440\"><h4>7:00</h4><ul><li>Risus dolore quis curabitur.</li><li>A sollicitudin esse aute odio.</li></ul></div>\n<div class=\"timebased\" data-start=\"440\" data-end=\"460\"><h4>7:20</h4><p>Magna nullam lacus tincidunt ut risus ea dolor risus lacus.</p></div>\n<div class=\"timebased\" data-start=\"460\" data-end=\"480\"><h4>7:40</h4><p>Dolore cupidatat tellus a bibendum quam laborum maecenas turpis mi.</p></div>\n<div class=\"timebased\" data-start=\"480\" data-end=\"500\"><h4>8:00</h4><table><tr><th>Lorem</th><th>Ipsum</th></tr><tr><td>est in</td><td>168</td></tr></table></div>\n<div class=\"timebased\" data-start=\"500\" data-end=\"520\"><h4>8:20</h4><p>Qui laboris tempor odio fermentum donec consectetur felis a eu.</p></div>\n<div class=\"timebased\" data-start=\"520\" data-end=\"540\"><h4>8:40</h4><ul><li>Labore minim duis ac.</li><li>Risus reprehenderit culpa magna in.</li></ul></div>\n<div class=\"timebased\" data-start=\"540\" data-end=\"560\"><h4>9:00</h4><p>Risus felis turpis ullamcorper dolor consequat nisi mi quis ut.</p></div>\n<div class=\"timebased\" data-start=\"560\" data-end=\"580\"><h4>9:20</h4><p>Magna donec orci curabitur et ea et eros proident elit.</p></div>",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-file-code",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Transcript",
+                    "name": "Transcript",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-doc-text",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Transcript",
+                    "name": "Transcript (Large)",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": true,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Timelines",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-tasks",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Chapters",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-list-bullet",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                },
+                {
+                    "type": "Chapters",
+                    "name": "Chapter Steps",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "large",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "chapterStyle": "steps"
+                },
+                {
+                    "type": "QuizResults",
+                    "name": "Quiz Results",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "icon-ok-circled",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=154,164&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Multiple Choice",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Example Question: Multiple Choice (One Correct Answer)",
+                    "answers": [
+                        {
+                            "text": "Correct Answer",
+                            "correct": true,
+                            "action": "",
+                            "feedback": "Right! The video plays on."
+                        },
+                        {
+                            "text": "Wrong Answer",
+                            "correct": false,
+                            "action": "jumpToTime",
+                            "actionTarget": 150,
+                            "feedback": "Not quite: watch this part again."
+                        },
+                        {
+                            "text": "Another Wrong Answer",
+                            "correct": false,
+                            "action": "pause",
+                            "feedback": "Not quite. The video stays paused until you play it."
+                        }
+                    ]
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=224.8,234.8&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Several Correct Answers",
+                "frametrail:attributes": {
+                    "questionType": "multiSelect",
+                    "question": "Example Question: Several Correct Answers (Choose All That Apply)",
+                    "answers": [
+                        {
+                            "text": "Correct Answer",
+                            "correct": true
+                        },
+                        {
+                            "text": "Wrong Answer",
+                            "correct": false
+                        },
+                        {
+                            "text": "Another correct answer",
+                            "correct": true
+                        },
+                        {
+                            "text": "Another Wrong Answer",
+                            "correct": false
+                        }
+                    ],
+                    "onAnswered": {
+                        "action": "",
+                        "feedback": "Two of the four answers were correct."
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=295.5,305.5&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Rating (10) with Countdown",
+                "frametrail:attributes": {
+                    "questionType": "rating",
+                    "question": "Example Question: Rating (Scale of 10, Countdown of 20 Seconds)",
+                    "ratingScale": 10,
+                    "onAnswered": {
+                        "action": "",
+                        "feedback": "Thanks for rating."
+                    },
+                    "countdown": 20
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=366.3,376.3&xywh=percent:22,12,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Poll with a Default Answer",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Example Poll: No Correct Answer, a Default Answer and a Countdown of 15 Seconds",
+                    "answers": [
+                        {
+                            "text": "Answer That Opens a Link",
+                            "correct": false,
+                            "action": "openUrl",
+                            "actionTarget": "https://studio.blender.org/films/",
+                            "feedback": "Here is a link to the open movies."
+                        },
+                        {
+                            "text": "Default Answer (Chosen When Nobody Answers)",
+                            "correct": false,
+                            "action": "",
+                            "default": true
+                        },
+                        {
+                            "text": "Answer That Jumps to Another Hypervideo",
+                            "correct": false,
+                            "action": "jumpToHypervideo",
+                            "actionTarget": "22",
+                            "actionTargetTime": 70
+                        }
+                    ],
+                    "countdown": 15
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Chapter 1: Luctus Risus",
+            "description": "Nullam est in amet tellus laboris esse"
+        },
+        {
+            "start": 118.5,
+            "title": "Chapter 2: Etiam Magna",
+            "description": "Anim aute donec dolor a et et"
+        },
+        {
+            "start": 237,
+            "title": "Chapter 3: Veniam Nec",
+            "description": "Non est elit in eros et fermentum"
+        },
+        {
+            "start": 355.5,
+            "title": "Chapter 4: Ea Elit",
+            "description": "Mauris exercitation varius consequat a lacus cupidatat"
+        },
+        {
+            "start": 474,
+            "title": "Chapter 5: Commodo Turpis",
+            "description": "Sint exercitation est elit sed est sint"
+        }
+    ],
+    "subtitles": [
+        {
+            "src": "en.vtt",
+            "srclang": "en"
+        }
+    ]
+}

@@ -1,0 +1,245 @@
+{
+    "meta": {
+        "name": "Clipped Video (In and Out Points)",
+        "description": "The hypervideo shows Big Buck Bunny from 1:00 to 3:00 (the clip's in and out points) and the time of the clip in the controls. Chapters, overlays, annotations and subtitles are at times of the whole film; the chapter cards take their pictures from the film's scrub sprite. At the out point the hypervideo ends and its onEnded code opens the right area.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1795078800000,
+        "lastchanged": 1795339800000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": true,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "Chapters",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "TimedContent",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "contentSize": "medium",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": true,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 60,
+            "out": 180
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": "hypervideo.openLayoutArea('right');"
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=61,69&xywh=percent:4,6,44,22.6749"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Where the Clip Starts",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 26px;\"&gt;This clip starts at 1:00 of the film and ends at 3:00.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff",
+                        "background": "rgba(0, 0, 0, 0.55)",
+                        "padding": 12
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=100,110&xywh=percent:62,8,34,34"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/jpg",
+                "source": "4_1793869247_big-buck-bunny-meadow.jpg",
+                "frametrail:name": "Still: Meadow (JPG)",
+                "frametrail:thumb": "4_1793869247_thumb_big-buck-bunny-meadow.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+                "frametrail:resourceId": "42",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-19T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610141_big-buck-bunny-full.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=130,140&xywh=percent:40,30,20,30"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Back to the Start of the Clip",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 5,
+                    "shape": "circle",
+                    "borderRadius": 10,
+                    "action": "jumpToTime",
+                    "actionTarget": 60
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        }
+    ],
+    "chapters": [
+        {
+            "start": 60,
+            "title": "Chapter 1: Luctus Risus",
+            "description": "Nullam est in amet tellus laboris esse"
+        },
+        {
+            "start": 84,
+            "title": "Chapter 2: Etiam Magna",
+            "description": "Anim aute donec dolor a et et"
+        },
+        {
+            "start": 108,
+            "title": "Chapter 3: Veniam Nec",
+            "description": "Non est elit in eros et fermentum"
+        },
+        {
+            "start": 132,
+            "title": "Chapter 4: Ea Elit",
+            "description": "Mauris exercitation varius consequat a lacus cupidatat"
+        },
+        {
+            "start": 156,
+            "title": "Chapter 5: Commodo Turpis",
+            "description": "Sint exercitation est elit sed est sint"
+        }
+    ],
+    "subtitles": [
+        {
+            "src": "en.vtt",
+            "srclang": "en"
+        }
+    ]
+}

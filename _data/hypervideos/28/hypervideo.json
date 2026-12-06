@@ -1,0 +1,143 @@
+{
+    "meta": {
+        "name": "Autoplay and Jumps: Part 2",
+        "description": "Made by Ada. Plays by itself when Part 1 jumps here. A quiz without a correct answer whose answers jump back to Part 1 or on to the Example Quiz; nobody answering within 12 seconds stays here.",
+        "thumb": "1_1793610282_thumb_sample-20s-red.png",
+        "creator": "Ada",
+        "creatorId": "2",
+        "created": 1795338000000,
+        "lastchanged": 1795599000000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "autoplay": true,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "6",
+            "src": "1_1793610282_sample-20s-red.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-22T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610282_sample-20s-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.5,4.5&xywh=percent:10,10,80,16.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part 2",
+                "frametrail:attributes": {
+                    "text": "&lt;p class=\"ql-align-center\"&gt;&lt;span style=\"font-size: 50px;\"&gt;Part 2&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-22T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610282_sample-20s-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=6,18&xywh=percent:22,14,56,70"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quiz: Where to Now?",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Where to now?",
+                    "answers": [
+                        {
+                            "text": "Back to Part 1",
+                            "correct": false,
+                            "action": "jumpToHypervideo",
+                            "actionTarget": "27",
+                            "actionTargetTime": 0
+                        },
+                        {
+                            "text": "On to the Example Quiz",
+                            "correct": false,
+                            "action": "jumpToHypervideo",
+                            "actionTarget": "21"
+                        },
+                        {
+                            "text": "Stay Here",
+                            "correct": false,
+                            "action": "",
+                            "default": true
+                        }
+                    ],
+                    "countdown": 12
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true
+        }
+    ],
+    "subtitles": []
+}

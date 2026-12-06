@@ -1,0 +1,133 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-20T22:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "question"
+        ],
+        "frametrail:pause": true,
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://player.vimeo.com/video/1132937",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=2,14"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "quiz",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Quiz Annotation: Multiple Choice",
+            "frametrail:attributes": {
+                "questionType": "multipleChoice",
+                "question": "Quiz in an Annotation: Which Film Is About a Dragon?",
+                "answers": [
+                    {
+                        "text": "Big Buck Bunny",
+                        "correct": false,
+                        "action": "",
+                        "feedback": "No, that one is about a rabbit."
+                    },
+                    {
+                        "text": "Correct Answer: Sintel",
+                        "correct": true,
+                        "action": ""
+                    },
+                    {
+                        "text": "Tears of Steel",
+                        "correct": false,
+                        "action": ""
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-20T22:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://player.vimeo.com/video/1132937",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=250,262"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "codepen",
+            "format": "text/html",
+            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+            "frametrail:name": "CodePen: Big Buck Bunny Video Player",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "Copyright",
+            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
+            "frametrail:resourceId": "63",
+            "frametrail:attributes": {}
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-20T22:01:21.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://player.vimeo.com/video/1132937",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=312,324"
+            }
+        },
+        "body": {
+            "type": "Image",
+            "frametrail:type": "figma",
+            "format": "text/html",
+            "source": "https://www.figma.com/file/2QBFVtXKBTfudbdqBIQ8eW/Open-sources-design-for-developers",
+            "frametrail:name": "Figma: Open Source Design for Developers",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Figma Community",
+            "frametrail:resourceId": "65",
+            "frametrail:attributes": {}
+        }
+    }
+]

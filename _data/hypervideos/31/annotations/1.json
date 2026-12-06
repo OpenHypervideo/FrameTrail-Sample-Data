@@ -1,0 +1,78 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-23T22:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "important"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=20,28"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Important: First Group, One",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Ex luctus adipiscing tellus do esse pretium gravida elit reprehenderit eu eu ut enim ut gravida.&lt;/p&gt;",
+                "title": "Important: First Group, One"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo test",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-23T22:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "background"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=120,128"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Background: One",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Commodo dolor vulputate aute non enim mauris ut lorem est est risus varius odio sit turpis.&lt;/p&gt;",
+                "title": "Background: One"
+            }
+        }
+    }
+]

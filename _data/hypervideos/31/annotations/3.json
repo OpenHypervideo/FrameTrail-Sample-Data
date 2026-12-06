@@ -1,0 +1,79 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ben",
+            "type": "Person",
+            "id": "3"
+        },
+        "created": "2026-11-24T00:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "important"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=80,88"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Important: Second Group",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Excepteur id amet in elit donec mauris est nisi voluptate bibendum mollit euismod cupidatat eiusmod qui.&lt;/p&gt;",
+                "title": "Important: Second Group"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ben",
+            "type": "Person",
+            "id": "3"
+        },
+        "created": "2026-11-24T00:01:14.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "background"
+        ],
+        "frametrail:pause": true,
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610329_sample-6m-blue.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=200,206"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "Background: Pauses the Video at Its Start",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;Orci id a ut ipsum elit eu consectetur nisi deserunt duis in mollit sollicitudin integer a.&lt;/p&gt;",
+                "title": "Background: Pauses the Video at Its Start"
+            }
+        }
+    }
+]

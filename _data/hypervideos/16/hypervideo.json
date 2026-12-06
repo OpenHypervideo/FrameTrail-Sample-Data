@@ -1,0 +1,1445 @@
+{
+    "meta": {
+        "name": "Overlays: Text and Shapes",
+        "description": "Every text tile of the overlay gallery at least twice: text (with a title, a link, lists and the editor's sizes, colours, alignment and fonts), rectangles, rounded rectangles, circles, speech bubbles in all eight directions, clouds (also without a tail), block arrows in four directions, quotes, notifications and Custom HTML. Shapes as made (theme colours, no text) and with fixed colours.",
+        "thumb": "1_1793610470_thumb_sample-6m-orange.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794819600000,
+        "lastchanged": 1795080600000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "10",
+            "src": "1_1793610470_sample-6m-orange.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,11&xywh=percent:10.5,17.5556,30,16.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 50px;\"&gt;Text&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,11&xywh=percent:54.5,4,40,65.1111"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text with Title, Link and List",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. &lt;a href=\"https://www.blender.org/\" rel=\"noopener noreferrer\" target=\"_blank\"&gt;A link.&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;&lt;li data-list=\"bullet\"&gt;&lt;span style=\"font-size: 20px;\"&gt;In mauris est integer.&lt;/span&gt;&lt;/li&gt;&lt;li data-list=\"bullet\"&gt;&lt;span style=\"font-size: 20px;\"&gt;Id nibh ullamco tempor et.&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;",
+                    "box": {
+                        "textColor": "#ffffff",
+                        "background": "rgba(0, 0, 0, 0.55)",
+                        "padding": 14,
+                        "shape": "rounded",
+                        "radius": 8
+                    },
+                    "autoSize": "height",
+                    "title": "A Text with a Title"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2,11&xywh=percent:10.5,63.7778,30,20.4444"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text in Theme Colours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Theme colours: they change with the theme&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "theme:text",
+                        "background": "theme:background",
+                        "padding": 12
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=13,22&xywh=percent:5.5,12.3334,40,27.3333"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text: Sizes, Colours, Alignment, Fonts",
+                "frametrail:attributes": {
+                    "text": "&lt;p class=\"ql-align-center\"&gt;&lt;span style=\"font-size: 32px; color: rgb(224, 165, 58);\"&gt;Centred, 32 px&lt;/span&gt;&lt;/p&gt;&lt;p class=\"ql-align-right\"&gt;&lt;span style=\"font-size: 16px; font-family: Montserrat;\"&gt;Right aligned, 16 px, Montserrat&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;&lt;li data-list=\"ordered\"&gt;&lt;span style=\"font-size: 18px;\"&gt;One&lt;/span&gt;&lt;/li&gt;&lt;li data-list=\"ordered\"&gt;&lt;span style=\"font-size: 18px;\"&gt;Two&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=13,22&xywh=percent:54.5,8,40,36"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "Custom HTML: Card",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font: 16px/1.4 sans-serif; color: #fff; background: rgba(31, 111, 235, 0.85); padding: 16px; border-radius: 10px;\"&gt;&lt;h3 style=\"margin: 0 0 6px;\"&gt;Custom HTML&lt;/h3&gt;&lt;p style=\"margin: 0;\"&gt;Et adipiscing consequat orci incididunt mollit gravida pariatur congue donec euismod magna.&lt;/p&gt;&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,33&xywh=percent:15.5,16,20,20"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rectangle",
+                "frametrail:attributes": {
+                    "text": "",
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,33&xywh=percent:62.5,18,24,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rectangle with Text, Fixed Colours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Rectangle&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "#1f6feb",
+                        "textColor": "#ffffff",
+                        "padding": 16
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,33&xywh=percent:15.5,64,20,20"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rounded Rectangle",
+                "frametrail:attributes": {
+                    "text": "",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,33&xywh=percent:62.5,66,24,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rounded Rectangle with a Border",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Rounded&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "radius": 18,
+                        "borderWidth": 3,
+                        "borderColor": "theme:text"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,44&xywh=percent:19.5,15.34,12,21.33"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Circle",
+                "frametrail:attributes": {
+                    "text": "",
+                    "box": {
+                        "shape": "circle",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,44&xywh=percent:66.5,11.78,16,28.44"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Circle with Text, Fixed Colours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Circle&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "circle",
+                        "background": "#e0a53a",
+                        "textColor": "#1a1a1a",
+                        "padding": 16
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,44&xywh=percent:5.5,53.6667,40,40.6667"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quote",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 30px;\"&gt;“A short, memorable quote.”&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 18px;\"&gt;— Name, Role&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 32,
+                        "radius": 6,
+                        "borderWidth": 0
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut"
+                        }
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=35,44&xywh=percent:57.5,60.3334,34,27.3333"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Notification",
+                "frametrail:attributes": {
+                    "title": "Did you know?",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Short message text …&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "titleColor": "theme:accent",
+                        "padding": 22,
+                        "radius": 16,
+                        "shadow": true
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromTop",
+                            "duration": 600,
+                            "ease": "springQuick"
+                        },
+                        "out": {
+                            "preset": "slideToTop"
+                        }
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=46,55&xywh=percent:12.5,15.5556,26,20.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Hello!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "downLeft",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=46,55&xywh=percent:61.5,11.7778,26,28.4444"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing downRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing downRight!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "downRight",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=46,55&xywh=percent:12.5,63.5556,26,20.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing upLeft",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing upLeft!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "upLeft",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=46,55&xywh=percent:61.5,63.5556,26,20.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing upRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing upRight!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "upRight",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:03:06.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=57,66&xywh=percent:12.5,18.6667,26,14.6667"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing left",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing left!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "left",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:03:13.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=57,66&xywh=percent:61.5,18.6667,26,14.6667"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing right",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing right!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "right",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:03:20.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=57,66&xywh=percent:12.5,63.5556,26,20.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing up",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing up!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "up",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:03:27.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=57,66&xywh=percent:61.5,63.5556,26,20.8889"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Speech Bubble, Pointing down",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Pointing down!&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "speechBubble",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "down",
+                        "radius": 20,
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:03:34.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,77&xywh=percent:11.5,8.042,28,35.9161"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Cloud",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Hmm …&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "cloud",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "downLeft",
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:03:41.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,77&xywh=percent:60.5,4,28,46.6013"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Cloud, Pointing upRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Hmm, up there?&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "cloud",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "upRight",
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:03:48.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,77&xywh=percent:11.5,60.4864,28,27.0272"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Cloud without a Tail",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;No tail&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "cloud",
+                        "background": "theme:background",
+                        "textColor": "theme:text",
+                        "padding": 16,
+                        "direction": "none",
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:03:55.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,77&xywh=percent:60.5,52,28,46.6013"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Cloud in Fixed Colours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Fixed colours&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "cloud",
+                        "background": "#ffffff",
+                        "textColor": "#333333",
+                        "padding": 16,
+                        "direction": "downRight",
+                        "shadow": true
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:04:02.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=79,88&xywh=percent:13.5,18,24,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Block Arrow",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Look here&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "arrow",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "direction": "right"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:04:09.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=79,88&xywh=percent:62.5,18,24,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Block Arrow, Pointing left",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Back there&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "arrow",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "direction": "left"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:04:16.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=79,88&xywh=percent:19.5,60,12,28"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Block Arrow, Pointing up",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Look&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "arrow",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "direction": "up"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:04:23.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=79,88&xywh=percent:68.5,60,12,28"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Block Arrow, Pointing down",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Look&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "arrow",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "direction": "down"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-16T09:04:30.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=90,99&xywh=percent:5.5,4,40,46.2222"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Quote in Fixed Colours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 26px;\"&gt;“Mollit officia officia ut felis velit culpa voluptate turpis turpis.”&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 18px;\"&gt;— Ada&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "#fdf6e3",
+                        "textColor": "#073642",
+                        "padding": 32,
+                        "radius": 6,
+                        "borderWidth": 0
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut"
+                        }
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:04:37.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=90,99&xywh=percent:57.5,8.2222,34,35.5556"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Notification in Fixed Colours",
+                "frametrail:attributes": {
+                    "title": "Fixed colours",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Voluptate officia a nisi eros ut.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "#073642",
+                        "textColor": "#fdf6e3",
+                        "titleColor": "#e0a53a",
+                        "padding": 22,
+                        "radius": 16,
+                        "shadow": true
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromTop",
+                            "duration": 600,
+                            "ease": "springQuick"
+                        },
+                        "out": {
+                            "preset": "slideToTop"
+                        }
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-16T09:04:44.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610470_sample-6m-orange.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=90,99&xywh=percent:54.5,56,40,36"
+                }
+            },
+            "body": {
+                "frametrail:type": "html",
+                "source": "",
+                "frametrail:name": "Custom HTML: Progress",
+                "frametrail:attributes": {
+                    "text": "&lt;div style=\"font: 15px sans-serif; color: #fff;\"&gt;&lt;p&gt;Progress, drawn in HTML:&lt;/p&gt;&lt;div style=\"height: 14px; background: rgba(255, 255, 255, 0.25); border-radius: 7px;\"&gt;&lt;div style=\"width: 64%; height: 100%; background: #2fa37a; border-radius: 7px;\"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

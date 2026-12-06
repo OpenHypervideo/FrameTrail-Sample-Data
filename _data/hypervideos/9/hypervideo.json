@@ -1,0 +1,95 @@
+{
+    "meta": {
+        "name": "Layout Area: Ring (Small, Gap 0)",
+        "description": "The circular layout area: a collection shown as rings of small thumbnails around the video, with no gap between them (ringGap 0). With 42 annotations it takes more than one ring; at 768 px or less it becomes a strip below the video. A small Timelines view at the bottom.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794517200000,
+        "lastchanged": 1794778200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "Timelines",
+                    "name": "",
+                    "description": "",
+                    "cssClass": "",
+                    "html": "",
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "text": "",
+                        "users": []
+                    },
+                    "transcriptSource": "",
+                    "mode": "slide",
+                    "axis": "x",
+                    "contentSize": "small",
+                    "autoSync": false,
+                    "onClickContentItem": "",
+                    "icon": "",
+                    "showTranscriptSearch": false,
+                    "initClosed": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [],
+            "areaCircular": [
+                {
+                    "name": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "initClosed": false,
+                    "type": "TimedContent",
+                    "contentSize": "small",
+                    "ringGap": 0,
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "onClickContentItem": "",
+                    "html": "",
+                    "transcriptSource": "",
+                    "showTranscriptSearch": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "description": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "autoSync": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "subtitles": []
+}

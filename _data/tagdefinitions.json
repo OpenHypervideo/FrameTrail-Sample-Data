@@ -1,0 +1,194 @@
+{
+    "important": {
+        "label": "Important",
+        "description": "Items worth a closer look."
+    },
+    "background": {
+        "label": "Background",
+        "description": "Context and background information."
+    },
+    "question": {
+        "label": "Question",
+        "description": "Something to think about, or a quiz."
+    },
+    "media": {
+        "label": "Media",
+        "description": "Pictures, videos and sounds."
+    },
+    "lorem-ipsum": {
+        "label": "Lorem Ipsum",
+        "description": "Placeholder text."
+    },
+    "open-movie": {
+        "label": "Open Movie",
+        "description": "About the open movies of the Blender Foundation."
+    },
+    "tempelhofer-feld": {
+        "label": "Tempelhofer Feld",
+        "description": "About the park in Berlin."
+    },
+    "a-tag-with-a-very-long-label-that-goes-o": {
+        "label": "A Tag with a Very Long Label That Goes On and On to Test How Labels Wrap",
+        "description": ""
+    },
+    "volume-tag-01": {
+        "label": "Volume Tag 01",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-02": {
+        "label": "Volume Tag 02",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-03": {
+        "label": "Volume Tag 03",
+        "description": ""
+    },
+    "volume-tag-04": {
+        "label": "Volume Tag 04",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-05": {
+        "label": "Volume Tag 05",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-06": {
+        "label": "Volume Tag 06",
+        "description": ""
+    },
+    "volume-tag-07": {
+        "label": "Volume Tag 07",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-08": {
+        "label": "Volume Tag 08",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-09": {
+        "label": "Volume Tag 09",
+        "description": ""
+    },
+    "volume-tag-10": {
+        "label": "Volume Tag 10",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-11": {
+        "label": "Volume Tag 11",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-12": {
+        "label": "Volume Tag 12",
+        "description": ""
+    },
+    "volume-tag-13": {
+        "label": "Volume Tag 13",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-14": {
+        "label": "Volume Tag 14",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-15": {
+        "label": "Volume Tag 15",
+        "description": ""
+    },
+    "volume-tag-16": {
+        "label": "Volume Tag 16",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-17": {
+        "label": "Volume Tag 17",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-18": {
+        "label": "Volume Tag 18",
+        "description": ""
+    },
+    "volume-tag-19": {
+        "label": "Volume Tag 19",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-20": {
+        "label": "Volume Tag 20",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-21": {
+        "label": "Volume Tag 21",
+        "description": ""
+    },
+    "volume-tag-22": {
+        "label": "Volume Tag 22",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-23": {
+        "label": "Volume Tag 23",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-24": {
+        "label": "Volume Tag 24",
+        "description": ""
+    },
+    "volume-tag-25": {
+        "label": "Volume Tag 25",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-26": {
+        "label": "Volume Tag 26",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-27": {
+        "label": "Volume Tag 27",
+        "description": ""
+    },
+    "volume-tag-28": {
+        "label": "Volume Tag 28",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-29": {
+        "label": "Volume Tag 29",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-30": {
+        "label": "Volume Tag 30",
+        "description": ""
+    },
+    "volume-tag-31": {
+        "label": "Volume Tag 31",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-32": {
+        "label": "Volume Tag 32",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-33": {
+        "label": "Volume Tag 33",
+        "description": ""
+    },
+    "volume-tag-34": {
+        "label": "Volume Tag 34",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-35": {
+        "label": "Volume Tag 35",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-36": {
+        "label": "Volume Tag 36",
+        "description": ""
+    },
+    "volume-tag-37": {
+        "label": "Volume Tag 37",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-38": {
+        "label": "Volume Tag 38",
+        "description": "One of the forty tags of the volume test."
+    },
+    "volume-tag-39": {
+        "label": "Volume Tag 39",
+        "description": ""
+    },
+    "volume-tag-40": {
+        "label": "Volume Tag 40",
+        "description": "One of the forty tags of the volume test."
+    }
+}

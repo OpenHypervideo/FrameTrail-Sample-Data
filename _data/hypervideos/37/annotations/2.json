@@ -1,0 +1,42 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "Ada",
+            "type": "Person",
+            "id": "2"
+        },
+        "created": "2026-11-26T23:01:07.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [],
+        "frametrail:condition": {
+            "level": {
+                "not": "expert"
+            }
+        },
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=12,40"
+            }
+        },
+        "body": {
+            "type": "TextualBody",
+            "frametrail:type": "text",
+            "format": "text/html",
+            "value": "",
+            "frametrail:name": "In Short",
+            "frametrail:attributes": {
+                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;In short: Sintel searches for the baby dragon she once saved, and finds more than she hoped for.&lt;/span&gt;&lt;/p&gt;"
+            }
+        }
+    }
+]

@@ -1,0 +1,669 @@
+{
+    "meta": {
+        "name": "Overlays: Media Files",
+        "description": "Overlays made from uploaded files, two of each kind side by side: JPG and PNG stills, animated GIFs, SVG drawings, videos, sounds and PDFs. Videos and sounds both ways: played on a click, and synchronised with the main video (their timecode runs along with it); a long synchronised sample in a corner at the end.",
+        "thumb": "1_1793610376_thumb_sample-6m-gray.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794690000000,
+        "lastchanged": 1794951000000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "8",
+            "src": "1_1793610376_sample-6m-gray.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4,16&xywh=percent:3,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/jpg",
+                "source": "4_1793869247_big-buck-bunny-meadow.jpg",
+                "frametrail:name": "Still: Meadow (JPG)",
+                "frametrail:thumb": "4_1793869247_thumb_big-buck-bunny-meadow.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+                "frametrail:resourceId": "42",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4,16&xywh=percent:52,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/jpg",
+                "source": "4_1793869294_sintel-dragon.jpg",
+                "frametrail:name": "Still: Dragon (JPG)",
+                "frametrail:thumb": "4_1793869294_thumb_sintel-dragon.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+                "frametrail:resourceId": "43",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,32&xywh=percent:3,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/png",
+                "source": "2_1793696447_big-buck-bunny-rodents.png",
+                "frametrail:name": "Still: Three Rodents (PNG)",
+                "frametrail:thumb": "2_1793696447_thumb_big-buck-bunny-rodents.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+                "frametrail:resourceId": "13",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,32&xywh=percent:52,6,45,34"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/png",
+                "source": "2_1793696494_sintel-snow.png",
+                "frametrail:name": "Still: In the Snow (PNG)",
+                "frametrail:thumb": "2_1793696494_thumb_sintel-snow.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+                "frametrail:resourceId": "14",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36,48&xywh=percent:3,6,20.7469,94"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/gif",
+                "source": "3_1793782988_animation-dancer.gif",
+                "frametrail:name": "Animation: Dancer (GIF)",
+                "frametrail:thumb": "3_1793782988_thumb_animation-dancer.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+                "frametrail:resourceId": "18",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36,48&xywh=percent:52,6,45,73.2558"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/gif",
+                "source": "3_1793783599_animation-rickshaw.gif",
+                "frametrail:name": "Animation: Rickshaw (GIF)",
+                "frametrail:thumb": "3_1793783599_thumb_animation-rickshaw.png",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+                "frametrail:resourceId": "31",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=52,64&xywh=percent:3,6,45,80"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg",
+                "source": "4_1793869388_sample-emblem.svg",
+                "frametrail:name": "Sample Emblem (SVG)",
+                "frametrail:thumb": "4_1793869388_thumb_sample-emblem.png",
+                "frametrail:licenseType": "CC-BY-ND",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "45",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=52,64&xywh=percent:52,6,45,50"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg",
+                "source": "4_1793869341_overview-map-regions.svg",
+                "frametrail:name": "Overview Map Background (SVG)",
+                "frametrail:thumb": "4_1793869341_thumb_overview-map-regions.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "44",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,80&xywh=percent:3,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610047_big-buck-bunny-10s.mp4",
+                "frametrail:name": "Video, Played on a Click: Big Buck Bunny (10 Seconds)",
+                "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+                "frametrail:resourceId": "1",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=68,80&xywh=percent:52,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610188_sintel-trailer.mp4",
+                "frametrail:name": "Video, Played on a Click: Sintel (Trailer)",
+                "frametrail:thumb": "1_1793610188_thumb_sintel-trailer.png",
+                "frametrail:licenseType": "CC-BY",
+                "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=84,103&xywh=percent:3,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610235_sample-20s-green.mp4",
+                "frametrail:name": "Synchronised Sample Video: 20 Seconds, Green",
+                "frametrail:thumb": "1_1793610235_thumb_sample-20s-green.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=84,103&xywh=percent:52,6,45,45"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "frametrail:name": "Synchronised Sample Video: 6 Minutes, Red",
+                "frametrail:thumb": "1_1793610564_thumb_sample-6m-red.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "12",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=107,119&xywh=percent:3,40,45,18"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "3_1793784022_tempelhof-atmo-day.mp3",
+                "frametrail:name": "Synchronised Sound: Tempelhofer Feld, Day",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+                "frametrail:resourceId": "40",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=107,119&xywh=percent:52,40,45,18"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+                "frametrail:name": "Sound, Played on a Click: Tempelhofer Feld, Rain",
+                "frametrail:licenseType": "CC-BY-SA",
+                "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+                "frametrail:resourceId": "41",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=123,135&xywh=percent:9,4,33,92"
+                }
+            },
+            "body": {
+                "frametrail:type": "pdf",
+                "source": "4_1793869435_sample-document-a.pdf",
+                "frametrail:name": "Sample Document A (3 Pages)",
+                "frametrail:licenseType": "CC-BY-NC",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "46",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-14T21:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=123,135&xywh=percent:58,4,33,92"
+                }
+            },
+            "body": {
+                "frametrail:type": "pdf",
+                "source": "4_1793869482_sample-document-b.pdf",
+                "frametrail:name": "Sample Document B (Table)",
+                "frametrail:licenseType": "CC-BY-NC-SA",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "47",
+                "frametrail:attributes": {}
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-14T21:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610376_sample-6m-gray.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=143,263&xywh=percent:66,64,30,30"
+                }
+            },
+            "body": {
+                "type": "Video",
+                "frametrail:type": "video",
+                "format": "video/mp4",
+                "source": "1_1793610329_sample-6m-blue.mp4",
+                "frametrail:name": "Synchronised Sample Video, Picture in Picture: 6 Minutes, Blue",
+                "frametrail:thumb": "1_1793610329_thumb_sample-6m-blue.png",
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "FrameTrail sample media",
+                "frametrail:resourceId": "7",
+                "frametrail:attributes": {
+                    "autoPlay": true
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

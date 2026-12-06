@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#f4f1ea"/>
+<g fill="none" stroke="#d9d3c5" stroke-width="2"><path d="M100 0V1000"/><path d="M200 0V1000"/><path d="M300 0V1000"/><path d="M400 0V1000"/><path d="M500 0V1000"/><path d="M600 0V1000"/><path d="M700 0V1000"/><path d="M800 0V1000"/><path d="M900 0V1000"/><path d="M1000 0V1000"/><path d="M1100 0V1000"/><path d="M1200 0V1000"/><path d="M1300 0V1000"/><path d="M1400 0V1000"/><path d="M1500 0V1000"/><path d="M0 100H1600"/><path d="M0 200H1600"/><path d="M0 300H1600"/><path d="M0 400H1600"/><path d="M0 500H1600"/><path d="M0 600H1600"/><path d="M0 700H1600"/><path d="M0 800H1600"/><path d="M0 900H1600"/></g>
+<g><rect x="40" y="40" width="740" height="440" rx="28" fill="#3b82c4" fill-opacity="0.16" stroke="#3b82c4" stroke-width="4"/>
+<text x="64" y="86" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#3b82c4">Content Views</text></g>
+<g><rect x="820" y="40" width="740" height="440" rx="28" fill="#2f9e6e" fill-opacity="0.16" stroke="#2f9e6e" stroke-width="4"/>
+<text x="844" y="86" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#2f9e6e">Layout Areas</text></g>
+<g><rect x="40" y="520" width="740" height="440" rx="28" fill="#c4723b" fill-opacity="0.16" stroke="#c4723b" stroke-width="4"/>
+<text x="64" y="566" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#c4723b">Overlays</text></g>
+<g><rect x="820" y="520" width="230" height="440" rx="28" fill="#8e5bc4" fill-opacity="0.16" stroke="#8e5bc4" stroke-width="4"/>
+<text x="844" y="566" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#8e5bc4">Quiz</text></g>
+<g><rect x="1080" y="520" width="230" height="440" rx="28" fill="#c43b6e" fill-opacity="0.16" stroke="#c43b6e" stroke-width="4"/>
+<text x="1104" y="566" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#c43b6e">Player</text></g>
+<g><rect x="1340" y="520" width="220" height="440" rx="28" fill="#7a7f87" fill-opacity="0.16" stroke="#7a7f87" stroke-width="4"/>
+<text x="1364" y="566" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#7a7f87">Errors &amp; Volume</text></g>
+</svg>

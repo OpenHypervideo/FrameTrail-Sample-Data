@@ -1,0 +1,22 @@
+{
+    "updateServiceURL": "https://update.frametrail.org",
+    "autoUpdate": false,
+    "allowCaching": false,
+    "captureUserTraces": false,
+    "userTracesStartAction": "UserLogin",
+    "userTracesEndAction": "UserLogout",
+    "userNeedsConfirmation": true,
+    "alwaysForceLogin": false,
+    "allowUploads": true,
+    "videoFit": "contain",
+    "defaultLanguage": "en",
+    "overviewMode": "grid",
+    "lastchanged": 1795770000000,
+    "overviewShowSearchBar": true,
+    "overviewTitle": "FrameTrail Sample Data",
+    "pairingBrokerURL": "https://pair.linked.video",
+    "pairingCompanionURL": "",
+    "pairingButtonVisible": true,
+    "theme": "",
+    "hypervideoTransition": "fade"
+}

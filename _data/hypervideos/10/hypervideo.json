@@ -1,0 +1,70 @@
+{
+    "meta": {
+        "name": "Layout Area: Ring (Medium)",
+        "description": "The circular layout area with medium thumbnails and the default gap of 6 px, clockwise in time from the cell left of the video's bottom edge. A progress bar runs around the video.",
+        "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794560400000,
+        "lastchanged": 1794821400000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": [],
+            "areaCircular": [
+                {
+                    "name": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "initClosed": false,
+                    "type": "TimedContent",
+                    "contentSize": "medium",
+                    "ringGap": 6,
+                    "collectionFilter": {
+                        "tags": [],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "onClickContentItem": "",
+                    "html": "",
+                    "transcriptSource": "",
+                    "showTranscriptSearch": false,
+                    "filterAspect": "creatorId",
+                    "zoomControls": false,
+                    "description": "",
+                    "mode": "slide",
+                    "axis": "y",
+                    "autoSync": false
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "3",
+            "src": "1_1793610141_big-buck-bunny-full.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "subtitles": []
+}

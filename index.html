@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta http-equiv="cache-control" content="no-cache">
+    <title>FrameTrail Sample Data</title>
+    <!-- The latest release of FrameTrail -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@frametrail/frametrail/frametrail.min.css">
+    <link rel="stylesheet" href="_data/custom.css">
+    <script src="https://cdn.jsdelivr.net/npm/@frametrail/frametrail/frametrail.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            window.myInstance = FrameTrail.init({
+                target:         'body',
+                dataPath:       './_data/',
+                resources:      [{ label: "Choose Resources",
+                                   data: "_data/resources/_index.json",
+                                   type: "frametrail" }],
+                // The annotations' authors: a static host has no accounts (users.json is for servers)
+                users: {
+                    '1': { name: 'demo test', color: '597081' },
+                    '2': { name: 'Ada', color: '339966' },
+                    '3': { name: 'Ben', color: '16a09c' },
+                    '4': { name: 'Cleo', color: 'cd4436' },
+                    '5': { name: 'Dan', color: '0073a6' },
+                    '6': { name: 'Eve', color: '8b5180' },
+                    '7': { name: 'Finn', color: '999933' },
+                    '8': { name: 'Gus', color: 'CC3399' }
+                }
+            });
+        });
+    </script>
+</head>
+<body></body>
+</html>

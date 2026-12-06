@@ -1,0 +1,2827 @@
+{
+    "meta": {
+        "name": "Overlays: Animation Presets",
+        "description": "Every animation preset of the overlays: 16 entrances, 9 kinds of emphasis (looping, or a number of times), 16 exits, 7 text reveals by word and by letter, the families of eases, and entrance, emphasis and exit together. The first entrances start at 0:00, so their lead-in is cut off.",
+        "thumb": "1_1793610564_thumb_sample-6m-red.png",
+        "creator": "demo test",
+        "creatorId": "1",
+        "created": 1794949200000,
+        "lastchanged": 1795210200000
+    },
+    "config": {
+        "openAnnotations": "dynamic",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "12",
+            "src": "1_1793610564_sample-6m-red.mp4",
+            "duration": 0,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:01:07.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: fadeIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: fadeIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:01:14.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: slideFromLeft",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: slideFromLeft&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:01:21.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: slideFromRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: slideFromRight&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:01:28.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: slideFromTop",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: slideFromTop&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromTop"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:01:35.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: slideFromBottom",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: slideFromBottom&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromBottom"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:01:42.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:27.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: zoomIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: zoomIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "zoomIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:01:49.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:52,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: popIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: popIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "popIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:01:56.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,6&xywh=percent:76.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: blurIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: blurIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "blurIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:02:03.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: wipeFromLeft",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: wipeFromLeft&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "wipeFromLeft"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:02:10.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: wipeFromRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: wipeFromRight&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "wipeFromRight"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:02:17.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: wipeFromTop",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: wipeFromTop&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "wipeFromTop"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:02:24.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: wipeFromBottom",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: wipeFromBottom&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "wipeFromBottom"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:02:31.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: irisIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: irisIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "irisIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:02:38.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:27.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: dropIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: dropIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "dropIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:02:45.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:52,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In: rotateIn",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In: rotateIn&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "rotateIn"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:02:52.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=10,16&xywh=percent:76.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: In: draw",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 6,
+                    "shape": "arrow",
+                    "borderRadius": 10,
+                    "animation": {
+                        "in": {
+                            "preset": "draw"
+                        },
+                        "out": {
+                            "preset": "fadeOut"
+                        }
+                    },
+                    "direction": "right",
+                    "curve": "straight"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:02:59.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,28&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: pulse",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: pulse&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "pulse"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:03:06.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,28&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: breathe (3 times)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: breathe (3 times)&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "breathe",
+                            "iterations": 3
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:03:13.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,28&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: wobble",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: wobble&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "wobble"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:03:20.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,28&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: shake",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: shake&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "shake",
+                            "params": {
+                                "distance": 3
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:03:27.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=20,28&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: bounce",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: bounce&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "bounce"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:03:34.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=32,40&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: float",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: float&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "float",
+                            "params": {
+                                "distance": 10
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:03:41.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=32,40&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: heartbeat",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: heartbeat&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "heartbeat"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:03:48.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=32,40&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: flash",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: flash&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "flash"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:03:55.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=32,40&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Emphasis: glow",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Emphasis: glow&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "emphasis": {
+                            "preset": "glow",
+                            "params": {
+                                "color": "theme:accent"
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:04:02.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: fadeOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: fadeOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "fadeOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:04:09.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: slideToLeft",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: slideToLeft&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "slideToLeft"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:04:16.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: slideToRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: slideToRight&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "slideToRight"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:04:23.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: slideToTop",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: slideToTop&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "slideToTop"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:04:30.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: slideToBottom",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: slideToBottom&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "slideToBottom"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:04:37.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:27.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: zoomOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: zoomOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "zoomOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:04:44.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:52,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: popOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: popOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "popOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:04:51.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=44,50&xywh=percent:76.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: blurOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: blurOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "blurOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:04:58.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: wipeToLeft",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: wipeToLeft&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "wipeToLeft"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:05:05.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: wipeToRight",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: wipeToRight&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "wipeToRight"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:05:12.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: wipeToTop",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: wipeToTop&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "wipeToTop"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:05:19.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: wipeToBottom",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: wipeToBottom&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "wipeToBottom"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:05:26.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: irisOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: irisOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "irisOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:05:33.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:27.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: dropOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: dropOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "dropOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:05:40.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:52,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Out: rotateOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Out: rotateOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "out": {
+                            "preset": "rotateOut"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:05:47.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=54,60&xywh=percent:76.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Hotspot: Out: undraw",
+                "frametrail:attributes": {
+                    "color": "theme:accent",
+                    "linkUrl": "",
+                    "borderWidth": 6,
+                    "shape": "underline",
+                    "borderRadius": 10,
+                    "animation": {
+                        "in": {
+                            "preset": "draw"
+                        },
+                        "out": {
+                            "preset": "undraw"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:05:54.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=64,72&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "In, Emphasis and Out",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;In, Emphasis and Out&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 900,
+                            "ease": "springQuick"
+                        },
+                        "emphasis": {
+                            "preset": "pulse"
+                        },
+                        "out": {
+                            "preset": "zoomOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:06:01.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=64,72&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Slow Fade, Quick Exit",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Slow Fade, Quick Exit&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 2500
+                        },
+                        "out": {
+                            "preset": "slideToBottom",
+                            "duration": 250,
+                            "params": {
+                                "distance": 20
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:06:08.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:3,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: linear",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: linear&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "linear",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:06:15.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:27.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: easeInOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: easeInOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "easeInOut",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:06:22.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:52,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: power3Out",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: power3Out&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "power3Out",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:06:29.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:76.5,14,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: sineInOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: sineInOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "sineInOut",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:06:36.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:3,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: expoOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: expoOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "expoOut",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:06:43.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:27.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: circOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: circOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "circOut",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:06:50.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:52,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: backOut",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: backOut&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "backOut",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:06:57.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=76,82&xywh=percent:76.5,56,21,24"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Ease: springBouncy",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Ease: springBouncy&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rounded",
+                        "background": "theme:accent",
+                        "textColor": "theme:background",
+                        "padding": 16,
+                        "radius": 18
+                    },
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 1600,
+                            "ease": "springBouncy",
+                            "params": {
+                                "distance": 25
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:07:04.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=86,95&xywh=percent:3,8,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: fadeUp (by word)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;fadeUp: Euismod reprehenderit deserunt in tempor est a orci sunt.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "fadeUp",
+                            "mode": "word"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:07:11.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=86,95&xywh=percent:52,8,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: fade (by word)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;fade: Risus risus sunt curabitur a mauris laboris cupidatat elit.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "fade",
+                            "mode": "word"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:07:18.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=86,95&xywh=percent:3,52,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: pop (by word)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;pop: Risus amet id enim est consectetur excepteur pharetra felis.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "pop",
+                            "mode": "word"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Cleo",
+                "type": "Person",
+                "id": "4"
+            },
+            "created": "2026-11-17T21:07:25.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=86,95&xywh=percent:52,52,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: blurIn (by letter)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;blurIn: Cupidatat donec exercitation nisi tellus ea aute est ac.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "blurIn",
+                            "mode": "letter"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo test",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-11-17T21:07:32.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99,108&xywh=percent:3,8,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: slideIn (by word)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;slideIn: Euismod reprehenderit deserunt in tempor est a orci sunt.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "slideIn",
+                            "mode": "word"
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ada",
+                "type": "Person",
+                "id": "2"
+            },
+            "created": "2026-11-17T21:07:39.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99,108&xywh=percent:52,8,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: typewriter (by letter)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;typewriter: Risus risus sunt curabitur a mauris laboris cupidatat elit.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "typewriter",
+                            "mode": "letter",
+                            "stagger": 40
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "Ben",
+                "type": "Person",
+                "id": "3"
+            },
+            "created": "2026-11-17T21:07:46.000Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "1_1793610564_sample-6m-red.mp4",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=99,108&xywh=percent:3,52,45,13.7778"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Text Reveal: marker (by word)",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;marker: Risus amet id enim est consectetur excepteur pharetra felis.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height",
+                    "animation": {
+                        "text": {
+                            "preset": "marker",
+                            "mode": "word",
+                            "params": {
+                                "color": "theme:accent"
+                            }
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "subtitles": []
+}

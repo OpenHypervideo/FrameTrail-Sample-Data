@@ -1,0 +1,15 @@
+/* FrameTrail sample data: the instance's own CSS (Admin Settings → Custom CSS) */
+
+/* Tag labels (a collection view's "Show tags"): each label has its tag's id as a class */
+.layoutArea .collectionElement .resourceTags .resourceTag.important { color: #e05d44; }
+.layoutArea .collectionElement .resourceTags .resourceTag.background { color: #5b8def; }
+.layoutArea .collectionElement .resourceTags .resourceTag.question { color: #a66be0; }
+.layoutArea .collectionElement .resourceTags .resourceTag.media { color: #2fa37a; }
+.layoutArea .collectionElement .resourceTags .resourceTag.open-movie { color: #e0a53a; }
+
+/* Thumbnails carry their tags as classes: important annotations get a frame */
+.layoutArea .collectionElement .resourceThumb.important { box-shadow: inset 0 0 0 2px #e05d44; }
+
+/* A view's own class (its settings → CSS class): "Layout: Named Tabs, Icons and a Single View" */
+.layoutArea .contentViewContainer.sample-styled-view { --scroll-fade: 12px; }
+.layoutArea .contentViewContainer.sample-styled-view .collectionElement .resourceTitle { font-style: italic; }

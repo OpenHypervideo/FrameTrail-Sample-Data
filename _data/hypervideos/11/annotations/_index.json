@@ -1,0 +1,41 @@
+{
+    "mainAnnotation": "1",
+    "annotationfiles": {
+        "1": {
+            "name": "demo test",
+            "description": "demo test's annotations",
+            "created": 1794603600,
+            "lastchanged": 1794862200000,
+            "hidden": false,
+            "owner": "demo test",
+            "ownerId": 1
+        },
+        "2": {
+            "name": "Ada",
+            "description": "Ada's annotations",
+            "created": 1794610867,
+            "lastchanged": 1794862800000,
+            "hidden": false,
+            "owner": "Ada",
+            "ownerId": 2
+        },
+        "3": {
+            "name": "Ben",
+            "description": "Ben's annotations",
+            "created": 1794614467,
+            "lastchanged": 1794863400000,
+            "hidden": false,
+            "owner": "Ben",
+            "ownerId": 3
+        },
+        "4": {
+            "name": "Cleo",
+            "description": "Cleo's annotations",
+            "created": 1794618067,
+            "lastchanged": 1794864000000,
+            "hidden": false,
+            "owner": "Cleo",
+            "ownerId": 4
+        }
+    }
+}
