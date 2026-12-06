@@ -29,52 +29,52 @@ All accounts have the password `demodemo`. They are sample accounts, published o
 The overview map groups them in regions.
 
 **Content Views:**
-- 1. TimedContent
-- 38. Every Type: Annotations and Overlays
-- 3. Transcript
-- 4. Timelines
-- 5. Chapters (Cards)
-- 6. Chapters (Steps)
-- 7. Quiz Results (Rows by Chapters)
-- 8. Quiz Results (Rows by Questions)
+- 1\. TimedContent
+- 38\. Every Type: Annotations and Overlays
+- 3\. Transcript
+- 4\. Timelines
+- 5\. Chapters (Cards)
+- 6\. Chapters (Steps)
+- 7\. Quiz Results (Rows by Chapters)
+- 8\. Quiz Results (Rows by Questions)
 
 **Layout Areas:**
-- 9. Ring (Small, Gap 0)
-- 10. Ring (Medium)
-- 11. Ring (Round Items, Gap 30)
-- 12. Paired Phone: Every View Type
-- 30. Named Tabs, Icons and a Single View
-- 31. Areas That Open With Their Annotations
-- 32. Filtered Collections
+- 9\. Ring (Small, Gap 0)
+- 10\. Ring (Medium)
+- 11\. Ring (Round Items, Gap 30)
+- 12\. Paired Phone: Every View Type
+- 30\. Named Tabs, Icons and a Single View
+- 31\. Areas That Open With Their Annotations
+- 32\. Filtered Collections
 
 **Overlays:**
-- 13. Media Files
-- 14. Embeds
-- 15. Pages, Cards and Maps
-- 16. Text and Shapes
-- 17. Hotspots and Actions
-- 18. Cursor, Counter and Charts
-- 19. Animation Presets
-- 20. Motion, Rotation and Hover
+- 13\. Media Files
+- 14\. Embeds
+- 15\. Pages, Cards and Maps
+- 16\. Text and Shapes
+- 17\. Hotspots and Actions
+- 18\. Cursor, Counter and Charts
+- 19\. Animation Presets
+- 20\. Motion, Rotation and Hover
 
 **Quiz:**
-- 21. Example Quiz
-- 37. Viewer Variables and Conditions
+- 21\. Example Quiz
+- 37\. Viewer Variables and Conditions
 
 **Player:**
-- 22. Clipped Video
-- 23. Without Video
-- 24. YouTube Video
-- 25. Vimeo Video
-- 26. Events and Code
-- 27–28. Autoplay and Jumps
-- 29. Autohide Controls and Preview Window
+- 22\. Clipped Video
+- 23\. Without Video
+- 24\. YouTube Video
+- 25\. Vimeo Video
+- 26\. Events and Code
+- 27–28\. Autoplay and Jumps
+- 29\. Autohide Controls and Preview Window
 
 **Errors & Volume:**
-- 33. Missing Video File
-- 34. Broken References
-- 35. Volume Test
-- 36. YouTube Video That Does Not Exist
+- 33\. Missing Video File
+- 34\. Broken References
+- 35\. Volume Test
+- 36\. YouTube Video That Does Not Exist
 
 Only hypervideos 14, 15 and 38 load content from other sites (embedded players and pages, maps, posts), besides those whose subject it is: the YouTube and Vimeo players of 24, 25 and 36 and the YouTube overlay of 34. All others use content of their own: the library's files, texts and quizzes, and Wikipedia articles and link previews, which are stored with the data. So they load fast, and hypervideo 38 shows how much the web types weigh.
 
