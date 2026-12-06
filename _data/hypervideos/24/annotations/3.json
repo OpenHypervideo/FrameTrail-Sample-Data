@@ -9,45 +9,6 @@
             "type": "Person",
             "id": "3"
         },
-        "created": "2026-11-20T12:01:07.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/R6MlUcmOul8",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=212,224"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "vimeo",
-            "format": "text/html",
-            "source": "https://player.vimeo.com/video/1084537",
-            "frametrail:name": "Big Buck Bunny",
-            "frametrail:thumb": "https://i.vimeocdn.com/video/20963649-f02817456fc48e7c317ef4c07ba259cd4b40a3649bd8eb50a4418b59ec3f5af5-d_640?region=us",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "51",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ben",
-            "type": "Person",
-            "id": "3"
-        },
         "created": "2026-11-20T12:01:14.000Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",

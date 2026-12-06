@@ -49,6 +49,10 @@
             "id": "5"
         },
         "created": "2026-11-13T14:01:14.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -69,7 +73,7 @@
             "source": "",
             "frametrail:name": "Custom HTML: List and Table",
             "frametrail:attributes": {
-                "text": "&lt;h3&gt;Custom HTML&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Elit sit in odio.&lt;/li&gt;&lt;li&gt;Tincidunt pariatur ut eiusmod qui.&lt;/li&gt;&lt;li&gt;Gravida dolor donec.&lt;/li&gt;&lt;/ul&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Open movie&lt;/th&gt;&lt;th&gt;Year&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Big Buck Bunny&lt;/td&gt;&lt;td&gt;2008&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Sintel&lt;/td&gt;&lt;td&gt;2010&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;"
+                "text": "&lt;h3&gt;Custom HTML&lt;/h3&gt;&lt;p&gt;Sample HTML: a list and a table.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;List item 1&lt;/li&gt;&lt;li&gt;List item 2&lt;/li&gt;&lt;li&gt;List item 3&lt;/li&gt;&lt;/ul&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Column A&lt;/th&gt;&lt;th&gt;Column B&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Row 1&lt;/td&gt;&lt;td&gt;A1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Row 2&lt;/td&gt;&lt;td&gt;A2&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;"
             }
         }
     },
@@ -84,6 +88,10 @@
             "id": "5"
         },
         "created": "2026-11-13T14:01:21.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -108,21 +116,21 @@
             "frametrail:name": "Quiz Annotation: Multiple Choice",
             "frametrail:attributes": {
                 "questionType": "multipleChoice",
-                "question": "Quiz in an Annotation: Which Film Is About a Dragon?",
+                "question": "Example Question in an Annotation: Multiple Choice (One Correct Answer)",
                 "answers": [
                     {
-                        "text": "Big Buck Bunny",
+                        "text": "Wrong Answer, with Feedback",
                         "correct": false,
                         "action": "",
-                        "feedback": "No, that one is about a rabbit."
+                        "feedback": "Sample feedback, shown when this wrong answer is chosen."
                     },
                     {
-                        "text": "Correct Answer: Sintel",
+                        "text": "Correct Answer",
                         "correct": true,
                         "action": ""
                     },
                     {
-                        "text": "Tears of Steel",
+                        "text": "Another Wrong Answer",
                         "correct": false,
                         "action": ""
                     }
@@ -140,7 +148,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:01:28.000Z",
+        "created": "2026-12-06T09:35:03.725Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -157,23 +169,16 @@
             }
         },
         "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
-            "frametrail:name": "Location: Brandenburg Gate",
-            "frametrail:attributes": {
-                "lat": 52.5162746,
-                "lon": 13.3777041,
-                "boundingBox": [
-                    52.5161246,
-                    52.5164246,
-                    13.3775541,
-                    13.3778541
-                ],
-                "zoom": 16,
-                "tileStyle": "soft"
-            }
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783317_animation-hochbeet.gif",
+            "frametrail:name": "Animation: Raised Bed (GIF)",
+            "frametrail:thumb": "3_1793783317_thumb_animation-hochbeet.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "25",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -262,7 +267,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:01:49.000Z",
+        "created": "2026-12-06T09:35:03.726Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -280,14 +289,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/aqz-KE-bpKQ",
-            "frametrail:name": "Big Buck Bunny (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "48",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610282_sample-20s-red.mp4",
+            "frametrail:name": "Sample Video: 20 Seconds, Red",
+            "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "6",
             "frametrail:attributes": {}
         }
     },
@@ -301,7 +310,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:01:56.000Z",
+        "created": "2026-12-06T09:35:03.727Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -317,14 +330,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
-            "frametrail:name": "Wistia Sample: Make It Clap",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "53",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610047_big-buck-bunny-10s.mp4",
+            "frametrail:name": "Big Buck Bunny (10 Seconds)",
+            "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "1",
             "frametrail:attributes": {}
         }
     },
@@ -338,7 +351,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:02:03.000Z",
+        "created": "2026-12-06T09:35:03.728Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -353,15 +370,15 @@
             }
         },
         "body": {
-            "type": "Video",
-            "frametrail:type": "twitch",
-            "format": "text/html",
-            "source": "https://player.twitch.tv/?channel=nasa&parent=localhost",
-            "frametrail:name": "Twitch Channel: NASA",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "NASA",
-            "frametrail:resourceId": "57",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783364_animation-hochfliegen.gif",
+            "frametrail:name": "Animation: Flying Up (GIF)",
+            "frametrail:thumb": "3_1793783364_thumb_animation-hochfliegen.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "26",
             "frametrail:attributes": {}
         }
     },
@@ -375,7 +392,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:02:10.000Z",
+        "created": "2026-12-06T09:35:03.729Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -390,20 +411,13 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/episode/1fb57SHxBa3rRqnzdv3aBJ",
-            "frametrail:name": "#69 The Man Behind Blender, Ton Roosendaal",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be77ea06de49cdafbcc47536a3",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Bad Decisions Podcast",
-            "frametrail:resourceId": "61",
-            "frametrail:attributes": {
-                "contentType": "episode",
-                "contentId": "1fb57SHxBa3rRqnzdv3aBJ",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"624\" height=\"351\" title=\"Spotify Embed: #69 The Man Behind Blender, Ton Roosendaal\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/episode/1fb57SHxBa3rRqnzdv3aBJ/video?utm_source=oembed\"></iframe>"
-            }
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+            "frametrail:name": "Tempelhofer Feld: Atmosphere, Rain",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -463,7 +477,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:02:24.000Z",
+        "created": "2026-12-06T09:35:03.730Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -478,16 +496,12 @@
             }
         },
         "body": {
-            "type": "Text",
-            "frametrail:type": "codepen",
-            "format": "text/html",
-            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
-            "frametrail:name": "CodePen: Big Buck Bunny Video Player",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
-            "frametrail:resourceId": "63",
-            "frametrail:attributes": {}
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Custom HTML: Styled Box",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"padding: 12px; border-left: 4px solid #e0a53a; background: rgba(224, 165, 58, 0.12);\"&gt;&lt;strong&gt;Note.&lt;/strong&gt; Duis eros culpa nisi dolore nulla dolore euismod tempor in tincidunt curabitur felis lacus.&lt;/div&gt;"
+            }
         }
     },
     {
@@ -500,7 +514,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-13T14:02:31.000Z",
+        "created": "2026-12-06T09:35:03.731Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -516,14 +534,14 @@
         },
         "body": {
             "type": "Image",
-            "frametrail:type": "figma",
-            "format": "text/html",
-            "source": "https://www.figma.com/file/2QBFVtXKBTfudbdqBIQ8eW/Open-sources-design-for-developers",
-            "frametrail:name": "Figma: Open Source Design for Developers",
-            "frametrail:thumb": null,
+            "frametrail:type": "image",
+            "format": "image/jpg",
+            "source": "4_1793869294_sintel-dragon.jpg",
+            "frametrail:name": "Still: Dragon (JPG)",
+            "frametrail:thumb": "4_1793869294_thumb_sintel-dragon.png",
             "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Figma Community",
-            "frametrail:resourceId": "65",
+            "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+            "frametrail:resourceId": "43",
             "frametrail:attributes": {}
         }
     }

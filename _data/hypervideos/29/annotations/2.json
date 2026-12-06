@@ -9,45 +9,6 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-22T23:01:07.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610188_sintel-trailer.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=29,36.2"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
-            "frametrail:name": "Sintel (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "49",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
         "created": "2026-11-22T23:01:14.000Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",

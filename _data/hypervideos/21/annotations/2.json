@@ -10,6 +10,10 @@
             "id": "2"
         },
         "created": "2026-11-18T23:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -32,21 +36,21 @@
             "frametrail:name": "Quiz Annotation: Multiple Choice",
             "frametrail:attributes": {
                 "questionType": "multipleChoice",
-                "question": "Quiz in an Annotation: Which Film Is About a Dragon?",
+                "question": "Example Question in an Annotation: Multiple Choice (One Correct Answer)",
                 "answers": [
                     {
-                        "text": "Big Buck Bunny",
+                        "text": "Wrong Answer, with Feedback",
                         "correct": false,
                         "action": "",
-                        "feedback": "No, that one is about a rabbit."
+                        "feedback": "Sample feedback, shown when this wrong answer is chosen."
                     },
                     {
-                        "text": "Correct Answer: Sintel",
+                        "text": "Correct Answer",
                         "correct": true,
                         "action": ""
                     },
                     {
-                        "text": "Tears of Steel",
+                        "text": "Another Wrong Answer",
                         "correct": false,
                         "action": ""
                     }

@@ -10,6 +10,10 @@
             "id": "2"
         },
         "created": "2026-11-26T23:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -33,9 +37,9 @@
             "frametrail:type": "text",
             "format": "text/html",
             "value": "",
-            "frametrail:name": "In Short",
+            "frametrail:name": "Note: Level Basic or Not Set",
             "frametrail:attributes": {
-                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;In short: Sintel searches for the baby dragon she once saved, and finds more than she hoped for.&lt;/span&gt;&lt;/p&gt;"
+                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sample note, only shown when the variable level is basic or not set. Experts see another sample note at the same time.&lt;/span&gt;&lt;/p&gt;"
             }
         }
     }

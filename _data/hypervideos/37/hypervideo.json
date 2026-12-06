@@ -1,12 +1,12 @@
 {
     "meta": {
         "name": "Viewer Variables and Conditions",
-        "description": "Viewer variables without any service: a question sets the level and the film plays differently for each answer, texts, notes and captions in variants at the same time and place, a button to answer again. Buttons set the contrast (the CSS follows) and the stars (a counter and a text show them). Built-in values: a greeting by the time of day, the time, a line while a phone is paired. The variables are the library's (hypervideos/_index.json); the level is remembered on this device.",
+        "description": "Viewer variables without any service: a question sets the level and the film plays differently for each answer, texts, notes and captions in variants at the same time and place, a button to answer again. Buttons set the stars (a counter and a text show them). Built-in values: a greeting by the time of day, the time, a line while a phone is paired. The variables are the library's (hypervideos/_index.json); the level is remembered on this device.",
         "thumb": "1_1793610188_thumb_sintel-trailer.png",
         "creator": "demo test",
         "creatorId": "1",
         "created": 1795726800000,
-        "lastchanged": 1795987800000
+        "lastchanged": 1796550928835
     },
     "config": {
         "openAnnotations": "dynamic",
@@ -62,7 +62,7 @@
         "onPause": "",
         "onEnded": ""
     },
-    "customCSS": "/* \"High contrast\": the player carries the viewer variable as data-var-contrast */\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayCard { background: #000 !important; outline: 3px solid #ffe600; }\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayBody,\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .textOverlayBody span,\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .resourceDetail[data-type=\"counter\"],\n.frametrail-body[data-var-contrast=\"high\"] .overlayContainer .resourceDetail[data-type=\"counter\"] * { color: #ffe600 !important; }",
+    "customCSS": "",
     "contents": [
         {
             "@context": [
@@ -75,6 +75,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:07.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -84,7 +88,7 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
-                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,13.2"
                 }
             },
             "body": {
@@ -94,7 +98,7 @@
                 "value": "",
                 "frametrail:name": "Greeting: morning",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good morning!&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Sample text, only shown in the morning (now.daypart is morning)&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff"
                     },
@@ -118,6 +122,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:14.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -127,7 +135,7 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
-                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,13.2"
                 }
             },
             "body": {
@@ -137,7 +145,7 @@
                 "value": "",
                 "frametrail:name": "Greeting: afternoon",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good afternoon!&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Sample text, only shown in the afternoon (now.daypart is afternoon)&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff"
                     },
@@ -161,6 +169,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:21.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -170,7 +182,7 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
-                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,13.2"
                 }
             },
             "body": {
@@ -180,7 +192,7 @@
                 "value": "",
                 "frametrail:name": "Greeting: evening",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good evening!&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Sample text, only shown in the evening (now.daypart is evening)&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff"
                     },
@@ -204,6 +216,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:28.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -213,7 +229,7 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
-                    "value": "t=0.5,9&xywh=percent:3,1.5,44,6.8856"
+                    "value": "t=0.5,9&xywh=percent:3,1.5,44,13.2"
                 }
             },
             "body": {
@@ -223,7 +239,7 @@
                 "value": "",
                 "frametrail:name": "Greeting: night",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Good night!&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 20px;\"&gt;Sample text, only shown at night (now.daypart is night)&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff"
                     },
@@ -247,6 +263,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:35.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -264,7 +284,7 @@
                 "source": "",
                 "frametrail:name": "The Time Where You Are",
                 "frametrail:attributes": {
-                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;It is &lt;b data-var=\"now.time\" data-var-format=\"time\"&gt;12:00&lt;/b&gt; where you are.&lt;/div&gt;"
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;Built-in variable now.time: &lt;b data-var=\"now.time\" data-var-format=\"time\"&gt;12:00&lt;/b&gt;&lt;/div&gt;"
                 }
             },
             "frametrail:events": {},
@@ -281,6 +301,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:42.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -301,10 +325,10 @@
                 "frametrail:name": "Quiz: Your Level",
                 "frametrail:attributes": {
                     "questionType": "multipleChoice",
-                    "question": "How do you watch films?",
+                    "question": "Sample question: each answer sets the variable level",
                     "answers": [
                         {
-                            "text": "Just watching",
+                            "text": "Set level to basic",
                             "correct": false,
                             "action": "",
                             "set": {
@@ -312,7 +336,7 @@
                             }
                         },
                         {
-                            "text": "I make films",
+                            "text": "Set level to expert",
                             "correct": false,
                             "action": "",
                             "set": {
@@ -320,7 +344,7 @@
                             }
                         },
                         {
-                            "text": "Skip the question",
+                            "text": "Skip: level stays not set",
                             "correct": false,
                             "action": ""
                         }
@@ -344,6 +368,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:49.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -363,7 +391,7 @@
                 "value": "",
                 "frametrail:name": "For Experts",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sintel was made with a development version of Blender 2.5, which the film helped to test.&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sample text, only shown when the variable level is expert. Everyone else sees another sample text here at the same time.&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff",
                         "background": "rgba(0, 0, 0, 0.55)",
@@ -372,7 +400,7 @@
                         "radius": 8
                     },
                     "autoSize": "height",
-                    "title": "For people who make films"
+                    "title": "Only shown when level is expert"
                 }
             },
             "frametrail:events": {},
@@ -392,6 +420,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:01:56.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -401,7 +433,7 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
-                    "value": "t=10,26&xywh=percent:6,58,46,27.5425"
+                    "value": "t=10,26&xywh=percent:6,58,46,35.3165"
                 }
             },
             "body": {
@@ -411,7 +443,7 @@
                 "value": "",
                 "frametrail:name": "For Everyone Else",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;A girl crosses the snow, looking for the baby dragon she once saved.&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sample text, only shown when the variable level is basic or not set. Experts see another sample text here at the same time.&lt;/span&gt;&lt;/p&gt;",
                     "box": {
                         "textColor": "#ffffff",
                         "background": "rgba(0, 0, 0, 0.55)",
@@ -420,7 +452,7 @@
                         "radius": 8
                     },
                     "autoSize": "height",
-                    "title": "What happens here"
+                    "title": "Only shown when level is basic or not set"
                 }
             },
             "frametrail:events": {},
@@ -443,6 +475,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:02:03.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -460,7 +496,7 @@
                 "source": "",
                 "frametrail:name": "Your Level",
                 "frametrail:attributes": {
-                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;Your level: &lt;b data-var=\"level\"&gt;not chosen&lt;/b&gt;&lt;/div&gt;"
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: right;\"&gt;Variable level: &lt;b data-var=\"level\"&gt;not set&lt;/b&gt;&lt;/div&gt;"
                 }
             },
             "frametrail:events": {},
@@ -530,6 +566,10 @@
                 "id": "1"
             },
             "created": "2026-11-26T21:02:17.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -547,7 +587,7 @@
                 "source": "",
                 "frametrail:name": "Only While a Phone Is Paired",
                 "frametrail:attributes": {
-                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;A phone is paired: what it answers counts for the room.&lt;/div&gt;"
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;Only shown while a phone is paired&lt;/div&gt;"
                 }
             },
             "frametrail:events": {},
@@ -566,107 +606,11 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-11-26T21:02:24.000Z",
-            "type": "Annotation",
-            "frametrail:type": "Overlay",
-            "frametrail:tags": [],
-            "target": {
-                "type": "Video",
-                "source": "1_1793610188_sintel-trailer.mp4",
-                "selector": {
-                    "conformsTo": "http://www.w3.org/TR/media-frags/",
-                    "type": "FragmentSelector",
-                    "value": "t=10,52&xywh=percent:4,15,14,8"
-                }
-            },
-            "body": {
-                "type": "TextualBody",
-                "frametrail:type": "hotspot",
-                "format": "text/html",
-                "frametrail:name": "Hotspot: High Contrast",
-                "frametrail:attributes": {
-                    "color": "#ffffff",
-                    "linkUrl": "",
-                    "borderWidth": 2,
-                    "shape": "rounded",
-                    "borderRadius": 12,
-                    "text": "High contrast",
-                    "textColor": "#ffffff",
-                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
-                    "pulse": false,
-                    "action": "",
-                    "set": {
-                        "contrast": "high"
-                    }
-                }
-            },
-            "frametrail:events": {},
-            "frametrail:pause": false,
-            "frametrail:condition": {
-                "contrast": null
-            }
-        },
-        {
-            "@context": [
-                "http://www.w3.org/ns/anno.jsonld",
-                "https://frametrail.org/ns/context.jsonld"
-            ],
-            "creator": {
-                "nickname": "demo test",
-                "type": "Person",
-                "id": "1"
-            },
-            "created": "2026-11-26T21:02:31.000Z",
-            "type": "Annotation",
-            "frametrail:type": "Overlay",
-            "frametrail:tags": [],
-            "target": {
-                "type": "Video",
-                "source": "1_1793610188_sintel-trailer.mp4",
-                "selector": {
-                    "conformsTo": "http://www.w3.org/TR/media-frags/",
-                    "type": "FragmentSelector",
-                    "value": "t=10,52&xywh=percent:4,15,14,8"
-                }
-            },
-            "body": {
-                "type": "TextualBody",
-                "frametrail:type": "hotspot",
-                "format": "text/html",
-                "frametrail:name": "Hotspot: Normal Contrast",
-                "frametrail:attributes": {
-                    "color": "#ffffff",
-                    "linkUrl": "",
-                    "borderWidth": 2,
-                    "shape": "rounded",
-                    "borderRadius": 12,
-                    "text": "Normal contrast",
-                    "textColor": "#ffffff",
-                    "backgroundColor": "rgba(0, 0, 0, 0.55)",
-                    "pulse": false,
-                    "action": "",
-                    "set": {
-                        "contrast": null
-                    }
-                }
-            },
-            "frametrail:events": {},
-            "frametrail:pause": false,
-            "frametrail:condition": {
-                "contrast": "high"
-            }
-        },
-        {
-            "@context": [
-                "http://www.w3.org/ns/anno.jsonld",
-                "https://frametrail.org/ns/context.jsonld"
-            ],
-            "creator": {
-                "nickname": "demo test",
-                "type": "Person",
-                "id": "1"
-            },
             "created": "2026-11-26T21:02:38.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -684,7 +628,7 @@
                 "source": "",
                 "frametrail:name": "Your Stars",
                 "frametrail:attributes": {
-                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;Rate the film: you gave it &lt;b data-var=\"stars\"&gt;no&lt;/b&gt; stars.&lt;/div&gt;"
+                    "text": "&lt;div style=\"font-size: 18px; line-height: 1.4; color: #fff; text-align: left;\"&gt;Variable stars, set by the buttons: &lt;b data-var=\"stars\"&gt;not set&lt;/b&gt;&lt;/div&gt;"
                 }
             },
             "frametrail:events": {},

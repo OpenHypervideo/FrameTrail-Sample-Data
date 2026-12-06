@@ -10,6 +10,10 @@
             "id": "4"
         },
         "created": "2026-11-27T01:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -31,9 +35,9 @@
             "frametrail:type": "text",
             "format": "text/html",
             "value": "",
-            "frametrail:name": "Production Note",
+            "frametrail:name": "Note: Level Expert",
             "frametrail:attributes": {
-                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Production note: the film was made while Blender 2.5 was rewritten, and its artists found and reported the bugs.&lt;/span&gt;&lt;/p&gt;"
+                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sample note, only shown when the variable level is expert. For experts, a code snippet at 0:20 also opens this area (Notes); for everyone else it stays closed.&lt;/span&gt;&lt;/p&gt;"
             }
         }
     }

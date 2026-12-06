@@ -6,7 +6,7 @@
         "creator": "demo test",
         "creatorId": "1",
         "created": 1794474000000,
-        "lastchanged": 1794735000000
+        "lastchanged": 1796550811326
     },
     "config": {
         "openAnnotations": "dynamic",
@@ -509,6 +509,10 @@
                 "id": "1"
             },
             "created": "2026-11-12T09:01:21.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -529,7 +533,7 @@
                 "frametrail:name": "Quiz: Free Text",
                 "frametrail:attributes": {
                     "questionType": "freeText",
-                    "question": "Example Question: Free Text (What Would You Call This Scene?)",
+                    "question": "Example Question: Free Text (Any Answer)",
                     "onAnswered": {
                         "action": "pause",
                         "feedback": "Thank you for your answer. Press play to go on."
@@ -675,6 +679,10 @@
                 "id": "1"
             },
             "created": "2026-11-12T09:01:49.000Z",
+            "generator": {
+                "type": "Software",
+                "name": "FrameTrail-Skills"
+            },
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -702,7 +710,7 @@
                             "correct": false,
                             "action": "openUrl",
                             "actionTarget": "https://studio.blender.org/films/",
-                            "feedback": "Here is a link to the open movies."
+                            "feedback": "Sample feedback of this answer, which opens a link."
                         },
                         {
                             "text": "Default Answer (Chosen When Nobody Answers)",

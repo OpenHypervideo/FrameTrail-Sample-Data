@@ -48,45 +48,6 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-20T10:01:14.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/R6MlUcmOul8",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=142,154"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/aqz-KE-bpKQ",
-            "frametrail:name": "Big Buck Bunny (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "48",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo test",
-            "type": "Person",
-            "id": "1"
-        },
         "created": "2026-11-20T10:01:21.000Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",

@@ -10,6 +10,10 @@
             "id": "1"
         },
         "created": "2026-11-26T22:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -28,9 +32,9 @@
             "frametrail:type": "text",
             "format": "text/html",
             "value": "",
-            "frametrail:name": "About Sintel",
+            "frametrail:name": "Note: Shown to Everyone",
             "frametrail:attributes": {
-                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sintel (2010) is the third open movie of the Blender Foundation: everything in it may be reused under CC BY.&lt;/span&gt;&lt;/p&gt;"
+                "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;Sample note, shown to every viewer from 0:00 to 0:52. From 0:12 to 0:40 one of two other sample notes joins it, depending on the variable level.&lt;/span&gt;&lt;/p&gt;"
             }
         }
     }

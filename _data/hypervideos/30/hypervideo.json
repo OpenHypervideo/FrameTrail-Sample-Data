@@ -6,7 +6,7 @@
         "creator": "demo test",
         "creatorId": "1",
         "created": 1795424400000,
-        "lastchanged": 1795685400000
+        "lastchanged": 1796549703682
     },
     "config": {
         "openAnnotations": "dynamic",
@@ -350,9 +350,7 @@
                         "tags": [],
                         "types": [
                             "image",
-                            "video",
-                            "youtube",
-                            "vimeo"
+                            "video"
                         ],
                         "text": "",
                         "users": []
@@ -378,12 +376,8 @@
                     "collectionFilter": {
                         "tags": [],
                         "types": [
-                            "webpage",
                             "wikipedia",
-                            "urlpreview",
-                            "mastodon",
-                            "codepen",
-                            "figma"
+                            "urlpreview"
                         ],
                         "text": "",
                         "users": []

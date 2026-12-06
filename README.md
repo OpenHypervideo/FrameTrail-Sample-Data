@@ -1,6 +1,6 @@
 # FrameTrail Sample Data
 
-A [FrameTrail](https://github.com/OpenHypervideo/FrameTrail) data folder with 37 hypervideos that show every content view in every size and layout area, every resource and overlay type, the quiz, viewer variables, the player's features, error states and a volume test. Eight users have annotated it.
+A [FrameTrail](https://github.com/OpenHypervideo/FrameTrail) data folder with 37 hypervideos that show the content views in every size and layout area, every resource and overlay type, the quiz, viewer variables, the player's features, error states and a volume test. Eight users have annotated it.
 
 **See it online:** [openhypervideo.github.io/FrameTrail-Sample-Data](https://openhypervideo.github.io/FrameTrail-Sample-Data/) (read-only: changes stay in the browser and leave through Export).
 
@@ -29,14 +29,14 @@ All accounts have the password `demodemo`. They are sample accounts, published o
 The overview map groups them in regions.
 
 **Content Views:**
-1. TimedContent
-2. CustomHTML
-3. Transcript
-4. Timelines
-5. Chapters (Cards)
-6. Chapters (Steps)
-7. Quiz Results (Rows by Chapters)
-8. Quiz Results (Rows by Questions)
+- 1. TimedContent
+- 38. Every Type: Annotations and Overlays
+- 3. Transcript
+- 4. Timelines
+- 5. Chapters (Cards)
+- 6. Chapters (Steps)
+- 7. Quiz Results (Rows by Chapters)
+- 8. Quiz Results (Rows by Questions)
 
 **Layout Areas:**
 - 9. Ring (Small, Gap 0)
@@ -76,11 +76,13 @@ The overview map groups them in regions.
 - 35. Volume Test
 - 36. YouTube Video That Does Not Exist
 
+Only hypervideos 14, 15 and 38 load content from other sites (embedded players and pages, maps, posts), besides those whose subject it is: the YouTube and Vimeo players of 24, 25 and 36 and the YouTube overlay of 34. All others use content of their own: the library's files, texts and quizzes, and Wikipedia articles and link previews, which are stored with the data. So they load fast, and hypervideo 38 shows how much the web types weigh.
+
 Hypervideos 33, 34 and 36 are broken on purpose, to show how FrameTrail reports errors. FrameTrail's checks (`node tests/run-js.mjs --data=<this _data>`) list their findings, and those of hypervideo 20 (overlays that overlap on purpose).
 
 **Phones:** the player's phone button (Pair phones) opens a room on the pairing broker `https://pair.linked.video` (`pairingBrokerURL` in `_data/config.json`), the same broker the FrameTrail examples use. Phones open `companion.html` beside the player page: this repository's own page online, or FrameTrail's `companion.html` when the folder is your installation's `_data`. Hypervideo 12 shows every view type on a phone.
 
-The viewer variables of hypervideo 37 (`level`, `contrast`, `stars`) belong to the whole library: they are declared in `_data/hypervideos/_index.json`.
+The viewer variables of hypervideo 37 (`level`, `stars`) belong to the whole library: they are declared in `_data/hypervideos/_index.json`.
 
 ## Media
 

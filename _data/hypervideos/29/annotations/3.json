@@ -9,45 +9,6 @@
             "type": "Person",
             "id": "3"
         },
-        "created": "2026-11-23T00:01:07.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610188_sintel-trailer.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=11,18.2"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://peach.blender.org/",
-            "frametrail:name": "Big Buck Bunny Website",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "69",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ben",
-            "type": "Person",
-            "id": "3"
-        },
         "created": "2026-11-23T00:01:14.000Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",

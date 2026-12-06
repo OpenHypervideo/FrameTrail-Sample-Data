@@ -10,6 +10,10 @@
             "id": "3"
         },
         "created": "2026-11-12T12:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -32,18 +36,18 @@
             "frametrail:name": "Quiz Annotation: Several Correct Answers",
             "frametrail:attributes": {
                 "questionType": "multiSelect",
-                "question": "Quiz in an Annotation: Which Are Open Movies? (Several Correct Answers)",
+                "question": "Example Question in an Annotation: Several Correct Answers (Choose All That Apply)",
                 "answers": [
                     {
-                        "text": "Correct Answer: Big Buck Bunny",
+                        "text": "Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Another correct answer: Sintel",
+                        "text": "Another Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Wrong Answer: Tempelhofer Feld",
+                        "text": "Wrong Answer",
                         "correct": false
                     }
                 ],

@@ -1,8 +1,7 @@
 {
-    "hypervideo-increment": 37,
+    "hypervideo-increment": 38,
     "hypervideos": {
         "1": "./1",
-        "2": "./2",
         "3": "./3",
         "4": "./4",
         "5": "./5",
@@ -37,38 +36,28 @@
         "34": "./34",
         "35": "./35",
         "36": "./36",
-        "37": "./37"
+        "37": "./37",
+        "38": "./38"
     },
     "id": "p-frametrail-sample-data",
     "variables": {
         "level": {
             "label": "Level",
-            "description": "Asked once at the start of \"Viewer Variables and Conditions\": the film then shows the basics or production notes. Remembered on this device.",
+            "description": "Set by the sample question at the start of \"Viewer Variables and Conditions\" (hypervideo 37), whose sample texts, notes and captions have variants for basic and expert. Remembered on this device.",
             "values": [
                 {
                     "value": "basic",
-                    "label": "Just watching"
+                    "label": "Basic"
                 },
                 {
                     "value": "expert",
-                    "label": "I make films"
+                    "label": "Expert"
                 }
             ]
         },
-        "contrast": {
-            "label": "Contrast",
-            "description": "Set by the High and Normal buttons; the hypervideo's CSS draws its texts with stronger contrast. Lasts only as long as the page.",
-            "values": [
-                {
-                    "value": "high",
-                    "label": "High"
-                }
-            ],
-            "remember": false
-        },
         "stars": {
             "label": "Stars",
-            "description": "The stars a viewer gives the film, 1 to 5. Any value: a counter and a text show it. Lasts only as long as the page.",
+            "description": "Set by the star buttons of \"Viewer Variables and Conditions\" (hypervideo 37), 1 to 5: a counter and a text show it. Lasts only as long as the page.",
             "remember": false
         }
     },
@@ -82,15 +71,10 @@
         "pinIcon": "icon-location-2",
         "pinAnimation": "ripple",
         "cardShape": "rectangle",
-        "lastchanged": 1795948200000,
+        "lastchanged": 1796549703682,
         "markers": {
             "1": {
                 "x": 0.097,
-                "y": 0.205,
-                "size": 6
-            },
-            "2": {
-                "x": 0.203,
                 "y": 0.205,
                 "size": 6
             },
@@ -270,6 +254,11 @@
                 "x": 0.584,
                 "y": 0.883,
                 "size": 5
+            },
+            "38": {
+                "x": 0.203,
+                "y": 0.205,
+                "size": 6
             }
         }
     }

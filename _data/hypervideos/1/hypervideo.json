@@ -1,12 +1,12 @@
 {
     "meta": {
         "name": "Content View: TimedContent",
-        "description": "A collection of annotations (TimedContent) in all three sizes on every side: each area has the tabs Large, Medium and Small. Two annotations of every type, by four users; two of one Wikipedia article follow each other and show as one item.",
+        "description": "A collection of annotations (TimedContent) in all three sizes on every side: each area has the tabs Large, Medium and Small. Annotations of every type that needs nothing from other sites (files of the library, texts, custom HTML, quizzes, Wikipedia articles and a link preview), by four users; two of one Wikipedia article follow each other and show as one item. Hypervideo 38 has the same views with every type, embeds and maps too.",
         "thumb": "1_1793610141_thumb_big-buck-bunny-full.png",
         "creator": "demo test",
         "creatorId": "1",
         "created": 1794171600000,
-        "lastchanged": 1794432600000
+        "lastchanged": 1796549703682
     },
     "config": {
         "openAnnotations": "dynamic",

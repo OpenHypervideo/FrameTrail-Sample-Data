@@ -6,7 +6,7 @@
         "creator": "demo test",
         "creatorId": "1",
         "created": 1795510800000,
-        "lastchanged": 1795771800000
+        "lastchanged": 1796549703682
     },
     "config": {
         "openAnnotations": "dynamic",
@@ -217,12 +217,7 @@
                     "collectionFilter": {
                         "tags": [],
                         "types": [
-                            "video",
-                            "youtube",
-                            "vimeo",
-                            "wistia",
-                            "loom",
-                            "twitch"
+                            "video"
                         ],
                         "text": "",
                         "users": []

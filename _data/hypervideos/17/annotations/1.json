@@ -48,52 +48,6 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-16T22:01:14.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610564_sample-6m-red.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=49.7,61.7"
-            }
-        },
-        "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
-            "frametrail:name": "Location: Brandenburg Gate",
-            "frametrail:attributes": {
-                "lat": 52.5162746,
-                "lon": 13.3777041,
-                "boundingBox": [
-                    52.5161246,
-                    52.5164246,
-                    13.3775541,
-                    13.3778541
-                ],
-                "zoom": 16,
-                "tileStyle": "soft"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo test",
-            "type": "Person",
-            "id": "1"
-        },
         "created": "2026-11-16T22:01:21.000Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
@@ -117,45 +71,6 @@
             "frametrail:licenseType": "CC-BY-NC",
             "frametrail:licenseAttribution": "FrameTrail sample media",
             "frametrail:resourceId": "46",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo test",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-16T22:01:28.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610564_sample-6m-red.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=192.7,204.7"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/aqz-KE-bpKQ",
-            "frametrail:name": "Big Buck Bunny (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "48",
             "frametrail:attributes": {}
         }
     },

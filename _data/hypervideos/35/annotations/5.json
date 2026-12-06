@@ -93,7 +93,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:01:21.000Z",
+        "created": "2026-12-06T09:35:03.878Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -110,15 +114,15 @@
             }
         },
         "body": {
-            "type": "Video",
-            "frametrail:type": "twitch",
-            "format": "text/html",
-            "source": "https://player.twitch.tv/?channel=nasa&parent=localhost",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783834_animation-tnzerin.gif",
             "frametrail:name": "Annotation 19: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد tempor mauris in ut mauris deserunt felis veniam nec et commodo nec quis amet",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "NASA",
-            "frametrail:resourceId": "57",
+            "frametrail:thumb": "3_1793783834_thumb_animation-tnzerin.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "36",
             "frametrail:attributes": {}
         }
     },
@@ -212,7 +216,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:01:42.000Z",
+        "created": "2026-12-06T09:35:03.879Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -230,14 +238,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610235_sample-20s-green.mp4",
             "frametrail:name": "Annotation 40: veniam a ut quam cillum voluptate gravida enim luctus proident turpis luctus orci vulputate pariatur elit sapien eu nulla laboris commodo nulla euismod duis in enim mauris quam dolore amet donec",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "53",
+            "frametrail:thumb": "1_1793610235_thumb_sample-20s-green.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "5",
             "frametrail:attributes": {}
         }
     },
@@ -417,7 +425,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:02:17.000Z",
+        "created": "2026-12-06T09:35:03.880Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -437,14 +449,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "vimeo",
-            "format": "text/html",
-            "source": "https://player.vimeo.com/video/1084537",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610282_sample-20s-red.mp4",
             "frametrail:name": "Annotation 75: anim anim in sint cupidatat congue euismod ac id elit consectetur quis bibendum nisi congue vulputate sollicitudin tellus gravida non tincidunt labore amet in do proident aliquip",
-            "frametrail:thumb": "https://i.vimeocdn.com/video/20963649-f02817456fc48e7c317ef4c07ba259cd4b40a3649bd8eb50a4418b59ec3f5af5-d_640?region=us",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "51",
+            "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "6",
             "frametrail:attributes": {}
         }
     },
@@ -458,7 +470,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:02:24.000Z",
+        "created": "2026-12-06T09:35:03.881Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -475,20 +491,13 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
             "frametrail:name": "Annotation 82: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx vehicula excepteur sapien mauris bibendum non labore gravida ac eros",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "CG Cookie",
-            "frametrail:resourceId": "62",
-            "frametrail:attributes": {
-                "contentType": "show",
-                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
-            }
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -540,7 +549,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:02:38.000Z",
+        "created": "2026-12-06T09:35:03.882Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -560,14 +573,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610047_big-buck-bunny-10s.mp4",
             "frametrail:name": "Annotation 96: gravida tempor deserunt lacus occaecat exercitation et in donec consequat commodo eu laboris dolore dolor dolore do tempor nulla aute nostrud euismod sunt turpis cupidatat aute commodo sit officia eu et",
-            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
             "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "49",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "1",
             "frametrail:attributes": {}
         }
     },
@@ -581,7 +594,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:02:45.000Z",
+        "created": "2026-12-06T09:35:03.883Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -598,15 +615,12 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "soundcloud",
-            "format": "text/html",
-            "source": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjanmorgenstern%2Fsintel-01-snow_fight&auto_play=false&show_artwork=true",
+            "frametrail:type": "audio",
+            "source": "3_1793784022_tempelhof-atmo-day.mp3",
             "frametrail:name": "Annotation 103: 🎬 ut nisi ligula pretium a elit minim pretium nec risus quis ipsum 🐰 🐉 elit in gravida ipsum sed tempor ullamco a tellus ipsum ✨",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "CC-BY-NC-ND",
-            "frametrail:licenseAttribution": "Jan Morgenstern",
-            "frametrail:resourceId": "59",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "40",
             "frametrail:attributes": {}
         }
     },
@@ -620,7 +634,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:02:52.000Z",
+        "created": "2026-12-06T09:35:03.884Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -638,20 +656,16 @@
             }
         },
         "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783881_animation-touristguide.gif",
             "frametrail:name": "Annotation 110: varius ex elit pariatur dolore donec consectetur felis ipsum tincidunt ut magna eros incididunt nullam risus nulla consequat ut a vehicula est eu ut quis est magna fermentum ipsum proident lorem donec magna",
+            "frametrail:thumb": "3_1793783881_thumb_animation-touristguide.png",
             "frametrail:licenseType": "CC-BY-SA",
-            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
-            "frametrail:resourceId": "84",
-            "frametrail:attributes": {
-                "lat": "52.4001",
-                "lon": "4.9311",
-                "zoom": 17,
-                "boundingBox": []
-            }
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "37",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -704,7 +718,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:03:06.000Z",
+        "created": "2026-12-06T09:35:03.885Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -722,16 +740,21 @@
         },
         "body": {
             "type": "Text",
-            "frametrail:type": "mastodon",
+            "frametrail:type": "wikipedia",
             "format": "text/html",
-            "source": "https://mastodon.social/@Blender/117593012436516910",
+            "value": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
             "frametrail:name": "Annotation 124: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد euismod eros ullamco sed nullam ut nullam eu consequat cillum culpa commodo est ad",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
-            "frametrail:resourceId": "68",
+            "frametrail:thumb": "3_1793784492_thumb_--.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "مساهمو ويكيبيديا",
+            "frametrail:resourceId": "77",
             "frametrail:attributes": {
-                "instance": "mastodon.social"
+                "extract": "بیگ باک باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام برنامج الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.",
+                "extract_html": "<p><b>بیگ باک باني</b> هو فيلم تحريك حاسوبي ثلاثي الأبعاد تم إنشاءه باستخدام <span class=\"mw-disambig\">برنامج</span> الرسوم ثلاثية الأبعاد الحُر بلندر أصدر سنة 2008 بالولايات المتحدة الأمريكية أنتجته مؤسسة بلندر وهو مثل فيلم أحلام الفيلة.</p>",
+                "description": "",
+                "articleUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D8%A7%D9%83_%D8%A8%D8%A7%D9%86%D9%8A",
+                "wikiLang": "ar",
+                "dir": "rtl"
             }
         }
     },
@@ -745,7 +768,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:03:13.000Z",
+        "created": "2026-12-06T09:35:03.886Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -764,14 +791,14 @@
         },
         "body": {
             "type": "Image",
-            "frametrail:type": "figma",
-            "format": "text/html",
-            "source": "https://www.figma.com/design/nrPSsILSYjesyc5UHjYYa4",
+            "frametrail:type": "image",
+            "format": "image/svg",
+            "source": "4_1793869388_sample-emblem.svg",
             "frametrail:name": "Annotation 131: pariatur lobortis est a elit donec lorem mauris eu quis nisi magna labore ipsum enim id nec ad exercitation risus labore nec ut elit esse integer ut",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Figma Community",
-            "frametrail:resourceId": "66",
+            "frametrail:thumb": "4_1793869388_thumb_sample-emblem.png",
+            "frametrail:licenseType": "CC-BY-ND",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "45",
             "frametrail:attributes": {}
         }
     },
@@ -861,7 +888,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:03:34.000Z",
+        "created": "2026-12-06T09:35:03.887Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -879,16 +910,12 @@
             }
         },
         "body": {
-            "type": "Text",
-            "frametrail:type": "codepen",
-            "format": "text/html",
-            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+            "frametrail:type": "html",
+            "source": "",
             "frametrail:name": "Annotation 152: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx risus elit integer excepteur sed aute culpa turpis nulla mi",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
-            "frametrail:resourceId": "63",
-            "frametrail:attributes": {}
+            "frametrail:attributes": {
+                "text": "&lt;h3&gt;Custom HTML&lt;/h3&gt;&lt;p&gt;Sample HTML: a list and a table.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;List item 1&lt;/li&gt;&lt;li&gt;List item 2&lt;/li&gt;&lt;li&gt;List item 3&lt;/li&gt;&lt;/ul&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Column A&lt;/th&gt;&lt;th&gt;Column B&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Row 1&lt;/td&gt;&lt;td&gt;A1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Row 2&lt;/td&gt;&lt;td&gt;A2&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;"
+            }
         }
     },
     {
@@ -1111,7 +1138,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:04:16.000Z",
+        "created": "2026-12-06T09:35:03.888Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1130,14 +1161,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610235_sample-20s-green.mp4",
             "frametrail:name": "Annotation 194: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد sit dolore in congue sollicitudin minim nostrud ex id eu minim irure sit tincidunt",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "53",
+            "frametrail:thumb": "1_1793610235_thumb_sample-20s-green.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "5",
             "frametrail:attributes": {}
         }
     },
@@ -1237,7 +1268,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:04:37.000Z",
+        "created": "2026-12-06T09:35:03.889Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1255,15 +1290,15 @@
             }
         },
         "body": {
-            "type": "Video",
-            "frametrail:type": "loom",
-            "format": "text/html",
-            "source": "https://www.loom.com/embed/ae4bdcb7209f4769b5e5e43194a2b76d",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793783928_animation-trommel.gif",
             "frametrail:name": "Annotation 215: est commodo nullam nibh lorem ut duis ligula exercitation tincidunt id curabitur adipiscing risus et est pariatur enim ad maecenas in irure vehicula dolore commodo non eu ligula anim ex luctus ex donec est",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Loom",
-            "frametrail:resourceId": "55",
+            "frametrail:thumb": "3_1793783928_thumb_animation-trommel.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "38",
             "frametrail:attributes": {}
         }
     },
@@ -1356,7 +1391,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:04:58.000Z",
+        "created": "2026-12-06T09:35:03.890Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1374,20 +1413,13 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
             "frametrail:name": "Annotation 236: veniam vehicula nulla ac exercitation ea aliquip nullam tempor elit et nullam consequat laboris elit a consectetur qui aute adipiscing nulla reprehenderit sit risus et commodo mi proident ad euismod ex sit",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "CG Cookie",
-            "frametrail:resourceId": "62",
-            "frametrail:attributes": {
-                "contentType": "show",
-                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
-            }
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -1441,7 +1473,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:05:12.000Z",
+        "created": "2026-12-06T09:35:03.891Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1459,14 +1495,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610282_sample-20s-red.mp4",
             "frametrail:name": "Annotation 250: in in tellus nibh euismod duis aliquip officia esse eros mauris a congue tincidunt nibh ea ex mi bibendum sed fugiat irure incididunt donec est voluptate sed fugiat gravida ut deserunt qui a tempor amet ad",
-            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "49",
+            "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "6",
             "frametrail:attributes": {}
         }
     },
@@ -1519,7 +1555,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:05:26.000Z",
+        "created": "2026-12-06T09:35:03.892Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1538,20 +1578,16 @@
             }
         },
         "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782847_animation-chairs.gif",
             "frametrail:name": "Annotation 264: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد est voluptate euismod ex incididunt gravida duis magna mollit tempor consequat eiusmod pretium ut",
+            "frametrail:thumb": "3_1793782847_thumb_animation-chairs.png",
             "frametrail:licenseType": "CC-BY-SA",
-            "frametrail:licenseAttribution": "© OpenStreetMap contributors",
-            "frametrail:resourceId": "84",
-            "frametrail:attributes": {
-                "lat": "52.4001",
-                "lon": "4.9311",
-                "zoom": 17,
-                "boundingBox": []
-            }
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "15",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -1600,7 +1636,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:05:40.000Z",
+        "created": "2026-12-06T09:35:03.893Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1619,16 +1659,21 @@
         },
         "body": {
             "type": "Text",
-            "frametrail:type": "mastodon",
+            "frametrail:type": "wikipedia",
             "format": "text/html",
-            "source": "https://mastodon.social/@Blender/117593012436516910",
+            "value": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
             "frametrail:name": "Annotation 278: 🎬 do voluptate amet ipsum sunt integer culpa elit fermentum culpa excepteur dolore 🐰 🐉 orci officia a nostrud est sed eros exercitation felis sunt ✨",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender (@Blender@mastodon.social)",
-            "frametrail:resourceId": "68",
+            "frametrail:thumb": "3_1793784304_thumb_big-buck-bunny.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Wikipedia contributors",
+            "frametrail:resourceId": "73",
             "frametrail:attributes": {
-                "instance": "mastodon.social"
+                "extract": "Big Buck Bunny is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+                "extract_html": "<p><i><b>Big Buck Bunny</b></i> is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, <i>Elephants Dream</i>, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.</p>",
+                "description": "2008 animated comedy short film",
+                "articleUrl": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+                "wikiLang": "en",
+                "dir": "ltr"
             }
         }
     },
@@ -1718,7 +1763,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:06:01.000Z",
+        "created": "2026-12-06T09:35:03.894Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1736,15 +1785,12 @@
             }
         },
         "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://peach.blender.org/",
+            "frametrail:type": "pdf",
+            "source": "4_1793869482_sample-document-b.pdf",
             "frametrail:name": "Annotation 299: بيغ باك باني هو فيلم تحريك حاسوبي ثلاثي الأبعاد ut fermentum vehicula est dolore magna ut eu commodo congue ullamco aute mauris varius",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "69",
+            "frametrail:licenseType": "CC-BY-NC-SA",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "47",
             "frametrail:attributes": {}
         }
     },
@@ -1758,7 +1804,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:06:08.000Z",
+        "created": "2026-12-06T09:35:03.895Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1777,16 +1827,12 @@
             }
         },
         "body": {
-            "type": "Text",
-            "frametrail:type": "codepen",
-            "format": "text/html",
-            "source": "https://codepen.io/Vishnu_Gadupudi/embed/bMXaKo?default-tab=result",
+            "frametrail:type": "html",
+            "source": "",
             "frametrail:name": "Annotation 306: mollit fermentum elit et magna nulla do lobortis in dolore in ex nisi a a adipiscing nulla lobortis risus a pretium reprehenderit sint ligula elit odio ut lobortis euismod",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Vishnu Gadupudi on CodePen (MIT License)",
-            "frametrail:resourceId": "63",
-            "frametrail:attributes": {}
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"padding: 12px; border-left: 4px solid #e0a53a; background: rgba(224, 165, 58, 0.12);\"&gt;&lt;strong&gt;Note.&lt;/strong&gt; Duis eros culpa nisi dolore nulla dolore euismod tempor in tincidunt curabitur felis lacus.&lt;/div&gt;"
+            }
         }
     },
     {
@@ -1881,7 +1927,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:06:29.000Z",
+        "created": "2026-12-06T09:35:03.896Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1900,15 +1950,15 @@
             }
         },
         "body": {
-            "type": "Video",
-            "frametrail:type": "twitch",
-            "format": "text/html",
-            "source": "https://player.twitch.tv/?channel=nasa&parent=localhost",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782894_animation-clapping-hands.gif",
             "frametrail:name": "Annotation 327: Averyveryverylongwordwithoutanyplacetobreakitthatgoesonandonuntilitfillsthewholewidthxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx pharetra ex pariatur est risus sapien consectetur sollicitudin vehicula tempor",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "NASA",
-            "frametrail:resourceId": "57",
+            "frametrail:thumb": "3_1793782894_thumb_animation-clapping-hands.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "16",
             "frametrail:attributes": {}
         }
     },
@@ -2000,7 +2050,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:06:50.000Z",
+        "created": "2026-12-06T09:35:03.897Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2020,14 +2074,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/e4a27b971d",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610047_big-buck-bunny-10s.mp4",
             "frametrail:name": "Annotation 348: 🎬 qui ullamcorper laborum lacus tempor elit pretium eros curabitur ut in labore 🐰 🐉 tempor irure ad magna a ex nec nostrud sapien est ✨",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "53",
+            "frametrail:thumb": "1_1793610047_thumb_big-buck-bunny-10s.png",
+            "frametrail:licenseType": "CC-BY",
+            "frametrail:licenseAttribution": "Blender Foundation | www.bigbuckbunny.org",
+            "frametrail:resourceId": "1",
             "frametrail:attributes": {}
         }
     },
@@ -2206,7 +2260,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:07:25.000Z",
+        "created": "2026-12-06T09:35:03.898Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2225,14 +2283,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "vimeo",
-            "format": "text/html",
-            "source": "https://player.vimeo.com/video/1084537",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610235_sample-20s-green.mp4",
             "frametrail:name": "Annotation 383: 🎬 ipsum maecenas mauris nibh aliquip duis bibendum incididunt sunt a id quam 🐰 🐉 ullamcorper est magna quam non irure elit velit magna ex ✨",
-            "frametrail:thumb": "https://i.vimeocdn.com/video/20963649-f02817456fc48e7c317ef4c07ba259cd4b40a3649bd8eb50a4418b59ec3f5af5-d_640?region=us",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "51",
+            "frametrail:thumb": "1_1793610235_thumb_sample-20s-green.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "5",
             "frametrail:attributes": {}
         }
     },
@@ -2246,7 +2304,11 @@
             "type": "Person",
             "id": "5"
         },
-        "created": "2026-11-26T02:07:32.000Z",
+        "created": "2026-12-06T09:35:03.899Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2265,20 +2327,13 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
+            "frametrail:type": "audio",
+            "source": "3_1793784022_tempelhof-atmo-day.mp3",
             "frametrail:name": "Annotation 390: mi lorem elit maecenas lobortis dolor risus id id nec nisi tincidunt laboris consequat eu eu enim eros a donec cupidatat etiam sed magna tincidunt est nibh donec ut",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "CG Cookie",
-            "frametrail:resourceId": "62",
-            "frametrail:attributes": {
-                "contentType": "show",
-                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
-            }
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "40",
+            "frametrail:attributes": {}
         }
     },
     {

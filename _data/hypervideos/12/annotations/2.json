@@ -10,6 +10,10 @@
             "id": "2"
         },
         "created": "2026-11-14T11:01:07.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -32,21 +36,21 @@
             "frametrail:name": "Quiz Annotation: Multiple Choice",
             "frametrail:attributes": {
                 "questionType": "multipleChoice",
-                "question": "Quiz in an Annotation: Which Film Is About a Dragon?",
+                "question": "Example Question in an Annotation: Multiple Choice (One Correct Answer)",
                 "answers": [
                     {
-                        "text": "Big Buck Bunny",
+                        "text": "Wrong Answer, with Feedback",
                         "correct": false,
                         "action": "",
-                        "feedback": "No, that one is about a rabbit."
+                        "feedback": "Sample feedback, shown when this wrong answer is chosen."
                     },
                     {
-                        "text": "Correct Answer: Sintel",
+                        "text": "Correct Answer",
                         "correct": true,
                         "action": ""
                     },
                     {
-                        "text": "Tears of Steel",
+                        "text": "Another Wrong Answer",
                         "correct": false,
                         "action": ""
                     }
@@ -178,6 +182,10 @@
             "id": "2"
         },
         "created": "2026-11-14T11:01:35.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -202,18 +210,18 @@
             "frametrail:name": "Quiz Annotation: Several Correct Answers",
             "frametrail:attributes": {
                 "questionType": "multiSelect",
-                "question": "Quiz in an Annotation: Which Are Open Movies? (Several Correct Answers)",
+                "question": "Example Question in an Annotation: Several Correct Answers (Choose All That Apply)",
                 "answers": [
                     {
-                        "text": "Correct Answer: Big Buck Bunny",
+                        "text": "Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Another correct answer: Sintel",
+                        "text": "Another Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Wrong Answer: Tempelhofer Feld",
+                        "text": "Wrong Answer",
                         "correct": false
                     }
                 ],
@@ -221,160 +229,6 @@
                     "action": "",
                     "feedback": "Big Buck Bunny and Sintel are open movies; Tempelhofer Feld is a park."
                 }
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:01:42.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "open-movie"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=95.9,101.9"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
-            "frametrail:name": "Sintel (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "49",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:01:49.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=102.4,108.4"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/26sk4lmiix",
-            "frametrail:name": "Wistia Sample: Nice",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "54",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:01:56.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=108.9,114.9"
-            }
-        },
-        "body": {
-            "type": "Video",
-            "frametrail:type": "twitch",
-            "format": "text/html",
-            "source": "https://player.twitch.tv/?channel=blender&parent=localhost",
-            "frametrail:name": "Twitch Channel: Blender",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender",
-            "frametrail:resourceId": "58",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:02:03.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=115.3,121.3"
-            }
-        },
-        "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
-            "frametrail:name": "Denoise: A Podcast about Blender (Spotify)",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "CG Cookie",
-            "frametrail:resourceId": "62",
-            "frametrail:attributes": {
-                "contentType": "show",
-                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
             }
         }
     },
@@ -422,80 +276,6 @@
                 "wikiLang": "ar",
                 "dir": "rtl"
             }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:02:17.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=128.3,134.3"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "codepen",
-            "format": "text/html",
-            "source": "https://codepen.io/blackjacques/embed/bgamaj?default-tab=result",
-            "frametrail:name": "CodePen: Video Player with Custom Controls",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "blackjacques on CodePen (MIT License)",
-            "frametrail:resourceId": "64",
-            "frametrail:attributes": {}
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "Ada",
-            "type": "Person",
-            "id": "2"
-        },
-        "created": "2026-11-14T11:02:24.000Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "1_1793610141_big-buck-bunny-full.mp4",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=134.8,140.8"
-            }
-        },
-        "body": {
-            "type": "Image",
-            "frametrail:type": "figma",
-            "format": "text/html",
-            "source": "https://www.figma.com/design/nrPSsILSYjesyc5UHjYYa4",
-            "frametrail:name": "Figma: Embed Kit 2.0 Examples",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Figma Community",
-            "frametrail:resourceId": "66",
-            "frametrail:attributes": {}
         }
     }
 ]

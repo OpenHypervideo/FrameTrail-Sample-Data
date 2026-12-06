@@ -1,16 +1,16 @@
 WEBVTT
 
 00:00:01.000 --> 00:00:05.000
-Sintel, an open movie by the Blender Foundation.
+Sample caption, shown to every viewer.
 
 {"level": ["basic", null]}
 00:00:10.500 --> 00:00:15.000
-A girl crosses the snow, looking for a dragon.
+Sample caption, only shown when level is basic or not set.
 
 {"level": "expert"}
 00:00:10.500 --> 00:00:15.000
-These captions are shown only to viewers who make films.
+Sample caption, only shown when level is expert.
 
 {"stars": {"not": null}}
 00:00:44.000 --> 00:00:50.000
-Thank you for rating the film.
+Sample caption, only shown once the variable stars is set.

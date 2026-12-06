@@ -123,6 +123,10 @@
             "id": "2"
         },
         "created": "2026-11-12T23:01:28.000Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -147,18 +151,18 @@
             "frametrail:name": "Quiz Annotation: Several Correct Answers",
             "frametrail:attributes": {
                 "questionType": "multiSelect",
-                "question": "Quiz in an Annotation: Which Are Open Movies? (Several Correct Answers)",
+                "question": "Example Question in an Annotation: Several Correct Answers (Choose All That Apply)",
                 "answers": [
                     {
-                        "text": "Correct Answer: Big Buck Bunny",
+                        "text": "Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Another correct answer: Sintel",
+                        "text": "Another Correct Answer",
                         "correct": true
                     },
                     {
-                        "text": "Wrong Answer: Tempelhofer Feld",
+                        "text": "Wrong Answer",
                         "correct": false
                     }
                 ],
@@ -179,7 +183,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:01:35.000Z",
+        "created": "2026-12-06T09:35:03.689Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -197,14 +205,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "youtube",
-            "format": "text/html",
-            "source": "https://www.youtube.com/embed/eRsGyueVLvQ",
-            "frametrail:name": "Sintel (YouTube)",
-            "frametrail:thumb": "https://img.youtube.com/vi/eRsGyueVLvQ/hqdefault.jpg",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610188_sintel-trailer.mp4",
+            "frametrail:name": "Sintel (Trailer)",
+            "frametrail:thumb": "1_1793610188_thumb_sintel-trailer.png",
             "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Blender Foundation",
-            "frametrail:resourceId": "49",
+            "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+            "frametrail:resourceId": "4",
             "frametrail:attributes": {}
         }
     },
@@ -218,7 +226,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:01:42.000Z",
+        "created": "2026-12-06T09:35:03.690Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -234,14 +246,14 @@
         },
         "body": {
             "type": "Video",
-            "frametrail:type": "wistia",
-            "format": "text/html",
-            "source": "https://fast.wistia.net/embed/iframe/26sk4lmiix",
-            "frametrail:name": "Wistia Sample: Nice",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Wistia, Inc.",
-            "frametrail:resourceId": "54",
+            "frametrail:type": "video",
+            "format": "video/mp4",
+            "source": "1_1793610282_sample-20s-red.mp4",
+            "frametrail:name": "Sample Video: 20 Seconds, Red",
+            "frametrail:thumb": "1_1793610282_thumb_sample-20s-red.png",
+            "frametrail:licenseType": "CC0",
+            "frametrail:licenseAttribution": "FrameTrail sample media",
+            "frametrail:resourceId": "6",
             "frametrail:attributes": {}
         }
     },
@@ -255,7 +267,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:01:49.000Z",
+        "created": "2026-12-06T09:35:03.691Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -270,15 +286,15 @@
             }
         },
         "body": {
-            "type": "Video",
-            "frametrail:type": "twitch",
-            "format": "text/html",
-            "source": "https://player.twitch.tv/?channel=blender&parent=localhost",
-            "frametrail:name": "Twitch Channel: Blender",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "Blender",
-            "frametrail:resourceId": "58",
+            "type": "Image",
+            "frametrail:type": "image",
+            "format": "image/gif",
+            "source": "3_1793782941_animation-container.gif",
+            "frametrail:name": "Animation: Container (GIF)",
+            "frametrail:thumb": "3_1793782941_thumb_animation-container.png",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Filippo Letizi, Animator, macaia.com",
+            "frametrail:resourceId": "17",
             "frametrail:attributes": {}
         }
     },
@@ -292,7 +308,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:01:56.000Z",
+        "created": "2026-12-06T09:35:03.692Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -307,20 +327,13 @@
             }
         },
         "body": {
-            "type": "Sound",
-            "frametrail:type": "spotify",
-            "format": "text/html",
-            "source": "https://open.spotify.com/show/6nO7PEmXtucnr2wkgOgGD1",
-            "frametrail:name": "Denoise: A Podcast about Blender (Spotify)",
-            "frametrail:thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f9b922897e115d13301c667c7",
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "CG Cookie",
-            "frametrail:resourceId": "62",
-            "frametrail:attributes": {
-                "contentType": "show",
-                "contentId": "6nO7PEmXtucnr2wkgOgGD1",
-                "html": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"152\" title=\"Spotify Embed: Worldbuilding with Ludicrous Energy ft. Ian Hubert\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/show/6nO7PEmXtucnr2wkgOgGD1?utm_source=oembed\"></iframe>"
-            }
+            "frametrail:type": "audio",
+            "source": "3_1793784069_tempelhof-atmo-rain.mp3",
+            "frametrail:name": "Tempelhofer Feld: Atmosphere, Rain",
+            "frametrail:licenseType": "CC-BY-SA",
+            "frametrail:licenseAttribution": "Frieder Nagel, Audio Postproduktion, friedernagel.com, resonant-workshop.com",
+            "frametrail:resourceId": "41",
+            "frametrail:attributes": {}
         }
     },
     {
@@ -379,7 +392,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:02:10.000Z",
+        "created": "2026-12-06T09:35:03.693Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -394,16 +411,12 @@
             }
         },
         "body": {
-            "type": "Text",
-            "frametrail:type": "codepen",
-            "format": "text/html",
-            "source": "https://codepen.io/blackjacques/embed/bgamaj?default-tab=result",
-            "frametrail:name": "CodePen: Video Player with Custom Controls",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": "Copyright",
-            "frametrail:licenseAttribution": "blackjacques on CodePen (MIT License)",
-            "frametrail:resourceId": "64",
-            "frametrail:attributes": {}
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Custom HTML: Styled Box",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"padding: 12px; border-left: 4px solid #e0a53a; background: rgba(224, 165, 58, 0.12);\"&gt;&lt;strong&gt;Note.&lt;/strong&gt; Duis eros culpa nisi dolore nulla dolore euismod tempor in tincidunt curabitur felis lacus.&lt;/div&gt;"
+            }
         }
     },
     {
@@ -416,7 +429,11 @@
             "type": "Person",
             "id": "2"
         },
-        "created": "2026-11-12T23:02:17.000Z",
+        "created": "2026-12-06T09:35:03.694Z",
+        "generator": {
+            "type": "Software",
+            "name": "FrameTrail-Skills"
+        },
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [],
@@ -432,14 +449,14 @@
         },
         "body": {
             "type": "Image",
-            "frametrail:type": "figma",
-            "format": "text/html",
-            "source": "https://www.figma.com/design/nrPSsILSYjesyc5UHjYYa4",
-            "frametrail:name": "Figma: Embed Kit 2.0 Examples",
-            "frametrail:thumb": null,
+            "frametrail:type": "image",
+            "format": "image/png",
+            "source": "2_1793696494_sintel-snow.png",
+            "frametrail:name": "Still: In the Snow (PNG)",
+            "frametrail:thumb": "2_1793696494_thumb_sintel-snow.png",
             "frametrail:licenseType": "CC-BY",
-            "frametrail:licenseAttribution": "Figma Community",
-            "frametrail:resourceId": "66",
+            "frametrail:licenseAttribution": "Blender Foundation | durian.blender.org",
+            "frametrail:resourceId": "14",
             "frametrail:attributes": {}
         }
     }
