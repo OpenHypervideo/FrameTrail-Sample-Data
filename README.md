@@ -6,7 +6,7 @@ A [FrameTrail](https://github.com/OpenHypervideo/FrameTrail) data folder with 37
 
 ## Use it
 
-The data is the `_data` folder; everything else in this repository is around it.
+The data is the `_data` folder; everything else in this repository is around it (`index.html` shows it, `companion.html` is the page paired phones open).
 
 - **In your FrameTrail installation:** replace FrameTrail's `src/_data` (or the `_data` beside your `index.html`) with this `_data` folder.
 - **Without a server:** open FrameTrail's `index.html` in Chrome or Edge and choose this `_data` folder (Select Folder).
@@ -77,6 +77,8 @@ The overview map groups them in regions.
 - 36. YouTube Video That Does Not Exist
 
 Hypervideos 33, 34 and 36 are broken on purpose, to show how FrameTrail reports errors. FrameTrail's checks (`node tests/run-js.mjs --data=<this _data>`) list their findings, and those of hypervideo 20 (overlays that overlap on purpose).
+
+**Phones:** the player's phone button (Pair phones) opens a room on the pairing broker `https://pair.linked.video` (`pairingBrokerURL` in `_data/config.json`), the same broker the FrameTrail examples use. Phones open `companion.html` beside the player page: this repository's own page online, or FrameTrail's `companion.html` when the folder is your installation's `_data`. Hypervideo 12 shows every view type on a phone.
 
 The viewer variables of hypervideo 37 (`level`, `contrast`, `stars`) belong to the whole library: they are declared in `_data/hypervideos/_index.json`.
 
